@@ -1,0 +1,46 @@
+name: "CI · 01 Customer Discovery"
+
+on:
+  push:
+    branches: [main, "claude/**", "semaine-*"]
+    paths:
+      - "01-customer-discovery/**"
+      - ".github/workflows/ci-01-customer-discovery.yml"
+  pull_request:
+    paths:
+      - "01-customer-discovery/**"
+      - ".github/workflows/ci-01-customer-discovery.yml"
+
+permissions:
+  contents: read
+
+defaults:
+  run:
+    working-directory: 01-customer-discovery
+
+jobs:
+  tests:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python-version: ["3.11", "3.13"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+          cache: pip
+          cache-dependency-path: 01-customer-discovery/pyproject.toml
+      - name: Installer
+        run: pip install -e ".[dev]"
+      - name: Lint
+        run: |
+          ruff check .
+          ruff format --check .
+      - name: Tests
+        run: pytest --cov=discovery --cov-report=term-missing --cov-fail-under=90
+      - name: Résultats de référence à jour
+        if: matrix.python-version == '3.13'
+        run: |
+          python -m discovery all
+          git diff --exit-code results/ || (echo "results/ n'est pas à jour : lancez python -m discovery all" && exit 1)
