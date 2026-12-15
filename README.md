@@ -2,6 +2,8 @@
 
 Portfolio orienté **AI Engineer / Forward Deployed Engineer** : un projet par semaine, chacun
 livré avec code, tests, CI, revue de code et pull request.
+Claude pour la génération de data, l'écriture de code
+Moi pour le cadre, les prises de décisions, la revue de code, les PR et la finalisation des projets.
 
 Fil rouge : la **Mutuelle Alizé**, mutuelle santé fictive. Toutes les données sont
 synthétiques ou publiques.
