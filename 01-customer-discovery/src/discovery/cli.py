@@ -1,4 +1,4 @@
-"""Interface en ligne de commande : ``python -m discovery synth|baseline|sizing|all``."""
+"""Interface en ligne de commande : ``python -m discovery synth|baseline|sizing|interviews|all``."""
 
 from __future__ import annotations
 
@@ -8,12 +8,14 @@ from pathlib import Path
 
 import pandas as pd
 
+from discovery.interviews import lire_dossier, matrice_douleurs
 from discovery.metrics import baseline_par_motif, calculer_baseline
 from discovery.sizing import dimensionner
 from discovery.synth import generer_demandes
 
 DONNEES_DEFAUT = Path("data/demandes.csv")
 RESULTATS_DEFAUT = Path("results")
+ENTRETIENS_DEFAUT = Path("docs/entretiens")
 
 
 def _charger(chemin: Path) -> pd.DataFrame:
@@ -50,10 +52,21 @@ def cmd_sizing(args: argparse.Namespace) -> None:
     print(res.to_string())
 
 
+def cmd_interviews(args: argparse.Namespace) -> None:
+    mentions = lire_dossier(args.entretiens)
+    args.sortie.mkdir(parents=True, exist_ok=True)
+    mentions.to_csv(args.sortie / "entretiens_mentions.csv", index=False)
+    matrice = matrice_douleurs(mentions)
+    matrice.to_csv(args.sortie / "douleurs.csv")
+    print(f"{len(mentions)} mentions codées dans {mentions['entretien'].nunique()} entretiens")
+    print(matrice.drop(columns="libelle").to_string())
+
+
 def cmd_all(args: argparse.Namespace) -> None:
     cmd_synth(args)
     cmd_baseline(args)
     cmd_sizing(args)
+    cmd_interviews(args)
 
 
 def construire_parser() -> argparse.ArgumentParser:
@@ -63,11 +76,13 @@ def construire_parser() -> argparse.ArgumentParser:
         ("synth", cmd_synth, "génère les demandes synthétiques"),
         ("baseline", cmd_baseline, "calcule les indicateurs de référence"),
         ("sizing", cmd_sizing, "dimensionne l'opportunité (3 scénarios)"),
-        ("all", cmd_all, "enchaîne synth, baseline et sizing"),
+        ("interviews", cmd_interviews, "code les entretiens en matrice douleurs × rôles"),
+        ("all", cmd_all, "enchaîne synth, baseline, sizing et interviews"),
     ):
         p = sub.add_parser(nom, help=aide)
         p.add_argument("--donnees", type=Path, default=DONNEES_DEFAUT)
         p.add_argument("--sortie", type=Path, default=RESULTATS_DEFAUT)
+        p.add_argument("--entretiens", type=Path, default=ENTRETIENS_DEFAUT)
         p.add_argument("--n", type=int, default=20_000)
         p.add_argument("--graine", type=int, default=42)
         p.set_defaults(fonction=fonction)

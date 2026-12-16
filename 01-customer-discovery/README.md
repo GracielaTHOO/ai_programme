@@ -14,7 +14,8 @@ succès, dimensionnement et recommandation.
 | [PLAN.md](docs/PLAN.md) | Plan de la semaine, jour par jour |
 | [01-probleme.md](docs/01-probleme.md) | Énoncé du problème, chiffres de référence, hypothèses, périmètre |
 | [02-parties-prenantes.md](docs/02-parties-prenantes.md) | Cartographie, matrice influence/intérêt, personas |
-| `docs/entretiens/` | Guide d'entretien et entretiens synthétiques (J2) |
+| [donnees-synthetiques.md](docs/donnees-synthetiques.md) | Comment les données fictives sont fabriquées, ce qu'elles valent |
+| [entretiens/](docs/entretiens/) | [Guide d'entretien](docs/entretiens/guide-entretien.md), 6 entretiens synthétiques, [synthèse](docs/entretiens/synthese.md) |
 | `03-workflows.md` | Workflows actuel et cible (J3) |
 | `04-metriques.md`, `05-priorisation.md` | Métriques de succès, dimensionnement (J4) |
 | `06-recommandation.md` | Go / no-go et brief du projet 2 (J5) |
@@ -26,8 +27,8 @@ Le package `discovery` produit les chiffres cités dans les documents, de façon
 ```bash
 cd 01-customer-discovery
 pip install -e ".[dev]"
-python -m discovery all      # synth → baseline → sizing, écrit data/ et results/
-pytest                       # 24 tests
+python -m discovery all      # synth → baseline → sizing → interviews, écrit data/ et results/
+pytest                       # 38 tests
 ```
 
 | Commande | Rôle | Sortie |
@@ -35,6 +36,7 @@ pytest                       # 24 tests
 | `synth` | 20 000 demandes adhérents synthétiques (graine fixe) | `data/demandes.csv` |
 | `baseline` | Délais, réouvertures, satisfaction, effort et ETP, par motif | `results/baseline.json`, `results/baseline_par_motif.csv` |
 | `sizing` | Heures, ETP et euros en jeu, 3 scénarios, retour sur investissement | `results/dimensionnement.csv` |
+| `interviews` | Code les entretiens annotés en matrice douleurs × rôles | `results/douleurs.csv`, `results/entretiens_mentions.csv` |
 
 ## Résultats de référence (graine 42)
 

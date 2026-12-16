@@ -28,6 +28,7 @@ d'assuré, d'entreprise ou de client n'est utilisée.
 | 3 | Parties prenantes, personas, matrice influence/intérêt | `docs/02-parties-prenantes.md` | J1 |
 | 4 | Générateur de demandes synthétiques + baseline | `src/discovery/` | J1 |
 | 5 | Guide d'entretien + 6 entretiens synthétiques + synthèse | `docs/entretiens/` | J2 |
+| 5 bis | Fabrication des données synthétiques | `docs/donnees-synthetiques.md` | J2 |
 | 6 | Cartographie des workflows actuel / cible (Mermaid) | `docs/03-workflows.md` | J3 |
 | 7 | Métriques de succès : nord, guardrails, baseline, cibles | `docs/04-metriques.md` | J4 |
 | 8 | Dimensionnement et priorisation des cas d'usage | `docs/05-priorisation.md` | J4 |
@@ -44,11 +45,12 @@ d'assuré, d'entreprise ou de client n'est utilisée.
 - [x] Tests (pytest, couverture ≥ 90 %), lint (ruff), CI GitHub Actions
 
 ### J2 : mercredi 16 décembre, recueil des besoins
-- [ ] Guide d'entretien semi-directif (questions ouvertes, pas de solution suggérée)
-- [ ] 6 entretiens synthétiques (gestionnaire, superviseur, réclamations, DSI, DPO, adhérent)
-- [ ] Grille de synthèse : douleurs, fréquence, gravité, citations, contradictions
-- [ ] Carte d'empathie et « Jobs To Be Done » des deux personas principaux
-- [ ] Outil : `discovery.interviews` pour coder les entretiens (tags → matrice douleurs × rôles), tests
+- [x] Guide d'entretien semi-directif (questions ouvertes, pas de solution suggérée)
+- [x] 6 entretiens synthétiques (gestionnaire, superviseur, réclamations, DSI, DPO, adhérent)
+- [x] Grille de synthèse : douleurs, fréquence, gravité, citations, contradictions
+- [x] Carte d'empathie et « Jobs To Be Done » des personas
+- [x] Outil : `discovery.interviews` pour coder les entretiens (tags → matrice douleurs × rôles), tests
+- [x] Page `docs/donnees-synthetiques.md` : comment les données fictives sont fabriquées
 
 ### J3 : jeudi 17 décembre, workflows
 - [ ] Workflow actuel (as-is) en Mermaid : réception → tri → traitement → réponse → relance

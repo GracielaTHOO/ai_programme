@@ -1,0 +1,27 @@
+entretien,role,douleur,gravite,citation
+E1,gestionnaire,recherche_info,3,"Je lis le mail, j'ouvre le contrat pour voir la garantie, puis la base des remboursements pour retrouver l'acte. Quatre fenêtres pour une question."
+E1,gestionnaire,reponses_repetitives,2,"La réponse, je l'ai déjà écrite cinquante fois : forfait médecine douce, trois séances par an. Je la retape quand même."
+E1,gestionnaire,pieces_manquantes,3,"Le pire, c'est le devis dentaire sans la page deux. Je le vois au bout de dix minutes, je réclame la page, et le dossier repart à zéro."
+E1,gestionnaire,relances,2,"Quand l'adhérent relance, je ne sais pas qui a répondu avant ni quoi. Je relis tout le fil."
+E1,gestionnaire,reponses_repetitives,2,Chacun a son fichier Word de réponses types. Le mien a 80 modèles.
+E1,gestionnaire,peur_erreur_ia,2,"Qu'il n'envoie rien tout seul à l'adhérent. Si l'IA se trompe sur un montant, c'est moi qui prends l'appel furieux."
+E2,superviseure,tri_manuel,3,"Je trie à la main les 50 premiers pour repérer les urgences. Le reste, on prend dans l'ordre d'arrivée."
+E2,superviseure,file_invisible,3,Je ne sais pas combien de demandes ont plus de 48 heures. Je le découvre quand l'adhérent rappelle.
+E2,superviseure,reclamation_mal_routee,3,"Une réclamation peut dormir trois jours dans la boîte générale parce que l'objet du mail dit ""question""."
+E2,superviseure,courrier_numerisation,2,"Le courrier arrive scanné avec deux jours de retard, et sans motif."
+E2,superviseure,tri_manuel,2,Mes gestionnaires passent leur temps à lire pour savoir de quoi ça parle.
+E2,superviseure,peur_erreur_ia,1,Je veux pouvoir corriger le tri et que ça compte.
+E3,reclamations,reclamation_mal_routee,3,La réclamation est arrivée chez moi neuf jours après sa réception. Elle était passée par deux gestionnaires qui l'avaient prise pour une question.
+E3,reclamations,relances,3,"L'adhérent avait relancé deux fois entre-temps. Sa deuxième relance, c'était déjà de la colère."
+E3,reclamations,recherche_info,2,"Il me faut tout l'historique : contrat, remboursements, échanges. Je reconstitue à la main."
+E3,reclamations,peur_erreur_ia,3,"Mais une IA ne répond jamais à une réclamation. C'est un engagement de la mutuelle, c'est signé par un humain."
+E4,dsi,integration_si,3,"Un service a branché un outil en ligne pour résumer les mails, sans nous prévenir. On l'a coupé en une semaine."
+E4,dsi,recherche_info,2,La GED et la messagerie ne parlent pas au progiciel. Les gestionnaires font le lien à la main.
+E4,dsi,courrier_numerisation,2,Le courrier passe par un prestataire de numérisation qui renvoie un PDF sans métadonnées.
+E4,dsi,conformite_donnees_sante,3,"Hébergement en France ou dans l'UE, chez un hébergeur HDS. Sinon ce n'est même pas la peine."
+E5,dpo,conformite_donnees_sante,3,Un adhérent a joint son compte rendu d'hospitalisation complet à une simple demande d'attestation. Ça arrive tous les jours.
+E5,dpo,conformite_donnees_sante,2,On ne sait pas dire aujourd'hui qui a consulté quel document. La traçabilité est faible.
+E5,dpo,peur_erreur_ia,2,"L'adhérent doit savoir qu'un outil d'IA a aidé à préparer la réponse, et pouvoir parler à un humain."
+E6,adherent,delai_reponse,3,"J'ai attendu quatre jours. Entre-temps, l'opticien m'a rappelée deux fois."
+E6,adherent,pieces_manquantes,2,On m'a répondu qu'il manquait une page. Pourquoi ne pas l'avoir dit tout de suite ?
+E6,adherent,reponse_incomprehensible,2,"La réponse parlait de ""BRSS"" et de ""100 % Santé classe A"". Je n'ai rien compris, j'ai appelé."
