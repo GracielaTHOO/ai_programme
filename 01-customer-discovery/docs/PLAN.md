@@ -29,7 +29,7 @@ d'assuré, d'entreprise ou de client n'est utilisée.
 | 4 | Générateur de demandes synthétiques + baseline | `src/discovery/` | J1 |
 | 5 | Guide d'entretien + 6 entretiens synthétiques + synthèse | `docs/entretiens/` | J2 |
 | 5 bis | Fabrication des données synthétiques | `docs/donnees-synthetiques.md` | J2 |
-| 6 | Cartographie des workflows actuel / cible (Mermaid) | `docs/03-workflows.md` | J3 |
+| 6 | Cartographie des workflows actuel / cible (Mermaid), simulation | `docs/03-workflows.md` | J3 |
 | 7 | Métriques de succès : nord, guardrails, baseline, cibles | `docs/04-metriques.md` | J4 |
 | 8 | Dimensionnement et priorisation des cas d'usage | `docs/05-priorisation.md` | J4 |
 | 9 | Recommandation go / no-go + brief du projet 2 | `docs/06-recommandation.md` | J5 |
@@ -53,11 +53,11 @@ d'assuré, d'entreprise ou de client n'est utilisée.
 - [x] Page `docs/donnees-synthetiques.md` : comment les données fictives sont fabriquées
 
 ### J3 : jeudi 17 décembre, workflows
-- [ ] Workflow actuel (as-is) en Mermaid : réception → tri → traitement → réponse → relance
-- [ ] Points de friction chiffrés avec la baseline (délais, réouvertures, effort par motif)
-- [ ] Workflow cible (to-be) avec l'IA : où elle agit, où l'humain valide (human-in-the-loop)
-- [ ] Contraintes : RGPD (données de santé, art. 9), HDS, AI Act (transparence), politique réclamations
-- [ ] Outil : simulation de file d'attente (`discovery.simulation`) pour estimer l'effet sur les délais
+- [x] Workflow actuel (as-is) en Mermaid : réception → tri → traitement → réponse → relance
+- [x] Points de friction chiffrés avec la baseline (délais, réouvertures, effort par motif)
+- [x] Workflow cible (to-be) avec l'IA : où elle agit, où l'humain valide (human-in-the-loop)
+- [x] Contraintes : RGPD (données de santé, art. 9), HDS, AI Act (transparence), réclamations (ACPR)
+- [x] Outil : simulation de file d'attente (`discovery.simulation`) et analyse de sensibilité
 
 ### J4 : vendredi 18 décembre, métriques et priorisation
 - [ ] Arbre de métriques : North Star, métriques d'entrée, guardrails (erreurs, réclamations, équité)

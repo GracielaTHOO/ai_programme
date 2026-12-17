@@ -16,7 +16,7 @@ succès, dimensionnement et recommandation.
 | [02-parties-prenantes.md](docs/02-parties-prenantes.md) | Cartographie, matrice influence/intérêt, personas |
 | [donnees-synthetiques.md](docs/donnees-synthetiques.md) | Comment les données fictives sont fabriquées, ce qu'elles valent |
 | [entretiens/](docs/entretiens/) | [Guide d'entretien](docs/entretiens/guide-entretien.md), 6 entretiens synthétiques, [synthèse](docs/entretiens/synthese.md) |
-| `03-workflows.md` | Workflows actuel et cible (J3) |
+| [03-workflows.md](docs/03-workflows.md) | Workflows actuel et cible, simulation de la file, contraintes |
 | `04-metriques.md`, `05-priorisation.md` | Métriques de succès, dimensionnement (J4) |
 | `06-recommandation.md` | Go / no-go et brief du projet 2 (J5) |
 
@@ -27,8 +27,8 @@ Le package `discovery` produit les chiffres cités dans les documents, de façon
 ```bash
 cd 01-customer-discovery
 pip install -e ".[dev]"
-python -m discovery all      # synth → baseline → sizing → interviews, écrit data/ et results/
-pytest                       # 38 tests
+python -m discovery all      # toutes les étapes, écrit data/ et results/
+pytest                       # 52 tests
 ```
 
 | Commande | Rôle | Sortie |
@@ -37,6 +37,7 @@ pytest                       # 38 tests
 | `baseline` | Délais, réouvertures, satisfaction, effort et ETP, par motif | `results/baseline.json`, `results/baseline_par_motif.csv` |
 | `sizing` | Heures, ETP et euros en jeu, 3 scénarios, retour sur investissement | `results/dimensionnement.csv` |
 | `interviews` | Code les entretiens annotés en matrice douleurs × rôles | `results/douleurs.csv`, `results/entretiens_mentions.csv` |
+| `simulate` | File d'attente des demandes écrites : 3 scénarios et sensibilité | `results/simulation.csv`, `results/simulation_sensibilite.csv` |
 
 ## Résultats de référence (graine 42)
 
@@ -48,3 +49,4 @@ pytest                       # 38 tests
 | Taux de réouverture | 12 % |
 | Effort annualisé | 9,0 ETP |
 | Gain central estimé | 3,5 ETP, retour sur investissement en 8 mois |
+| Hors 2 jours ouvrés (simulation) | 36 % aujourd'hui, 0 % avec tri automatique |

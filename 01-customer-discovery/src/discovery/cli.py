@@ -1,4 +1,4 @@
-"""Interface en ligne de commande : ``python -m discovery synth|baseline|sizing|interviews|all``."""
+"""Interface en ligne de commande : ``python -m discovery <commande>`` (voir ``--help``)."""
 
 from __future__ import annotations
 
@@ -10,6 +10,7 @@ import pandas as pd
 
 from discovery.interviews import lire_dossier, matrice_douleurs
 from discovery.metrics import baseline_par_motif, calculer_baseline
+from discovery.simulation import comparer, sensibilite
 from discovery.sizing import dimensionner
 from discovery.synth import generer_demandes
 
@@ -62,11 +63,24 @@ def cmd_interviews(args: argparse.Namespace) -> None:
     print(matrice.drop(columns="libelle").to_string())
 
 
+def cmd_simulate(args: argparse.Namespace) -> None:
+    df = _charger(args.donnees)
+    args.sortie.mkdir(parents=True, exist_ok=True)
+    res = comparer(df)
+    res.to_csv(args.sortie / "simulation.csv")
+    sens = sensibilite(df)
+    sens.to_csv(args.sortie / "simulation_sensibilite.csv")
+    print(res.to_string())
+    print("\nPart hors 2 jours ouvrés selon la disponibilité des agents :")
+    print(sens.to_string())
+
+
 def cmd_all(args: argparse.Namespace) -> None:
     cmd_synth(args)
     cmd_baseline(args)
     cmd_sizing(args)
     cmd_interviews(args)
+    cmd_simulate(args)
 
 
 def construire_parser() -> argparse.ArgumentParser:
@@ -77,7 +91,8 @@ def construire_parser() -> argparse.ArgumentParser:
         ("baseline", cmd_baseline, "calcule les indicateurs de référence"),
         ("sizing", cmd_sizing, "dimensionne l'opportunité (3 scénarios)"),
         ("interviews", cmd_interviews, "code les entretiens en matrice douleurs × rôles"),
-        ("all", cmd_all, "enchaîne synth, baseline, sizing et interviews"),
+        ("simulate", cmd_simulate, "simule la file d'attente selon 3 scénarios"),
+        ("all", cmd_all, "enchaîne toutes les étapes"),
     ):
         p = sub.add_parser(nom, help=aide)
         p.add_argument("--donnees", type=Path, default=DONNEES_DEFAUT)
