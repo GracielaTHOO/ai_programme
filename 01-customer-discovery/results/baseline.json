@@ -1,0 +1,14 @@
+{
+  "nb_demandes": 20000,
+  "nb_jours": 92,
+  "demandes_par_jour_ouvre": 303.0,
+  "delai_median_h": 33.4,
+  "delai_p90_h": 94.8,
+  "part_hors_sla_48h": 0.323,
+  "taux_reouverture": 0.12,
+  "taux_escalade": 0.075,
+  "satisfaction_moyenne": 3.67,
+  "taux_reponse_enquete": 0.302,
+  "heures_traitement": 3648.6,
+  "etp_annualises": 9.01
+}
