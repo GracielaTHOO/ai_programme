@@ -19,6 +19,8 @@ def test_cli_all(tmp_path, capsys):
     assert (sortie / "douleurs.csv").exists()
     assert (sortie / "simulation.csv").exists()
     assert (sortie / "simulation_sensibilite.csv").exists()
+    assert (sortie / "priorisation.csv").exists()
+    assert (sortie / "rapport.html").exists()
     sortie_texte = capsys.readouterr().out
     assert "central" in sortie_texte
     assert "6 entretiens" in sortie_texte

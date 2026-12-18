@@ -1,0 +1,8 @@
+cas_usage,libelle,ia,heures_gagnees_an,score_douleurs,faisabilite,risque,etp,valeur,priorite
+tri_qualification,Tri et qualification automatiques à la réception,True,1687,16.5,4,2,1.05,4.22,8.45
+preparation_dossier,"Préparation du dossier (contrat, remboursements, historique)",True,2528,12.0,3,2,1.57,4.33,6.5
+disponibilite_organisation,"Sans IA : +4 points de disponibilité (réunions, répartition du téléphone)",False,514,6.0,4,1,0.32,1.59,6.35
+brouillon_reponse,"Brouillon de réponse en langage clair, validé par le gestionnaire",True,1007,4.0,4,3,0.63,1.75,2.33
+ocr_courrier,Lecture automatique des courriers numérisés (projet 2),True,758,4.0,3,2,0.47,1.52,2.27
+reponse_auto_attestations,Envoi automatique des attestations,True,360,5.0,4,3,0.22,1.3,1.73
+chatbot_adherent,Chatbot en libre-service sur l'espace adhérent,True,847,3.0,2,5,0.53,1.45,0.58

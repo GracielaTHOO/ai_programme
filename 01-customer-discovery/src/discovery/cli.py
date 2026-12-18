@@ -10,6 +10,8 @@ import pandas as pd
 
 from discovery.interviews import lire_dossier, matrice_douleurs
 from discovery.metrics import baseline_par_motif, calculer_baseline
+from discovery.priorisation import prioriser
+from discovery.report import generer_rapport
 from discovery.simulation import comparer, sensibilite
 from discovery.sizing import dimensionner
 from discovery.synth import generer_demandes
@@ -75,12 +77,29 @@ def cmd_simulate(args: argparse.Namespace) -> None:
     print(sens.to_string())
 
 
+def cmd_prioritize(args: argparse.Namespace) -> None:
+    df = _charger(args.donnees)
+    douleurs = matrice_douleurs(lire_dossier(args.entretiens))
+    args.sortie.mkdir(parents=True, exist_ok=True)
+    res = prioriser(df, douleurs)
+    res.to_csv(args.sortie / "priorisation.csv")
+    print(res.drop(columns="libelle").to_string())
+
+
+def cmd_report(args: argparse.Namespace) -> None:
+    chemin = args.sortie / "rapport.html"
+    chemin.write_text(generer_rapport(args.sortie), encoding="utf-8")
+    print(f"Rapport écrit dans {chemin}")
+
+
 def cmd_all(args: argparse.Namespace) -> None:
     cmd_synth(args)
     cmd_baseline(args)
     cmd_sizing(args)
     cmd_interviews(args)
     cmd_simulate(args)
+    cmd_prioritize(args)
+    cmd_report(args)
 
 
 def construire_parser() -> argparse.ArgumentParser:
@@ -92,6 +111,8 @@ def construire_parser() -> argparse.ArgumentParser:
         ("sizing", cmd_sizing, "dimensionne l'opportunité (3 scénarios)"),
         ("interviews", cmd_interviews, "code les entretiens en matrice douleurs × rôles"),
         ("simulate", cmd_simulate, "simule la file d'attente selon 3 scénarios"),
+        ("prioritize", cmd_prioritize, "classe les cas d'usage (valeur × faisabilité ÷ risque)"),
+        ("report", cmd_report, "génère le rapport HTML à partir de results/"),
         ("all", cmd_all, "enchaîne toutes les étapes"),
     ):
         p = sub.add_parser(nom, help=aide)

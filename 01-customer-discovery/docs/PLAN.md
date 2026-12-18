@@ -60,11 +60,11 @@ d'assuré, d'entreprise ou de client n'est utilisée.
 - [x] Outil : simulation de file d'attente (`discovery.simulation`) et analyse de sensibilité
 
 ### J4 : vendredi 18 décembre, métriques et priorisation
-- [ ] Arbre de métriques : North Star, métriques d'entrée, guardrails (erreurs, réclamations, équité)
-- [ ] Baseline, cible à 3 mois et à 12 mois, méthode de mesure (A/B ou avant/après)
-- [ ] Dimensionnement 3 scénarios (heures, ETP, €, retour sur investissement)
-- [ ] Matrice valeur × faisabilité × risque, choix du premier cas d'usage
-- [ ] Rapport HTML généré (`python -m discovery report`) publié en artefact CI
+- [x] Arbre de métriques : North Star, métriques d'entrée, guardrails (erreurs, réclamations, équité)
+- [x] Baseline, cible à 3 mois et à 12 mois, méthode de mesure (avant/après par étapes + tirages aléatoires)
+- [x] Dimensionnement (heures, ETP, €, retour sur investissement)
+- [x] Matrice valeur × faisabilité ÷ risque (`discovery.priorisation`), choix du premier cas d'usage
+- [x] Rapport HTML généré (`python -m discovery report`) publié en artefact CI
 
 ### J5 : lundi 21 décembre, recommandation et livraison
 - [ ] Recommandation go / no-go, plan de pilote 8 semaines, risques et parades

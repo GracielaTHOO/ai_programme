@@ -17,7 +17,8 @@ succès, dimensionnement et recommandation.
 | [donnees-synthetiques.md](docs/donnees-synthetiques.md) | Comment les données fictives sont fabriquées, ce qu'elles valent |
 | [entretiens/](docs/entretiens/) | [Guide d'entretien](docs/entretiens/guide-entretien.md), 6 entretiens synthétiques, [synthèse](docs/entretiens/synthese.md) |
 | [03-workflows.md](docs/03-workflows.md) | Workflows actuel et cible, simulation de la file, contraintes |
-| `04-metriques.md`, `05-priorisation.md` | Métriques de succès, dimensionnement (J4) |
+| [04-metriques.md](docs/04-metriques.md) | North Star, métriques d'entrée, garde-fous, méthode de mesure |
+| [05-priorisation.md](docs/05-priorisation.md) | Priorisation de 7 cas d'usage (dont une alternative sans IA), dimensionnement |
 | `06-recommandation.md` | Go / no-go et brief du projet 2 (J5) |
 
 ## Outillage
@@ -28,7 +29,7 @@ Le package `discovery` produit les chiffres cités dans les documents, de façon
 cd 01-customer-discovery
 pip install -e ".[dev]"
 python -m discovery all      # toutes les étapes, écrit data/ et results/
-pytest                       # 52 tests
+pytest                       # 71 tests
 ```
 
 | Commande | Rôle | Sortie |
@@ -38,6 +39,8 @@ pytest                       # 52 tests
 | `sizing` | Heures, ETP et euros en jeu, 3 scénarios, retour sur investissement | `results/dimensionnement.csv` |
 | `interviews` | Code les entretiens annotés en matrice douleurs × rôles | `results/douleurs.csv`, `results/entretiens_mentions.csv` |
 | `simulate` | File d'attente des demandes écrites : 3 scénarios et sensibilité | `results/simulation.csv`, `results/simulation_sensibilite.csv` |
+| `prioritize` | Classe les cas d'usage : valeur × faisabilité ÷ risque | `results/priorisation.csv` |
+| `report` | Rapport HTML autonome (aussi publié en artefact de la CI) | `results/rapport.html` |
 
 ## Résultats de référence (graine 42)
 
@@ -48,5 +51,6 @@ pytest                       # 52 tests
 | Demandes écrites hors 48 h | 32 % |
 | Taux de réouverture | 12 % |
 | Effort annualisé | 9,0 ETP |
-| Gain central estimé | 3,5 ETP, retour sur investissement en 8 mois |
+| Premier cas d'usage | Tri et qualification automatiques, puis préparation du dossier |
+| Gain retenu (tri + préparation) | ≈ 2,6 ETP, retour sur investissement ≈ 11 mois |
 | Hors 2 jours ouvrés (simulation) | 36 % aujourd'hui, 0 % avec tri automatique |

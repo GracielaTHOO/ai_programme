@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Customer Discovery IA · Mutuelle Alizé</title>
+<style>
+body { font-family: system-ui, -apple-system, "Segoe UI", sans-serif; margin: 0;
+       color: #1f2328; background: #f6f8fa; line-height: 1.5; }
+main { max-width: 1040px; margin: 0 auto; padding: 32px 24px 64px; }
+h1 { font-size: 1.8rem; margin-bottom: 4px; }
+h2 { font-size: 1.25rem; margin-top: 40px; border-bottom: 1px solid #d0d7de; padding-bottom: 4px; }
+.sous-titre { color: #59636e; margin-top: 0; }
+.avertissement { background: #fff8c5; border: 1px solid #d4a72c; border-radius: 6px;
+                 padding: 8px 12px; }
+.chiffres { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+            gap: 12px; margin: 16px 0; }
+.chiffre { background: #fff; border: 1px solid #d0d7de; border-radius: 8px; padding: 12px; }
+.chiffre .valeur { font-size: 1.6rem; font-weight: 600; }
+.chiffre .libelle { color: #59636e; font-size: 0.9rem; }
+table { border-collapse: collapse; background: #fff; font-size: 0.9rem; width: 100%;
+        font-variant-numeric: tabular-nums; }
+th, td { border: 1px solid #d0d7de; padding: 4px 8px; text-align: right; vertical-align: top; }
+th:first-child, td.texte { text-align: left; }
+tbody th { font-weight: 600; }
+thead th { background: #eaeef2; }
+.table { overflow-x: auto; }
+footer { margin-top: 48px; color: #59636e; font-size: 0.85rem; }
+</style>
+</head>
+<body>
+<main>
+<h1>Customer Discovery IA · Mutuelle Alizé</h1>
+<p class="sous-titre">Projet 1 du programme AI Engineer · rapport généré par <code>python -m discovery report</code></p>
+<p class="avertissement">Entreprise, personnes et données <strong>fictives</strong>. Les chiffres illustrent une méthode reproductible, pas une organisation réelle.</p>
+<div class="chiffres"><div class="chiffre"><div class="valeur">303</div><div class="libelle">demandes par jour ouvré</div></div><div class="chiffre"><div class="valeur">32 %</div><div class="libelle">demandes écrites hors 48 h</div></div><div class="chiffre"><div class="valeur">12 %</div><div class="libelle">taux de réouverture</div></div><div class="chiffre"><div class="valeur">9,0</div><div class="libelle">ETP consommés (annualisés)</div></div><div class="chiffre"><div class="valeur">98 %</div><div class="libelle">charge de la file</div></div><div class="chiffre"><div class="valeur">tri qualification</div><div class="libelle">premier cas d&#x27;usage</div></div></div>
+<h2>1. Où part l'effort</h2>
+<div class="table"><table><thead><tr><th>motif</th><th>volume</th><th>part de l&#x27;effort</th><th>durée moy. (min)</th><th>réouverture</th><th>satisfaction</th></tr></thead><tbody><tr><th>reclamation</th><td>1 991</td><td>21 %</td><td>22,6</td><td>29 %</td><td>3,40</td></tr><tr><th>question remboursement</th><td>5 501</td><td>18 %</td><td>7,2</td><td>11 %</td><td>3,71</td></tr><tr><th>devis</th><td>2 496</td><td>17 %</td><td>14,7</td><td>14 %</td><td>3,63</td></tr><tr><th>prise en charge hospi</th><td>1 609</td><td>13 %</td><td>17,9</td><td>11 %</td><td>3,67</td></tr><tr><th>changement situation</th><td>2 486</td><td>11 %</td><td>10,1</td><td>8 %</td><td>3,71</td></tr><tr><th>autre</th><td>2 223</td><td>10 %</td><td>10,3</td><td>14 %</td><td>3,70</td></tr><tr><th>resiliation</th><td>978</td><td>5 %</td><td>12,0</td><td>5 %</td><td>3,71</td></tr><tr><th>attestation</th><td>2 716</td><td>4 %</td><td>3,4</td><td>4 %</td><td>3,73</td></tr></tbody></table></div>
+<h2>2. Douleurs citées en entretien</h2>
+<div class="table"><table><thead><tr><th></th><th>douleur</th><th>nature</th><th>entretiens</th><th>score</th></tr></thead><tbody><tr><th>peur erreur ia</th><td class="texte">Crainte qu&#x27;une IA réponde faux à un adhérent</td><td class="texte">contrainte</td><td>4</td><td>8</td></tr><tr><th>recherche info</th><td class="texte">Chercher l&#x27;information dans plusieurs outils</td><td class="texte">douleur</td><td>3</td><td>7</td></tr><tr><th>reclamation mal routee</th><td class="texte">Réclamations noyées dans le flux standard</td><td class="texte">douleur</td><td>2</td><td>6</td></tr><tr><th>conformite donnees sante</th><td class="texte">Données de santé : RGPD, HDS, traçabilité</td><td class="texte">contrainte</td><td>2</td><td>5,3</td></tr><tr><th>pieces manquantes</th><td class="texte">Pièce manquante découverte tard, aller-retour avec l&#x27;adhérent</td><td class="texte">douleur</td><td>2</td><td>5</td></tr><tr><th>relances</th><td class="texte">Relances d&#x27;adhérents sans réponse ou mal compris</td><td class="texte">douleur</td><td>2</td><td>5</td></tr><tr><th>courrier numerisation</th><td class="texte">Courriers papier lents à numériser et indexer</td><td class="texte">douleur</td><td>2</td><td>4</td></tr><tr><th>delai reponse</th><td class="texte">Attendre plusieurs jours une réponse</td><td class="texte">douleur</td><td>1</td><td>3</td></tr><tr><th>file invisible</th><td class="texte">Pas de vue sur la file, les priorités et les délais</td><td class="texte">douleur</td><td>1</td><td>3</td></tr><tr><th>integration si</th><td class="texte">Outil de plus, non intégré au SI existant</td><td class="texte">contrainte</td><td>1</td><td>3</td></tr><tr><th>tri manuel</th><td class="texte">Lire et qualifier chaque demande à la main</td><td class="texte">douleur</td><td>1</td><td>2,5</td></tr><tr><th>reponse incomprehensible</th><td class="texte">Réponse générique ou jargonneuse</td><td class="texte">douleur</td><td>1</td><td>2</td></tr><tr><th>reponses repetitives</th><td class="texte">Rédiger encore et encore les mêmes réponses</td><td class="texte">douleur</td><td>1</td><td>2</td></tr></tbody></table></div>
+<h2>3. Simulation de la file d'attente</h2>
+<p>8 gestionnaires disponibles 78 % du temps ; délai cible de 2 jours ouvrés.</p>
+<div class="table"><table><thead><tr><th>scénario</th><th>délai médian (h ouvrées)</th><th>90e centile</th><th>hors 2 j ouvrés</th><th>réclamations (médiane)</th><th>charge</th></tr></thead><tbody><tr><th>actuel</th><td>12,6</td><td>23,5</td><td>36 %</td><td>12,8</td><td>98 %</td></tr><tr><th>tri auto</th><td>2,2</td><td>5,5</td><td>0 %</td><td>0,5</td><td>90 %</td></tr><tr><th>tri auto preparation</th><td>0,8</td><td>3,9</td><td>0 %</td><td>0,5</td><td>74 %</td></tr></tbody></table></div>
+<p>Part hors 2 jours ouvrés selon la disponibilité des agents :</p>
+<div class="table"><table><thead><tr><th>disponibilité</th><th>actuel</th><th>tri auto</th><th>tri auto preparation</th></tr></thead><tbody><tr><th>62 %</th><td>88 %</td><td>75 %</td><td>0 %</td></tr><tr><th>66 %</th><td>87 %</td><td>66 %</td><td>0 %</td></tr><tr><th>70 %</th><td>80 %</td><td>7 %</td><td>0 %</td></tr><tr><th>74 %</th><td>71 %</td><td>0 %</td><td>0 %</td></tr><tr><th>78 %</th><td>36 %</td><td>0 %</td><td>0 %</td></tr><tr><th>82 %</th><td>0 %</td><td>0 %</td><td>0 %</td></tr></tbody></table></div>
+<h2>4. Priorisation des cas d'usage</h2>
+<p>Priorité = valeur × faisabilité ÷ risque (valeur : heures gagnées et douleurs, 1 à 5).</p>
+<div class="table"><table><thead><tr><th>code</th><th>cas d&#x27;usage</th><th>IA</th><th>heures/an</th><th>valeur</th><th>faisabilité</th><th>risque</th><th>priorité</th></tr></thead><tbody><tr><th>tri qualification</th><td class="texte">Tri et qualification automatiques à la réception</td><td class="texte">oui</td><td>1 687</td><td>4,22</td><td>4</td><td>2</td><td>8,45</td></tr><tr><th>preparation dossier</th><td class="texte">Préparation du dossier (contrat, remboursements, historique)</td><td class="texte">oui</td><td>2 528</td><td>4,33</td><td>3</td><td>2</td><td>6,50</td></tr><tr><th>disponibilite organisation</th><td class="texte">Sans IA : +4 points de disponibilité (réunions, répartition du téléphone)</td><td class="texte">non</td><td>514</td><td>1,59</td><td>4</td><td>1</td><td>6,35</td></tr><tr><th>brouillon reponse</th><td class="texte">Brouillon de réponse en langage clair, validé par le gestionnaire</td><td class="texte">oui</td><td>1 007</td><td>1,75</td><td>4</td><td>3</td><td>2,33</td></tr><tr><th>ocr courrier</th><td class="texte">Lecture automatique des courriers numérisés (projet 2)</td><td class="texte">oui</td><td>758</td><td>1,52</td><td>3</td><td>2</td><td>2,27</td></tr><tr><th>reponse auto attestations</th><td class="texte">Envoi automatique des attestations</td><td class="texte">oui</td><td>360</td><td>1,30</td><td>4</td><td>3</td><td>1,73</td></tr><tr><th>chatbot adherent</th><td class="texte">Chatbot en libre-service sur l&#x27;espace adhérent</td><td class="texte">oui</td><td>847</td><td>1,45</td><td>2</td><td>5</td><td>0,58</td></tr></tbody></table></div>
+<h2>5. Dimensionnement global</h2>
+<div class="table"><table><thead><tr><th>scénario</th><th>heures/an</th><th>ETP</th><th>gain net (€/an)</th><th>retour (mois)</th></tr></thead><tbody><tr><th>prudent</th><td>2 959</td><td>1,84</td><td>79 266</td><td>18,2</td></tr><tr><th>central</th><td>5 582</td><td>3,47</td><td>178 943</td><td>8</td></tr><tr><th>ambitieux</th><td>6 995</td><td>4,35</td><td>232 623</td><td>6,2</td></tr></tbody></table></div>
+<footer>Sources et hypothèses : docs/donnees-synthetiques.md, docs/03-workflows.md, docs/04-metriques.md, docs/05-priorisation.md.</footer>
+</main>
+</body>
+</html>

@@ -44,3 +44,10 @@ jobs:
         run: |
           python -m discovery all
           git diff --exit-code results/ || (echo "results/ n'est pas à jour : lancez python -m discovery all" && exit 1)
+      - name: Publier le rapport HTML
+        if: matrix.python-version == '3.13'
+        uses: actions/upload-artifact@v4
+        with:
+          name: rapport-customer-discovery
+          path: 01-customer-discovery/results/rapport.html
+          retention-days: 30
