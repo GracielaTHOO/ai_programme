@@ -67,9 +67,9 @@ quadrantChart
 
 | | Tri + préparation (cas 1 et 2) | Scénario central global (`sizing`) |
 |---|---|---|
-| Heures gagnées par an | ≈ 4 200 h | 5 582 h |
-| ETP libérés | ≈ 2,6 | 3,5 |
-| Gain brut à 38 €/h | ≈ 160 k€ | 212 k€ |
+| Heures gagnées par an | ≈ 4 200 h | 4 883 h |
+| ETP libérés | ≈ 2,6 | 3,0 |
+| Gain brut à 38 €/h | ≈ 160 k€ | 186 k€ |
 
 Le scénario central de `sizing` (J1) suppose en plus l'automatisation partielle de plusieurs
 motifs (attestations, questions de remboursement), que la priorisation repousse à plus tard.

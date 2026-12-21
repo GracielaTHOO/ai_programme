@@ -52,10 +52,12 @@ Pour chacune des 20 000 demandes, NumPy tire :
 - **une durée de traitement**, selon une loi gamma : toujours positive, la plupart des demandes
   proches de la moyenne, quelques-unes beaucoup plus longues ;
 - **un délai de réponse**, selon une loi log-normale : la plupart rapides, une longue traîne de
-  demandes oubliées (c'est ce qui crée les 32 % hors 48 h).
+  demandes oubliées (c'est ce qui crée les 17 % de réponses au-delà de 2 jours ouvrés).
 
-La **graine** (42 par défaut) fixe le hasard : mêmes paramètres, mêmes 20 000 lignes, à chaque
-exécution et sur chaque machine. La CI le vérifie en régénérant `results/` à chaque push.
+La **graine** (42 par défaut) fixe le hasard : mêmes paramètres et mêmes versions de NumPy et
+pandas, mêmes 20 000 lignes à chaque exécution. NumPy ne garantit pas les mêmes tirages d'une
+version à l'autre : la CI régénère donc `results/` avec les versions figées dans
+`constraints-py313.txt` et vérifie qu'ils n'ont pas changé.
 
 ### 3. Ajouter des liens de cause à effet
 

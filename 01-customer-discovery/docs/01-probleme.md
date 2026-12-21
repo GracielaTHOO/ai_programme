@@ -22,9 +22,9 @@ que ce soit.
 | Demandes par jour ouvré | 303 |
 | Canaux | mail 45 %, espace adhérent 25 %, courrier 15 %, téléphone 15 % |
 | Effort de traitement | 3 649 h sur le trimestre, **9,0 ETP** annualisés |
-| Délai médian de première réponse (écrit) | 33 h ouvrées |
+| Délai médian de première réponse (écrit) | 33 h |
 | Délai au 90ᵉ centile | 95 h |
-| Demandes écrites hors délai cible de 48 h | **32 %** |
+| Demandes écrites répondues au-delà de 2 jours ouvrés | **17 %** (courrier : **49 %**) |
 | Taux de réouverture (relance de l'adhérent) | 12 % |
 | Satisfaction moyenne (enquête, 30 % de répondants) | 3,67 / 5 |
 
@@ -49,7 +49,8 @@ volume, effort et caractère répétitif : ce sont les candidats naturels.
 
 **Qui** : les 9 gestionnaires du service adhérents et les adhérents qui leur écrivent.
 
-**Quoi** : un tiers des demandes écrites reçoit une première réponse après plus de 48 h.
+**Quoi** : près d'une demande écrite sur cinq, et la moitié des courriers, reçoit sa première
+réponse au-delà de 2 jours ouvrés.
 Les gestionnaires passent l'essentiel de leur temps à lire, qualifier, chercher l'information
 dans 3 outils et rédiger des réponses à des questions répétitives, au détriment des dossiers
 complexes (réclamations, hospitalisation).
@@ -57,8 +58,8 @@ complexes (réclamations, hospitalisation).
 **Pourquoi maintenant** : le volume augmente (réforme 100 % Santé, hausse des devis), le
 recrutement est gelé, et les réclamations liées aux délais alimentent la résiliation.
 
-**Comment on saura que c'est résolu** : la part des demandes écrites hors 48 h passe de 32 %
-à moins de 10 %, sans hausse du taux de réouverture ni des réclamations (détail dans
+**Comment on saura que c'est résolu** : la part des demandes écrites hors 2 jours ouvrés passe de 17 %
+à moins de 5 %, sans hausse du taux de réouverture ni des réclamations (détail dans
 `04-metriques.md`).
 
 ## Hypothèses à valider (J2 entretiens, J3 workflows)

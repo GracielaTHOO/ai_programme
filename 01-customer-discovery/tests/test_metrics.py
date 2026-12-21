@@ -1,7 +1,7 @@
 import pandas as pd
 import pytest
 
-from discovery.metrics import baseline_par_motif, calculer_baseline
+from discovery.metrics import baseline_par_motif, calculer_baseline, jours_ouvres_ecoules
 
 
 def _mini() -> pd.DataFrame:
@@ -30,7 +30,8 @@ def test_baseline_calculee_a_la_main():
     assert b.nb_jours == 2
     assert b.demandes_par_jour_ouvre == 2.0  # lundi et mardi
     assert b.delai_median_h == 50.0  # téléphone exclu : 10, 50, 100
-    assert b.part_hors_sla_48h == pytest.approx(2 / 3, abs=1e-3)
+    # A : lundi même jour ; B : lun. 10 h + 50 h = mer. (2 j) ; C : mar. + 100 h = sam. (4 j)
+    assert b.part_hors_2j_ouvres == pytest.approx(1 / 3, abs=1e-3)
     assert b.taux_reouverture == 0.25
     assert b.taux_escalade == 0.5
     assert b.satisfaction_moyenne == 3.5
@@ -60,3 +61,11 @@ def test_baseline_sur_jeu_synthetique(demandes):
     assert 0 < b.taux_reouverture < 0.5
     assert b.delai_p90_h > b.delai_median_h
     assert b.etp_annualises > 0
+
+
+def test_jours_ouvres_ecoules():
+    reception = pd.Series(
+        pd.to_datetime(["2026-07-06 10:00", "2026-07-11 10:00", "2026-07-10 17:00"])
+    )
+    delais = pd.Series([53.0, 48.0, 72.0])  # lun → mer ; sam → lun ; ven → lun
+    assert list(jours_ouvres_ecoules(reception, delais)) == [2, 0, 1]

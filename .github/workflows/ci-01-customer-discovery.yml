@@ -30,9 +30,16 @@ jobs:
         with:
           python-version: ${{ matrix.python-version }}
           cache: pip
-          cache-dependency-path: 01-customer-discovery/pyproject.toml
+          cache-dependency-path: |
+            01-customer-discovery/pyproject.toml
+            01-customer-discovery/constraints-py313.txt
       - name: Installer
-        run: pip install -e ".[dev]"
+        run: |
+          if [ "${{ matrix.python-version }}" = "3.13" ]; then
+            pip install -e ".[dev]" -c constraints-py313.txt
+          else
+            pip install -e ".[dev]"
+          fi
       - name: Lint
         run: |
           ruff check .
@@ -43,7 +50,7 @@ jobs:
         if: matrix.python-version == '3.13'
         run: |
           python -m discovery all
-          git diff --exit-code results/ || (echo "results/ n'est pas à jour : lancez python -m discovery all" && exit 1)
+          git diff --exit-code results/ || (echo "results/ n'est pas à jour : lancez python -m discovery all avec constraints-py313.txt" && exit 1)
       - name: Publier le rapport HTML
         if: matrix.python-version == '3.13'
         uses: actions/upload-artifact@v4

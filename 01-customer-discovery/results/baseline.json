@@ -4,7 +4,7 @@
   "demandes_par_jour_ouvre": 303.0,
   "delai_median_h": 33.4,
   "delai_p90_h": 94.8,
-  "part_hors_sla_48h": 0.323,
+  "part_hors_2j_ouvres": 0.174,
   "taux_reouverture": 0.12,
   "taux_escalade": 0.075,
   "satisfaction_moyenne": 3.67,

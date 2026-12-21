@@ -44,7 +44,7 @@ CANAUX: dict[str, float] = {
     "telephone": 0.15,
 }
 
-# Délai médian de première réponse par canal (heures ouvrées) : le courrier passe par la
+# Délai médian de première réponse par canal (heures calendaires) : le courrier passe par la
 # numérisation, le téléphone est traité en direct pour la majorité des appels.
 DELAI_MEDIAN_H: dict[str, float] = {
     "email": 30.0,

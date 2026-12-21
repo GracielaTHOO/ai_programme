@@ -132,7 +132,7 @@ def generer_rapport(dossier: Path) -> str:
     chiffres = "".join(
         [
             _chiffre(_nombre(b["demandes_par_jour_ouvre"], 0), "demandes par jour ouvré"),
-            _chiffre(_pourcent(b["part_hors_sla_48h"]), "demandes écrites hors 48 h"),
+            _chiffre(_pourcent(b["part_hors_2j_ouvres"]), "demandes écrites hors 2 jours ouvrés"),
             _chiffre(_pourcent(b["taux_reouverture"]), "taux de réouverture"),
             _chiffre(_nombre(b["etp_annualises"]), "ETP consommés (annualisés)"),
             _chiffre(_pourcent(sim.loc["actuel", "charge_capacite"]), "charge de la file"),
@@ -179,7 +179,7 @@ def generer_rapport(dossier: Path) -> str:
             },
         ),
         "<h2>3. Simulation de la file d'attente</h2>",
-        "<p>8 gestionnaires disponibles 78 % du temps ; délai cible de 2 jours ouvrés.</p>",
+        "<p>8 gestionnaires disponibles 79 % du temps ; délai cible de 2 jours ouvrés.</p>",
         _table(
             sim,
             {

@@ -96,7 +96,7 @@ def simuler(
     df: pd.DataFrame,
     scenario: Scenario,
     agents: int = 8,
-    disponibilite: float = 0.78,
+    disponibilite: float = 0.79,
     sla_h: float = 16.0,
     graine: int = 0,
 ) -> dict[str, float | str | int]:
@@ -181,7 +181,7 @@ def comparer(
     df: pd.DataFrame,
     scenarios: tuple[Scenario, ...] = SCENARIOS_DEFAUT,
     agents: int = 8,
-    disponibilite: float = 0.78,
+    disponibilite: float = 0.79,
     sla_h: float = 16.0,
     graine: int = 0,
 ) -> pd.DataFrame:
@@ -195,7 +195,7 @@ def comparer(
 
 def sensibilite(
     df: pd.DataFrame,
-    disponibilites: tuple[float, ...] = (0.62, 0.66, 0.70, 0.74, 0.78, 0.82),
+    disponibilites: tuple[float, ...] = (0.62, 0.66, 0.70, 0.74, 0.79, 0.82),
     scenarios: tuple[Scenario, ...] = SCENARIOS_DEFAUT,
     agents: int = 8,
     sla_h: float = 16.0,

@@ -8,6 +8,7 @@ from __future__ import annotations
 
 from dataclasses import asdict, dataclass
 
+import numpy as np
 import pandas as pd
 
 from discovery.synth import COLONNES
@@ -24,7 +25,7 @@ class Baseline:
     demandes_par_jour_ouvre: float
     delai_median_h: float
     delai_p90_h: float
-    part_hors_sla_48h: float
+    part_hors_2j_ouvres: float
     taux_reouverture: float
     taux_escalade: float
     satisfaction_moyenne: float
@@ -45,8 +46,25 @@ def verifier_colonnes(df: pd.DataFrame) -> None:
         raise ValueError("Le jeu de demandes est vide")
 
 
-def calculer_baseline(df: pd.DataFrame, sla_h: float = 48.0) -> Baseline:
-    """Calcule les indicateurs globaux. Le téléphone est exclu des délais (réponse en direct)."""
+def jours_ouvres_ecoules(reception: pd.Series, delai_h: pd.Series) -> np.ndarray:
+    """Jours ouvrés (lundi-vendredi) entre la réception et la réponse.
+
+    ``delai_reponse_h`` est en heures calendaires. Lundi 10 h → mercredi 15 h donne 2 jours ;
+    une demande reçue le samedi et traitée le lundi donne 0.
+    """
+    reception = pd.to_datetime(reception)
+    reponse = reception + pd.to_timedelta(delai_h, unit="h")
+    debut = reception.dt.normalize().to_numpy().astype("datetime64[D]")
+    fin = reponse.dt.normalize().to_numpy().astype("datetime64[D]")
+    return np.busday_count(debut, fin)
+
+
+def calculer_baseline(df: pd.DataFrame, sla_jours_ouvres: int = 2) -> Baseline:
+    """Calcule les indicateurs globaux. Le téléphone est exclu des délais (réponse en direct).
+
+    Les délais médians sont en heures calendaires ; le délai cible est exprimé en jours ouvrés,
+    comme la North Star (docs/04-metriques.md) et la simulation (16 h ouvrées).
+    """
     verifier_colonnes(df)
     dates = pd.to_datetime(df["date_reception"])
     nb_jours = int((dates.max().normalize() - dates.min().normalize()).days) + 1
@@ -54,7 +72,10 @@ def calculer_baseline(df: pd.DataFrame, sla_h: float = 48.0) -> Baseline:
     nb_jours_ouvres = max(int((jours.dayofweek < 5).sum()), 1)
 
     ecrit = df[df["canal"] != "telephone"]
-    delais = ecrit["delai_reponse_h"] if not ecrit.empty else df["delai_reponse_h"]
+    if ecrit.empty:
+        ecrit = df
+    delais = ecrit["delai_reponse_h"]
+    jours = jours_ouvres_ecoules(ecrit["date_reception"], delais)
 
     minutes = float(df["duree_traitement_min"].sum())
     # Annualisation : on ramène le volume observé à 365 jours.
@@ -66,7 +87,7 @@ def calculer_baseline(df: pd.DataFrame, sla_h: float = 48.0) -> Baseline:
         demandes_par_jour_ouvre=round(len(df) / nb_jours_ouvres, 1),
         delai_median_h=round(float(delais.median()), 1),
         delai_p90_h=round(float(delais.quantile(0.9)), 1),
-        part_hors_sla_48h=round(float((delais > sla_h).mean()), 3),
+        part_hors_2j_ouvres=round(float((jours > sla_jours_ouvres).mean()), 3),
         taux_reouverture=round(float(df["reouvert"].mean()), 3),
         taux_escalade=round(float(df["escalade"].mean()), 3),
         satisfaction_moyenne=round(float(df["satisfaction"].astype("Float64").mean()), 2),

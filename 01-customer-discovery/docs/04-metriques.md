@@ -32,9 +32,9 @@ gestionnaires et réclamations, E1, E3). Une réponse rapide mais incomplète ne
 
 | | Valeur |
 |---|---|
-| Baseline (jeu synthétique, 48 h calendaires comme approximation) | **60 %** |
-| Cible fin de pilote (3 mois) | 75 % |
-| Cible 12 mois | 85 % |
+| Baseline (jeu synthétique) | **73 %** |
+| Cible fin de pilote (3 mois) | 85 % |
+| Cible 12 mois | 92 % |
 
 ## 2. Métriques d'entrée
 
@@ -44,7 +44,7 @@ gestionnaires et réclamations, E1, E3). Une réponse rapide mais incomplète ne
 | Réclamations routées à J0 | Part des réclamations chez la chargée le jour de réception | Non mesuré ; E3 : jusqu'à 9 jours | 80 % | 95 % | Détection des réclamations |
 | Temps de traitement moyen | Minutes agent par demande écrite | 11,2 min | 9,5 min | 8,5 min | Tri + préparation |
 | Pièces manquantes signalées à J0 | Part des demandes incomplètes dont l'accusé liste la pièce | ≈ 0 % | 60 % | 85 % | Qualification des pièces attendues |
-| Demandes hors 2 jours ouvrés (simulation) | Part des demandes écrites au-delà de 16 h ouvrées | 36 % | < 15 % | < 5 % | Effet de seuil (03-workflows) |
+| Demandes hors 2 jours ouvrés | Part des demandes écrites répondues au-delà de 2 jours ouvrés | 17 % (simulation : 23 %) | < 8 % | < 3 % | Effet de seuil (03-workflows) |
 | Charge de la file | Temps de traitement ÷ capacité disponible | 98 % | < 90 % | < 85 % | Tous |
 
 Les deux premières lignes ne sont **pas mesurées aujourd'hui** : la première tâche du pilote
@@ -62,7 +62,7 @@ avant de reprendre.
 | Taux de réouverture | 12 % | > 12 % | > 14 % | L'IA ne doit pas dégrader la justesse |
 | Réclamations dont la cause est une erreur liée à l'IA | 0 | ≥ 1 par mois | ≥ 3 par mois | Ligne rouge des entretiens |
 | Satisfaction moyenne (enquête) | 3,67 / 5 | < 3,6 | < 3,5 | Perception adhérent |
-| Écart de délai courrier / numérique | 73 % contre 24 % hors 48 h | L'écart augmente | L'écart augmente 2 mois de suite | Équité : le courrier sert souvent les adhérents âgés ou moins équipés |
+| Écart de délai courrier / numérique | 49 % contre 10 % hors 2 jours ouvrés | L'écart augmente | L'écart augmente 2 mois de suite | Équité : le courrier sert souvent les adhérents âgés ou moins équipés |
 | Incident de conformité (données de santé) | 0 | — | ≥ 1 | RGPD art. 9, HDS (E4, E5) |
 | Coût du modèle par demande | — | > 0,04 € | > 0,08 € | Plafond fixé avec la DSI (E4) |
 | Part des tris corrigés par un humain | — | > 15 % | > 25 % | Indique une précision insuffisante |
@@ -91,7 +91,7 @@ sur les demandes sous-estimerait donc l'effet. On combine :
 
 **Durée** : 8 semaines (2 d'instrumentation, 3 de tri seul, 3 de tri et préparation). Avec
 ≈ 1 300 demandes écrites par semaine, deux semaines par étape (≈ 2 600 demandes) détectent une
-variation de 5 points de la North Star (60 % → 65 %) avec une puissance d'environ 96 % au seuil
+variation de 5 points de la North Star (73 % → 78 %) avec une puissance d'environ 99 % au seuil
 de 5 % (test de deux proportions). Les demandes d'une même semaine ne sont pas indépendantes :
 on confirme sur la troisième semaine plutôt que de conclure sur un seul test.
 

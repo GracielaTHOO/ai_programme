@@ -29,7 +29,7 @@ Le package `discovery` produit les chiffres cités dans les documents, de façon
 cd 01-customer-discovery
 pip install -e ".[dev]"
 python -m discovery all      # toutes les étapes, écrit data/ et results/
-pytest                       # 71 tests
+pytest                       # 72 tests
 ```
 
 | Commande | Rôle | Sortie |
@@ -48,9 +48,9 @@ pytest                       # 71 tests
 |---|---|
 | Demandes par jour ouvré | 303 |
 | Délai médian / 90ᵉ centile (écrit) | 33 h / 95 h |
-| Demandes écrites hors 48 h | 32 % |
+| Demandes écrites hors 2 jours ouvrés | 17 % (courrier : 49 %) |
 | Taux de réouverture | 12 % |
 | Effort annualisé | 9,0 ETP |
 | Premier cas d'usage | Tri et qualification automatiques, puis préparation du dossier |
 | Gain retenu (tri + préparation) | ≈ 2,6 ETP, retour sur investissement ≈ 11 mois |
-| Hors 2 jours ouvrés (simulation) | 36 % aujourd'hui, 0 % avec tri automatique |
+| Hors 2 jours ouvrés (simulation) | 23 % aujourd'hui, 0 % avec tri automatique |

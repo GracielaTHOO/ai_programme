@@ -26,14 +26,14 @@ flowchart LR
 
 | # | Étape | Qui | Friction observée | Mesure (baseline ou entretien) |
 |---|---|---|---|---|
-| 1 | Réception | Système | Le courrier passe par la numérisation | Délai médian courrier **73 h** contre 30 h par mail ; **73 %** des courriers hors 48 h |
+| 1 | Réception | Système | Le courrier passe par la numérisation | Délai médian courrier **73 h** contre 30 h par mail ; **49 %** des courriers au-delà de 2 jours ouvrés, contre 10 % en numérique |
 | 2 | Tri | Superviseure | Tri manuel partiel, le reste en ordre d'arrivée | E2 : 50 demandes triées sur 420 le lundi |
 | 3 | Lecture et qualification | Gestionnaire | Chaque demande lue pour savoir de quoi elle parle | E2 ; hypothèse de 1,5 min par demande |
 | 4 | Recherche d'information | Gestionnaire | 4 outils non reliés | E1 : **6 min sur 9** passées à chercher |
 | 5 | Contrôle des pièces | Gestionnaire | Pièce manquante découverte en cours de traitement | 49 % des demandes écrites ont une pièce jointe ; E1, E6 |
 | 6 | Rédaction | Gestionnaire | Modèles dispersés dans des fichiers personnels | E1 : 80 modèles dans un Word |
 | 7 | Réponse | Gestionnaire | Jargon (« BRSS », « classe A ») | E6 : réponse incomprise, appel derrière |
-| 8 | Relance | Adhérent | Les réponses lentes génèrent des relances | Réouverture **16,4 %** au-delà de 48 h contre **10,9 %** en dessous |
+| 8 | Relance | Adhérent | Les réponses lentes génèrent des relances | Réouverture **17,8 %** au-delà de 2 jours ouvrés contre **11,6 %** en dessous |
 | 9 | Réclamation | Chargée réclamations | Réclamation noyée dans le flux standard | E3 : arrivée après 9 jours ; réclamations = **21 %** de l'effort |
 
 **Ce que montre la carte** : les frictions 2 à 5 ont lieu **avant** la rédaction. Elles
@@ -74,15 +74,17 @@ trie, prépare et propose ; l'humain décide. L'envoi automatique de certains mo
 ## 3. Ce que la simulation dit des délais
 
 `python -m discovery simulate` rejoue les 17 012 demandes écrites du trimestre dans une file
-d'attente : 8 gestionnaires, disponibles 78 % de leur temps pour la file (le reste : téléphone,
+d'attente : 8 gestionnaires, disponibles 79 % de leur temps pour la file (le reste : téléphone,
 réunions, absences), délai cible de **2 jours ouvrés** (16 h ouvrées). Le modèle est décrit
-dans `src/discovery/simulation.py`.
+dans `src/discovery/simulation.py`. La disponibilité de 79 % est **calée** pour que le scénario
+actuel approche la baseline mesurée (23 % simulés contre 17 % observés hors 2 jours ouvrés) :
+la marge est si étroite qu'un point de plus vide la file (voir la sensibilité).
 
 | Scénario | Délai médian | 90ᵉ centile | Hors 2 jours ouvrés | Réclamations (médiane) | Charge de la capacité |
 |---|---|---|---|---|---|
-| Actuel | 12,6 h | 23,5 h | **36 %** | 12,8 h | 98 % |
-| Tri automatique | 2,2 h | 5,5 h | 0 % | 0,5 h | 90 % |
-| Tri + préparation | 0,8 h | 3,9 h | 0 % | 0,5 h | 74 % |
+| Actuel | 9,9 h | 18,1 h | **23 %** | 10,0 h | 98 % |
+| Tri automatique | 2,0 h | 5,3 h | 0 % | 0,5 h | 89 % |
+| Tri + préparation | 0,7 h | 3,8 h | 0 % | 0,5 h | 73 % |
 
 ### Pourquoi un petit gain change tout
 
@@ -103,7 +105,7 @@ Part des demandes hors 2 jours ouvrés (`results/simulation_sensibilite.csv`) :
 | 66 % | 87 % | 66 % | 0 % |
 | 70 % | 80 % | 7 % | 0 % |
 | 74 % | 71 % | 0 % | 0 % |
-| **78 % (référence)** | **36 %** | **0 %** | **0 %** |
+| **79 % (référence)** | **23 %** | **0 %** | **0 %** |
 | 82 % | 0 % | 0 % | 0 % |
 
 Lecture :

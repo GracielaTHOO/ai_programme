@@ -56,12 +56,18 @@ def dimensionner(
     hypotheses: Hypotheses | None = None,
     scenarios: dict[str, float] | None = None,
 ) -> pd.DataFrame:
-    """Renvoie une ligne par scénario : heures, ETP et euros économisés par an, ROI, retour."""
+    """Une ligne par scénario (demandes écrites) : heures, ETP et euros gagnés par an, retour."""
     verifier_colonnes(df)
     h = hypotheses or Hypotheses()
     scenarios = scenarios or SCENARIOS
+    # Périmètre : demandes écrites (docs/01-probleme.md). Le téléphone en est exclu,
+    # comme dans la simulation et la priorisation ; la période reste celle du jeu complet.
+    periode = df["date_reception"]
+    df = df[df["canal"] != "telephone"]
+    if df.empty:
+        raise ValueError("Aucune demande écrite à dimensionner")
 
-    dates = pd.to_datetime(df["date_reception"])
+    dates = pd.to_datetime(periode)
     nb_jours = int((dates.max().normalize() - dates.min().normalize()).days) + 1
     facteur_an = 365 / nb_jours
     minutes_motif = df.groupby("motif")["duree_traitement_min"].sum() * facteur_an

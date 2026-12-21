@@ -1,4 +1,4 @@
 scenario,heures_gagnees_an,etp_liberes,part_effort_gagnee,gain_brut_eur_an,cout_run_eur_an,gain_net_eur_an,retour_investissement_mois
-prudent,2959,1.84,0.204,112440,33174,79266,18.2
-central,5582,3.47,0.386,212117,33174,178943,8.0
-ambitieux,6995,4.35,0.483,265797,33174,232623,6.2
+prudent,2589,1.61,0.205,98372,32700,65672,21.9
+central,4883,3.04,0.386,185557,32700,152857,9.4
+ambitieux,6118,3.81,0.484,232499,32700,199799,7.2

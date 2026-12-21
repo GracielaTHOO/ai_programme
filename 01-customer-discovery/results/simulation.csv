@@ -1,4 +1,4 @@
 scenario,demandes_ecrites,relances_traitees,delai_median_h,delai_p90_h,part_hors_sla,delai_median_reclamations_h,charge_capacite
-actuel,17012,2152,12.6,23.5,0.364,12.8,0.982
-tri_auto,17012,2152,2.2,5.5,0.0,0.5,0.896
-tri_auto_preparation,17012,1483,0.8,3.9,0.0,0.5,0.742
+actuel,17012,2152,9.9,18.1,0.232,10.0,0.981
+tri_auto,17012,2152,2.0,5.3,0.0,0.5,0.885
+tri_auto_preparation,17012,1483,0.7,3.8,0.0,0.5,0.732
