@@ -7,6 +7,17 @@ succès, dimensionnement et recommandation.
 
 > Entreprise, personnes, entretiens et données sont **synthétiques**.
 
+## En 30 secondes
+
+- **Demande du client** : « un chatbot » pour un service adhérents débordé.
+- **Ce que la discovery montre** : le goulot est le **tri** et la **recherche d'information**,
+  pas la rédaction ; la file tourne à 98 % de sa capacité, donc un petit gain de temps fait
+  tomber les retards ; les adhérents qui écrivent par courrier sont les plus pénalisés.
+- **Recommandation** : pilote de 8 semaines (tri automatique, puis préparation des dossiers,
+  validation humaine systématique), chantier d'organisation en parallèle, **pas de chatbot**.
+- **Enjeu** : ≈ 2,6 ETP rendus aux dossiers complexes, retour sur investissement ≈ 11 mois,
+  réponses sous 2 jours ouvrés sans relance de 73 % à 85 %.
+
 ## Livrables
 
 | Document | Contenu |
@@ -19,7 +30,8 @@ succès, dimensionnement et recommandation.
 | [03-workflows.md](docs/03-workflows.md) | Workflows actuel et cible, simulation de la file, contraintes |
 | [04-metriques.md](docs/04-metriques.md) | North Star, métriques d'entrée, garde-fous, méthode de mesure |
 | [05-priorisation.md](docs/05-priorisation.md) | Priorisation de 7 cas d'usage (dont une alternative sans IA), dimensionnement |
-| `06-recommandation.md` | Go / no-go et brief du projet 2 (J5) |
+| [06-recommandation.md](docs/06-recommandation.md) | **Go conditionnel** pour un pilote de 8 semaines (tri puis préparation), no-go sur le chatbot |
+| [brief-projet-2.md](docs/brief-projet-2.md) | Brief client du prototype de traitement de documents (projet 2) |
 
 ## Outillage
 

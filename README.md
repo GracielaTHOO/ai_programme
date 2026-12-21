@@ -8,7 +8,7 @@ synthétiques ou publiques.
 
 | # | Projet | Compétence | Dossier | Statut |
 |---|--------|------------|---------|--------|
-| 1 | Customer Discovery | Choisir un problème métier, recueillir les besoins, cartographier les workflows, définir des métriques de succès | [01-customer-discovery](01-customer-discovery/) | En cours |
+| 1 | Customer Discovery | Choisir un problème métier, recueillir les besoins, cartographier les workflows, définir des métriques de succès | [01-customer-discovery](01-customer-discovery/) | Terminé · [recommandation](01-customer-discovery/docs/06-recommandation.md) |
 | 2 | Rapid Prototyping | Application IA de traitement de documents à partir d'un brief client | `02-rapid-prototyping` | À venir |
 | 3 | Enterprise Integration | Backend reliant API, bases de données et authentification | `03-enterprise-integration` | À venir |
 | 4 | Enterprise RAG | Assistant de connaissances interne : retrieval, sécurité, observabilité | `04-enterprise-rag` | À venir |

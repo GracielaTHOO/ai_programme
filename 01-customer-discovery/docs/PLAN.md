@@ -32,7 +32,7 @@ d'assuré, d'entreprise ou de client n'est utilisée.
 | 6 | Cartographie des workflows actuel / cible (Mermaid), simulation | `docs/03-workflows.md` | J3 |
 | 7 | Métriques de succès : nord, guardrails, baseline, cibles | `docs/04-metriques.md` | J4 |
 | 8 | Dimensionnement et priorisation des cas d'usage | `docs/05-priorisation.md` | J4 |
-| 9 | Recommandation go / no-go + brief du projet 2 | `docs/06-recommandation.md` | J5 |
+| 9 | Recommandation go / no-go + brief du projet 2 | `docs/06-recommandation.md`, `docs/brief-projet-2.md` | J5 |
 | 10 | Revue de code, PR, release notes | PR GitHub | J5 |
 
 ## Jour par jour
@@ -67,10 +67,11 @@ d'assuré, d'entreprise ou de client n'est utilisée.
 - [x] Rapport HTML généré (`python -m discovery report`) publié en artefact CI
 
 ### J5 : lundi 21 décembre, recommandation et livraison
-- [ ] Recommandation go / no-go, plan de pilote 8 semaines, risques et parades
-- [ ] Brief client pour le projet 2 (Rapid Prototyping : traitement de documents)
-- [ ] Revue de code complète (correction, lisibilité, tests), corrections
-- [ ] README final, captures, pull request, CI verte
+- [x] Recommandation go / no-go, plan de pilote 8 semaines, risques et parades
+- [x] Brief client pour le projet 2 (Rapid Prototyping : traitement de documents)
+- [x] Revue de code complète : 3 problèmes trouvés et corrigés (périmètre du dimensionnement,
+      unité du délai cible, reproductibilité des tirages entre versions de NumPy)
+- [x] README final, rapport HTML, pull request, CI verte
 
 ## Définition de « terminé »
 
