@@ -1,0 +1,5 @@
+degradation,documents,cer_moyen,cer_median,part_cer_inf_2pct,duree_mediane_s
+natif,152,0.0,0.0,1.0,0.0
+leger,99,0.0,0.0,1.0,1.54
+moyen,63,0.0004,0.0,1.0,1.568
+fort,18,0.4414,0.2384,0.056,1.55

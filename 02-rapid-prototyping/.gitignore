@@ -1,0 +1,3 @@
+# Documents rendus : régénérés par `python -m tridoc generer` (seule la vérité terrain est versionnée).
+data/*/*/
+ocr-ci/
