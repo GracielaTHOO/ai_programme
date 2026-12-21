@@ -1,0 +1,9 @@
+motif,volume,part_volume,duree_moyenne_min,heures,delai_median_h,taux_reouverture,satisfaction,part_effort
+reclamation,1991,0.1,22.622,750.667,28.3,0.292,3.403,0.206
+question_remboursement,5501,0.275,7.206,660.672,27.9,0.114,3.706,0.181
+devis,2496,0.125,14.682,610.76,27.1,0.137,3.626,0.167
+prise_en_charge_hospi,1609,0.08,17.896,479.905,27.6,0.114,3.67,0.132
+changement_situation,2486,0.124,10.061,416.858,27.0,0.085,3.705,0.114
+autre,2223,0.111,10.333,382.843,28.4,0.137,3.7,0.105
+resiliation,978,0.049,11.97,195.105,28.95,0.053,3.709,0.053
+attestation,2716,0.136,3.354,151.825,28.0,0.035,3.727,0.042

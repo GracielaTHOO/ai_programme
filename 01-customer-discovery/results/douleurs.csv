@@ -1,0 +1,14 @@
+douleur,libelle,nature,gestionnaire,superviseure,reclamations,dsi,dpo,adherent,nb_entretiens,gravite_moyenne,score
+peur_erreur_ia,Crainte qu'une IA réponde faux à un adhérent,contrainte,2,1,3,0,2,0,4,2.0,8.0
+recherche_info,Chercher l'information dans plusieurs outils,douleur,3,0,2,2,0,0,3,2.33,7.0
+reclamation_mal_routee,Réclamations noyées dans le flux standard,douleur,0,3,3,0,0,0,2,3.0,6.0
+conformite_donnees_sante,"Données de santé : RGPD, HDS, traçabilité",contrainte,0,0,0,3,3,0,2,2.67,5.33
+pieces_manquantes,"Pièce manquante découverte tard, aller-retour avec l'adhérent",douleur,3,0,0,0,0,2,2,2.5,5.0
+relances,Relances d'adhérents sans réponse ou mal compris,douleur,2,0,3,0,0,0,2,2.5,5.0
+courrier_numerisation,Courriers papier lents à numériser et indexer,douleur,0,2,0,2,0,0,2,2.0,4.0
+delai_reponse,Attendre plusieurs jours une réponse,douleur,0,0,0,0,0,3,1,3.0,3.0
+file_invisible,"Pas de vue sur la file, les priorités et les délais",douleur,0,3,0,0,0,0,1,3.0,3.0
+integration_si,"Outil de plus, non intégré au SI existant",contrainte,0,0,0,3,0,0,1,3.0,3.0
+tri_manuel,Lire et qualifier chaque demande à la main,douleur,0,3,0,0,0,0,1,2.5,2.5
+reponse_incomprehensible,Réponse générique ou jargonneuse,douleur,0,0,0,0,0,2,1,2.0,2.0
+reponses_repetitives,Rédiger encore et encore les mêmes réponses,douleur,2,0,0,0,0,0,1,2.0,2.0
