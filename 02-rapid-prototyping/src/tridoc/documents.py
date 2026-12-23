@@ -10,6 +10,7 @@ from __future__ import annotations
 import io
 import json
 import random
+import time
 from pathlib import Path
 
 import pypdfium2 as pdfium
@@ -20,6 +21,7 @@ from reportlab.pdfgen import canvas
 from tridoc.synth import Demande, Piece
 
 LARGEUR, HAUTEUR = A4
+DATE_PDF = time.gmtime(1_767_225_600)  # 1er janvier 2026, format attendu par Pillow
 # Paramètres de dégradation par niveau : résolution, rotation max (°), flou (rayon), grain,
 # qualité JPEG. « fort » imite une photo de téléphone en mauvaise lumière.
 NIVEAUX: dict[str, dict[str, tuple[float, float]]] = {
@@ -116,7 +118,16 @@ def numeriser(pdf: bytes, graine: int, niveau: str = "leger") -> bytes:
         images.append(Image.open(io.BytesIO(tampon.getvalue())))
     document.close()
     sortie = io.BytesIO()
-    images[0].save(sortie, format="PDF", resolution=dpi, save_all=True, append_images=images[1:])
+    # Dates fixes : sinon Pillow écrit l'heure courante et deux rendus diffèrent d'une seconde.
+    images[0].save(
+        sortie,
+        format="PDF",
+        resolution=dpi,
+        save_all=True,
+        append_images=images[1:],
+        creationDate=DATE_PDF,
+        modDate=DATE_PDF,
+    )
     return sortie.getvalue()
 
 
