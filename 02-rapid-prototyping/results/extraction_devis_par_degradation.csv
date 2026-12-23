@@ -1,0 +1,5 @@
+degradation,date,montant_total,part_secu,professionnel,reste_a_charge
+fort,0.4,0.2,0.1,1.0,0.4
+leger,1.0,1.0,1.0,1.0,1.0
+moyen,1.0,1.0,1.0,1.0,1.0
+natif,1.0,1.0,1.0,1.0,1.0

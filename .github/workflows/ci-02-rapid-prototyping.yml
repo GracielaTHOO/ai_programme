@@ -1,0 +1,61 @@
+name: "CI · 02 Rapid Prototyping"
+
+on:
+  push:
+    branches: [main, "claude/**", "semaine-*"]
+    paths:
+      - "02-rapid-prototyping/**"
+      - ".github/workflows/ci-02-rapid-prototyping.yml"
+  pull_request:
+    paths:
+      - "02-rapid-prototyping/**"
+      - ".github/workflows/ci-02-rapid-prototyping.yml"
+
+permissions:
+  contents: read
+
+defaults:
+  run:
+    working-directory: 02-rapid-prototyping
+
+jobs:
+  tests:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python-version: ["3.11", "3.13"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+          cache: pip
+          cache-dependency-path: 02-rapid-prototyping/pyproject.toml
+      - name: Installer Tesseract (OCR local)
+        run: sudo apt-get update -q && sudo apt-get install -y -q tesseract-ocr tesseract-ocr-fra
+      - name: Installer
+        run: pip install -e ".[dev]"
+      - name: Lint
+        run: |
+          ruff check .
+          ruff format --check .
+      - name: Tests
+        run: pytest --cov=tridoc --cov-report=term-missing --cov-fail-under=90
+      - name: Vérité terrain à jour
+        run: |
+          python -m tridoc generer --sans-fichiers
+          python -m tridoc generer --jeu entrainement --sans-fichiers
+          python -m tridoc generer-devis --sans-fichiers
+          git diff --exit-code data/ || (echo "data/ n'est pas à jour : lancez python -m tridoc generer --sans-fichiers" && exit 1)
+      - name: Qualité de l'OCR (60 premières demandes)
+        if: matrix.python-version == '3.13'
+        run: |
+          python -m tridoc generer --n 60
+          python -m tridoc ocr --n 60 --sortie ocr-ci
+      - name: Publier la mesure OCR
+        if: matrix.python-version == '3.13'
+        uses: actions/upload-artifact@v4
+        with:
+          name: ocr-qualite-rapid-prototyping
+          path: 02-rapid-prototyping/ocr-ci/
+          retention-days: 30
