@@ -33,15 +33,35 @@ class Page:
     texte: str
     methode: str  # "texte" (couche PDF), "ocr" (Tesseract) ou "message" (texte brut)
     duree_s: float
+    confiance: float = 100.0  # confiance moyenne de Tesseract (0-100) ; 100 hors OCR
 
 
 def _utile(texte: str) -> int:
     return sum(c.isalnum() for c in texte)
 
 
-def ocr_image(image, langue: str = LANGUE) -> str:
-    """OCR d'une image PIL avec Tesseract (segmentation automatique de la page)."""
-    return pytesseract.image_to_string(image, lang=langue, config="--psm 3")
+def ocr_image(image, langue: str = LANGUE) -> tuple[str, float]:
+    """OCR d'une image PIL : texte reconstitué ligne par ligne et confiance moyenne (0-100).
+
+    La confiance est la moyenne des confiances de Tesseract par mot, pondérée par la longueur
+    des mots ; 0 si aucun mot n'est reconnu. Elle sert à repérer les pages illisibles.
+    """
+    d = pytesseract.image_to_data(
+        image, lang=langue, config="--psm 3", output_type=pytesseract.Output.DICT
+    )
+    lignes: dict[tuple[int, int, int], list[str]] = {}
+    poids = total = 0.0
+    for i, mot in enumerate(d["text"]):
+        mot = mot.strip()
+        conf = float(d["conf"][i])
+        if not mot or conf < 0:
+            continue
+        cle = (d["block_num"][i], d["par_num"][i], d["line_num"][i])
+        lignes.setdefault(cle, []).append(mot)
+        poids += len(mot)
+        total += conf * len(mot)
+    texte = "\n".join(" ".join(mots) for _, mots in sorted(lignes.items()))
+    return texte, round(total / poids, 1) if poids else 0.0
 
 
 def extraire_pdf(chemin: Path, forcer_ocr: bool = False) -> list[Page]:
@@ -54,19 +74,12 @@ def extraire_pdf(chemin: Path, forcer_ocr: bool = False) -> list[Page]:
         for i, couche in enumerate(couches):
             debut = time.perf_counter()
             if not forcer_ocr and _utile(couche) >= SEUIL_COUCHE_TEXTE:
-                texte, methode = couche, "texte"
+                texte, methode, confiance = couche, "texte", 100.0
             else:
                 image = document[i].render(scale=DPI_OCR / 72).to_pil().convert("L")
-                texte, methode = ocr_image(image), "ocr"
-            pages.append(
-                Page(
-                    chemin.name,
-                    i + 1,
-                    texte.strip(),
-                    methode,
-                    round(time.perf_counter() - debut, 3),
-                )
-            )
+                (texte, confiance), methode = ocr_image(image), "ocr"
+            duree = round(time.perf_counter() - debut, 3)
+            pages.append(Page(chemin.name, i + 1, texte.strip(), methode, duree, confiance))
     finally:
         document.close()
     return pages

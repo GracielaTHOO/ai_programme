@@ -135,6 +135,7 @@ def ecrire_demande(demande: Demande, dossier: Path, graine: int) -> None:
     """Écrit une demande dans ``dossier/<id>/`` : message, pièces, ``meta.json``.
 
     ``meta.json`` contient ce que le SI fournirait (canal, date, objet), jamais la vérité terrain.
+    Pour un courrier, l'objet n'est connu qu'en lisant le scan : il est laissé vide.
     """
     rep = dossier / demande.id
     rep.mkdir(parents=True, exist_ok=True)
@@ -142,7 +143,7 @@ def ecrire_demande(demande: Demande, dossier: Path, graine: int) -> None:
         "id": demande.id,
         "canal": demande.canal,
         "date_reception": demande.date_reception,
-        "objet": demande.objet,
+        "objet": "" if demande.canal == "courrier" else demande.objet,
         "pieces": [],
     }
     if demande.canal == "courrier":

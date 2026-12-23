@@ -18,10 +18,12 @@ dependencies = [
     "pytesseract>=0.3.13",
     "reportlab>=4.2",
     "pillow>=10.4",
+    "scikit-learn>=1.5",
 ]
 
 [project.optional-dependencies]
 dev = ["pytest>=8", "pytest-cov>=5", "ruff>=0.6"]
+llm = ["anthropic"]
 
 [project.scripts]
 tridoc = "tridoc.cli:main"

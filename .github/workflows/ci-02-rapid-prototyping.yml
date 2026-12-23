@@ -45,6 +45,7 @@ jobs:
         run: |
           python -m tridoc generer --sans-fichiers
           python -m tridoc generer --jeu entrainement --sans-fichiers
+          python -m tridoc generer-devis --sans-fichiers
           git diff --exit-code data/ || (echo "data/ n'est pas à jour : lancez python -m tridoc generer --sans-fichiers" && exit 1)
       - name: Qualité de l'OCR (60 premières demandes)
         if: matrix.python-version == '3.13'

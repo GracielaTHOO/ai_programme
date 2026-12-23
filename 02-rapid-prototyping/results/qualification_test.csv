@@ -1,0 +1,301 @@
+id,motif_vrai,motif_pred,motif_confiance,recl_vrai,recl_pred,recl_proba,urg_vrai,urg_pred,sources_ok,message_lisible,extrait_motif,canal,duree_lecture_s,duree_qualif_s
+D0001,question_remboursement,question_remboursement,0.899,False,False,0.056,False,False,True,True,Je souhaiterais savoir si mes frais de podologue ouvrent droit à une participation de votre part.,email,0.0,0.004
+D0002,devis,devis,0.955,False,False,0.069,False,False,True,True,"Avant de commander mes lunettes, je souhaite connaître le montant remboursé sur ce devis.",email,0.0,0.009
+D0003,reclamation,reclamation,0.848,True,True,0.949,True,True,True,True,"Par la présente, je formule une réclamation au sujet de vos délais de traitement.",espace_adherent,0.0,0.003
+D0004,changement_situation,changement_situation,0.95,False,False,0.05,False,False,True,True,Merci de mettre à jour mes coordonnées bancaires avec le RIB joint.,email,0.0,0.005
+D0005,prise_en_charge_hospi,prise_en_charge_hospi,0.973,False,False,0.022,False,False,True,True,La clinique attend votre engagement de prise en charge pour les frais de séjour.,email,0.0,0.006
+D0006,autre,autre,0.891,False,False,0.03,False,False,True,True,Quels sont les horaires de votre agence de Bordeaux ?,email,0.0,0.006
+D0007,prise_en_charge_hospi,autre,0.184,False,False,0.165,False,False,True,False,,courrier,1.3,0.003
+D0008,changement_situation,changement_situation,0.978,False,False,0.037,False,False,True,True,Merci de mettre à jour mes coordonnées bancaires avec le RIB joint.,email,0.0,0.005
+D0009,question_remboursement,question_remboursement,0.93,False,False,0.018,False,False,True,True,"slt, la sécu m'a remboursé mais pas vous, il se passe quoi ?",email,0.0,0.005
+D0010,devis,devis,0.957,False,False,0.015,False,False,True,True,Je vous transmets le devis de mon opticien.,email,1.499,0.006
+D0011,devis,devis,0.891,False,False,0.043,False,False,True,True,Objet : Devis dentaire,courrier,1.377,0.003
+D0012,devis,devis,0.88,False,False,0.042,False,False,True,True,Voici l'estimation de mon opticien pour des verres progressifs : combien serai-je remboursée ?,espace_adherent,0.0,0.003
+D0013,attestation,attestation,0.971,False,False,0.032,False,False,True,True,"Mon pharmacien me demande une attestation de tiers payant, pouvez-vous me l'envoyer ?",espace_adherent,0.0,0.003
+D0014,question_remboursement,question_remboursement,0.863,False,False,0.058,False,False,True,True,Votre relevé mentionne un montant que je n'arrive pas à rapprocher de ce que j'ai,courrier,1.58,0.003
+D0015,question_remboursement,question_remboursement,0.848,True,True,0.852,False,False,True,True,Je n'ai toujours pas reçu le remboursement de ma consultation chez le spécialiste.,espace_adherent,0.0,0.003
+D0016,reclamation,reclamation,0.909,True,True,0.974,False,False,True,True,Je vous adresse une réclamation : mes cotisations ont été prélevées deux fois ce mois-ci.,email,0.0,0.005
+D0017,reclamation,reclamation,0.948,True,True,0.988,False,False,True,True,Je vous adresse une réclamation : mes cotisations ont été prélevées deux fois ce mois-ci.,espace_adherent,1.649,0.005
+D0018,attestation,attestation,0.954,False,False,0.021,False,False,True,True,"Mon employeur exige un justificatif d'adhésion à une complémentaire, pouvez-vous me le fournir ?",email,0.0,0.003
+D0019,autre,autre,0.852,False,False,0.059,False,False,True,True,Je n'arrive plus à me connecter à mon espace,courrier,1.606,0.003
+D0020,autre,autre,0.924,False,False,0.053,False,False,True,True,Pouvez-vous m'envoyer le détail des garanties des différentes formules ?,courrier,1.641,0.003
+D0021,reclamation,reclamation,0.935,True,True,0.987,False,False,True,True,Je souhaite déposer une réclamation officielle.,email,0.0,0.003
+D0022,autre,autre,0.937,False,False,0.028,False,False,True,True,Quels sont les horaires de votre agence de Bordeaux ?,espace_adherent,1.548,0.006
+D0023,changement_situation,changement_situation,0.713,True,True,0.907,True,True,True,True,"Suite à mon mariage, je vous demande de modifier mon nom d'usage.",email,1.466,0.005
+D0024,question_remboursement,question_remboursement,0.922,False,False,0.051,False,False,True,True,Objet : Remboursement,courrier,4.594,0.008
+D0025,attestation,attestation,0.963,False,False,0.044,False,False,True,True,Merci de m'adresser un certificat d'affiliation pour l'école de mes enfants.,email,0.0,0.003
+D0026,attestation,attestation,0.955,False,False,0.025,False,False,True,True,"J'ai besoin de ma carte de tiers payant pour l'année prochaine, je ne l'ai pas reçue.",espace_adherent,0.0,0.003
+D0027,attestation,attestation,0.937,False,False,0.027,False,False,True,True,Merci de me faire parvenir une attestation de mutuelle pour la crèche.,email,0.0,0.003
+D0028,attestation,attestation,0.96,False,False,0.026,False,False,True,True,"J'ai égaré ma carte d'adhérent, est-il possible d'en recevoir un duplicata ?",email,0.0,0.005
+D0029,prise_en_charge_hospi,prise_en_charge_hospi,0.976,False,False,0.044,False,False,True,True,"Je dois être opérée prochainement, pouvez-vous envoyer une prise en charge à la clinique ?",espace_adherent,0.0,0.006
+D0030,changement_situation,changement_situation,0.957,False,False,0.028,False,False,True,True,Merci de mettre à jour mes coordonnées bancaires avec le RIB joint.,email,0.0,0.005
+D0031,question_remboursement,question_remboursement,0.974,False,False,0.066,False,False,True,True,Votre relevé mentionne un montant que je n'arrive pas à rapprocher de ce que j'ai payé chez le médecin.,espace_adherent,1.286,0.008
+D0032,attestation,attestation,0.949,False,False,0.046,False,False,True,True,"J'ai égaré ma carte d'adhérent, est-il possible d'en recevoir un duplicata ?",email,0.0,0.003
+D0033,devis,devis,0.917,True,True,0.894,False,False,True,True,"Mon dentiste m'a remis un devis, merci de me confirmer le remboursement prévu.",email,0.0,0.006
+D0034,resiliation,resiliation,0.883,False,False,0.051,False,False,True,True,"Je souhaite résilier mon contrat, mon nouvel employeur me fait adhérer à sa mutuelle.",espace_adherent,1.508,0.006
+D0035,question_remboursement,question_remboursement,0.817,True,True,0.93,False,False,True,True,Votre relevé mentionne un montant que je n'arrive pas à rapprocher de ce que j'ai payé chez le médecin.,email,1.575,0.006
+D0036,autre,autre,0.184,False,False,0.165,False,False,True,False,,courrier,1.365,0.002
+D0037,changement_situation,changement_situation,0.97,False,False,0.036,False,False,True,True,"J'ai changé de banque, vous trouverez mon nouveau RIB ci-joint pour les remboursements.",email,0.0,0.005
+D0038,question_remboursement,question_remboursement,0.751,False,False,0.068,False,False,True,True,Objet : Remboursement,courrier,5.995,0.008
+D0039,attestation,attestation,0.929,False,False,0.053,False,False,True,True,Il me faut une preuve de couverture santé pour mon dossier administratif.,espace_adherent,0.0,0.003
+D0040,devis,devis,0.942,False,False,0.018,False,False,True,True,Objet : Devis lunettes,courrier,3.195,0.006
+D0041,question_remboursement,question_remboursement,0.938,False,False,0.097,True,True,True,True,Votre relevé mentionne un montant que je n'arrive pas à rapprocher de ce que j'ai payé chez le médecin.,email,2.754,0.011
+D0042,resiliation,resiliation,0.878,True,True,0.895,False,False,True,True,"Mon conjoint m'inscrit sur sa mutuelle d'entreprise, merci de mettre fin à mon contrat.",espace_adherent,0.0,0.003
+D0043,devis,devis,0.841,False,False,0.056,True,True,True,True,Pouvez-vous simuler la prise en charge du plan de traitement proposé par mon dentiste ?,email,0.0,0.006
+D0044,devis,devis,0.955,False,False,0.021,False,False,True,True,Je vous transmets le devis de mon opticien.,espace_adherent,2.017,0.008
+D0045,attestation,attestation,0.939,False,False,0.026,False,False,True,True,Merci de me faire parvenir une attestation de mutuelle pour la crèche.,espace_adherent,0.0,0.003
+D0046,reclamation,reclamation,0.962,True,True,0.986,False,False,True,True,Je souhaite signaler une erreur grave dans le traitement de mon dossier et obtenir réparation.,email,0.0,0.005
+D0047,autre,autre,0.923,False,False,0.05,False,False,True,True,"Je souhaite ajouter mon fils nouveau-né à mon contrat, comment faire ?",email,0.0,0.003
+D0048,question_remboursement,question_remboursement,0.875,True,True,0.907,False,False,True,True,Je vous envoie ma facture : quel montant allez-vous me rembourser ?,espace_adherent,0.0,0.005
+D0049,prise_en_charge_hospi,prise_en_charge_hospi,0.946,False,False,0.117,False,False,True,False,séjour en chnique ?,courrier,5.398,0.006
+D0050,autre,autre,0.877,False,False,0.068,False,False,True,True,"Ma fille vient de naître, comment la déclarer comme bénéficiaire ?",espace_adherent,0.0,0.003
+D0051,question_remboursement,autre,0.184,False,False,0.165,False,False,True,False,,courrier,3.939,0.002
+D0052,attestation,attestation,0.844,False,False,0.016,False,False,True,True,Pourriez-vous m'envoyer une attestation de droits à jour pour mon employeur ?,email,0.0,0.003
+D0053,question_remboursement,question_remboursement,0.915,False,False,0.046,False,False,True,True,Pourriez-vous m'indiquer pourquoi la part mutuelle,courrier,6.039,0.008
+D0054,question_remboursement,question_remboursement,0.918,True,True,0.897,False,False,True,True,Votre relevé mentionne un montant que je n'arrive pas à rapprocher de ce que j'ai payé chez le médecin.,email,0.0,0.005
+D0055,resiliation,resiliation,0.956,False,False,0.08,False,False,True,True,Je pars m'installer à l'étranger et je souhaite clôturer mon contrat.,email,0.0,0.003
+D0056,prise_en_charge_hospi,prise_en_charge_hospi,0.842,True,True,0.909,False,False,True,True,"Je dois être opérée prochainement, pouvez-vous envoyer une prise en charge à la clinique ?",espace_adherent,1.562,0.008
+D0057,changement_situation,changement_situation,0.928,False,False,0.125,False,False,True,True,"Nous avons déménagé, merci de noter notre nouvelle adresse.",espace_adherent,0.0,0.005
+D0058,question_remboursement,question_remboursement,0.854,True,True,0.891,False,False,True,True,Pourriez-vous m'indiquer pourquoi la part mutuelle de ma facture n'a pas été versée ?,email,1.296,0.003
+D0059,devis,devis,0.77,False,False,0.065,False,False,True,True,"L'audioprothésiste m'a remis une proposition chiffrée, pouvez-vous l'étudier ?",email,0.0,0.003
+D0060,autre,autre,0.922,False,False,0.035,False,False,True,True,Je voudrais recevoir mes relevés par courrier plutôt que par mail.,espace_adherent,0.0,0.003
+D0061,attestation,attestation,0.959,False,False,0.023,False,False,True,True,Pourriez-vous m'envoyer une attestation de droits à jour pour mon employeur ?,email,0.0,0.003
+D0062,question_remboursement,question_remboursement,0.918,False,False,0.027,True,True,True,True,"Bonjour, je ne retrouve pas le versement pour mes séances de kinésithérapie, pouvez-vous regarder ?",espace_adherent,0.0,0.008
+D0063,prise_en_charge_hospi,prise_en_charge_hospi,0.939,False,False,0.039,False,False,True,True,Pouvez-vous transmettre la prise en charge pour la chambre particulière lors de mon séjour en clinique ?,email,0.0,0.005
+D0064,question_remboursement,question_remboursement,0.909,False,False,0.02,False,False,True,True,"slt, la sécu m'a remboursé mais pas vous, il se passe quoi ?",espace_adherent,0.0,0.005
+D0065,devis,devis,0.955,False,False,0.034,False,False,True,True,"Avant de commander mes lunettes, je souhaite connaître le montant remboursé sur ce devis.",email,1.184,0.006
+D0066,autre,autre,0.944,False,False,0.031,False,False,True,True,Je n'arrive pas à réinitialiser mon mot de passe sur votre site.,email,0.0,0.005
+D0067,question_remboursement,question_remboursement,0.896,False,False,0.068,False,False,True,True,Votre relevé mentionne un montant que je n'arrive pas à rapprocher de ce que j'ai payé chez le médecin.,espace_adherent,1.358,0.006
+D0068,question_remboursement,question_remboursement,0.918,False,False,0.067,False,False,True,True,Votre relevé mentionne un montant que je n'arrive pas à rapprocher de ce que j'ai payé chez le médecin.,email,0.0,0.003
+D0069,question_remboursement,question_remboursement,0.843,False,False,0.016,False,False,True,True,"slt, la sécu m'a remboursé mais pas vous, il se passe quoi ?",email,1.322,0.005
+D0070,autre,autre,0.85,False,False,0.055,False,False,True,True,Pouvez-vous m'envoyer le détail des garanties des différentes formules ?,espace_adherent,0.0,0.003
+D0071,reclamation,reclamation,0.812,True,True,0.917,False,False,True,True,"téléphone, je demande réparation.",courrier,3.2,0.005
+D0072,devis,devis,0.952,False,False,0.023,False,False,True,True,"Mon dentiste m'a remis un devis, merci de me confirmer le remboursement prévu.",espace_adherent,0.0,0.006
+D0073,autre,autre,0.884,False,False,0.051,False,False,True,True,Je voudrais recevoir mes relevés par courrier plutôt que par mail.,email,0.0,0.005
+D0074,changement_situation,changement_situation,0.898,True,True,0.951,False,False,True,True,"Nous avons déménagé, merci de noter notre nouvelle adresse.",email,0.0,0.005
+D0075,changement_situation,changement_situation,0.972,False,False,0.065,False,False,True,True,"Nous avons déménagé, merci de noter notre nouvelle adresse.",espace_adherent,1.535,0.005
+D0076,attestation,attestation,0.897,False,False,0.047,False,False,True,True,Objet : Attestation,courrier,1.386,0.003
+D0077,question_remboursement,question_remboursement,0.946,False,False,0.043,False,False,True,True,Je vous envoie ma facture : quel montant allez-vous me rembourser ?,courrier,4.988,0.008
+D0078,devis,devis,0.956,False,False,0.08,False,False,True,True,"Voici le devis de mon dentiste pour une couronne, quelle sera ma prise en charge ?",email,0.0,0.006
+D0079,changement_situation,changement_situation,0.968,False,False,0.039,False,False,True,True,"J'ai changé de banque, vous trouverez mon nouveau RIB ci-joint pour les remboursements.",email,1.381,0.005
+D0080,question_remboursement,question_remboursement,0.909,False,False,0.033,False,False,True,True,"slt, la sécu m'a remboursé mais pas vous, il se passe quoi ?",espace_adherent,1.61,0.008
+D0081,devis,devis,0.961,False,False,0.085,False,False,True,True,"Avant de commander mes lunettes, je souhaite connaître le montant remboursé sur ce devis.",email,0.0,0.006
+D0082,reclamation,reclamation,0.938,True,True,0.985,False,False,True,True,Je suis très mécontent du traitement de mon dossier et j'envisage de saisir le médiateur.,espace_adherent,1.507,0.005
+D0083,changement_situation,changement_situation,0.872,False,False,0.166,True,True,True,True,"Nous avons déménagé, merci de noter notre nouvelle adresse.",espace_adherent,0.0,0.005
+D0084,reclamation,reclamation,0.925,True,True,0.977,False,False,True,True,"Votre conseiller m'a donné une information fausse au téléphone, je demande réparation.",email,0.0,0.003
+D0085,question_remboursement,question_remboursement,0.888,False,False,0.054,True,True,True,True,Pourriez-vous m'indiquer pourquoi la part mutuelle de ma facture n'a pas été versée ?,espace_adherent,0.0,0.003
+D0086,reclamation,reclamation,0.936,True,True,0.987,False,False,True,True,Je suis très mécontent du traitement de mon dossier et j'envisage de saisir le médiateur.,espace_adherent,0.0,0.003
+D0087,question_remboursement,question_remboursement,0.893,False,False,0.049,False,False,True,True,Je vous envoie ma facture : quel montant allez-vous me rembourser ?,email,0.0,0.005
+D0088,attestation,attestation,0.931,False,False,0.027,False,False,True,True,"Mon employeur exige un justificatif d'adhésion à une complémentaire, pouvez-vous me le fournir ?",email,0.0,0.005
+D0089,devis,devis,0.97,False,False,0.018,False,False,True,True,"Mon dentiste m'a remis un devis, merci de me confirmer le remboursement prévu.",email,0.0,0.008
+D0090,prise_en_charge_hospi,prise_en_charge_hospi,0.978,False,False,0.036,False,False,True,True,"Ma mère doit entrer en centre de rééducation, quelle démarche pour la prise en charge du séjour ?",email,0.0,0.008
+D0091,changement_situation,changement_situation,0.946,False,False,0.023,False,False,True,True,Veuillez utiliser dorénavant le compte bancaire indiqué sur le document joint.,espace_adherent,1.799,0.005
+D0092,devis,devis,0.821,False,False,0.045,True,True,True,True,Objet : Prise en charge devis,courrier,3.088,0.006
+D0093,prise_en_charge_hospi,prise_en_charge_hospi,0.948,False,False,0.035,False,False,True,True,"Ma mère doit entrer en centre de rééducation, quelle démarche pour la prise en charge du séjour ?",email,0.0,0.003
+D0094,attestation,attestation,0.904,False,False,0.04,False,False,True,True,Merci de me faire parvenir une attestation,courrier,1.596,0.003
+D0095,autre,autre,0.855,True,True,0.899,False,False,True,True,Existe-t-il une permanence dans ma ville où je pourrais vous rencontrer ?,email,0.0,0.003
+D0096,question_remboursement,question_remboursement,0.922,False,False,0.04,False,False,True,True,Votre relevé mentionne un montant que je n'arrive pas à rapprocher de ce que j'ai payé chez le médecin.,espace_adherent,1.108,0.008
+D0097,resiliation,resiliation,0.626,False,False,0.142,True,True,True,False,"céturer mon contrat Le rendez-vous 281 demain, merc de tre vie.",courrier,2.791,0.006
+D0098,attestation,attestation,0.76,True,True,0.925,False,False,True,True,Objet : Attestation,courrier,1.616,0.003
+D0099,reclamation,reclamation,0.94,True,True,0.984,False,False,True,True,Je souhaite déposer une réclamation officielle.,email,0.0,0.005
+D0100,reclamation,reclamation,0.932,True,True,0.987,False,False,True,True,Je souhaite déposer une réclamation officielle.,email,0.0,0.003
+D0101,prise_en_charge_hospi,prise_en_charge_hospi,0.968,False,False,0.062,False,False,True,True,L'établissement où je serai hospitalisé réclame votre accord avant mon entrée.,email,0.0,0.003
+D0102,attestation,attestation,0.887,False,False,0.028,False,False,True,True,Merci de me faire parvenir une attestation de mutuelle pour la crèche.,email,0.0,0.003
+D0103,question_remboursement,question_remboursement,0.894,False,False,0.023,False,False,True,True,"slt, la sécu m'a remboursé mais pas vous, il se passe quoi ?",email,1.271,0.005
+D0104,question_remboursement,question_remboursement,0.951,False,False,0.037,False,False,True,True,Pourriez-vous m'indiquer pourquoi la part mutuelle de ma facture n'a pas été versée ?,email,1.82,0.005
+D0105,question_remboursement,question_remboursement,0.944,False,False,0.023,False,False,True,True,"Le remboursement reçu ne correspond pas à ce que je pensais, pouvez-vous m'expliquer le calcul ?",espace_adherent,1.442,0.008
+D0106,question_remboursement,question_remboursement,0.889,False,False,0.023,False,False,True,True,Objet : Question remboursement,courrier,4.189,0.008
+D0107,resiliation,resiliation,0.971,False,False,0.053,False,False,True,True,Je pars m'installer à l'étranger et je souhaite clôturer mon contrat.,espace_adherent,0.0,0.008
+D0108,prise_en_charge_hospi,prise_en_charge_hospi,0.925,False,False,0.042,True,True,True,True,"Mon hospitalisation est programmée, la clinique me demande l'accord de prise en charge de la mutuelle.",email,1.542,0.005
+D0109,reclamation,reclamation,0.583,True,True,0.776,False,False,True,False,"Votre sance à contes une toute : On m & prélevé ui MONA erroné, je dernarase une",courrier,2.68,0.005
+D0110,question_remboursement,question_remboursement,0.967,False,False,0.046,False,False,True,True,Je vous envoie ma facture : quel montant allez-vous me rembourser ?,email,0.0,0.008
+D0111,autre,autre,0.895,False,False,0.038,False,False,True,True,Pouvez-vous m'envoyer le détail des garanties des différentes formules ?,email,0.0,0.003
+D0112,changement_situation,changement_situation,0.981,False,False,0.029,False,False,True,True,Merci de mettre à jour mes coordonnées bancaires avec le RIB joint.,espace_adherent,0.0,0.005
+D0113,autre,autre,0.85,False,False,0.053,False,False,True,True,"Ma fille vient de naître, comment la déclarer comme bénéficiaire ?",courrier,1.443,0.003
+D0114,question_remboursement,question_remboursement,0.902,False,False,0.03,True,True,True,True,"Le remboursement reçu ne correspond pas à ce que je pensais, pouvez-vous m'expliquer le calcul ?",email,1.483,0.008
+D0115,attestation,attestation,0.887,True,True,0.735,False,False,True,True,Merci de me faire parvenir une attestation de mutuelle pour la crèche.,espace_adherent,0.0,0.003
+D0116,changement_situation,changement_situation,0.799,False,False,0.04,True,True,True,True,"Je viens de déménager et j'ai aussi changé de compte bancaire, voici mon RIB.",courrier,3.095,0.006
+D0117,question_remboursement,question_remboursement,0.919,False,False,0.016,False,False,True,True,"Bonjour, je ne retrouve pas le versement pour mes séances de kinésithérapie, pouvez-vous regarder ?",espace_adherent,1.686,0.005
+D0118,changement_situation,changement_situation,0.946,False,False,0.036,False,False,True,True,nouveau RIB ci-joint pour les remboursements.,courrier,3.117,0.005
+D0119,attestation,attestation,0.904,False,False,0.033,False,False,True,True,Objet : Demande d'attestation,courrier,1.676,0.003
+D0120,prise_en_charge_hospi,prise_en_charge_hospi,0.938,False,False,0.032,False,False,True,True,La clinique attend votre engagement de prise en charge pour les frais de séjour.,email,1.565,0.008
+D0121,reclamation,reclamation,0.945,True,True,0.991,False,False,True,True,Je vous adresse une réclamation : mes cotisations ont été prélevées deux fois ce mois-ci.,espace_adherent,1.452,0.008
+D0122,question_remboursement,question_remboursement,0.939,True,True,0.842,False,False,True,True,"Le remboursement reçu ne correspond pas à ce que je pensais, pouvez-vous m'expliquer le calcul ?",espace_adherent,0.0,0.008
+D0123,devis,devis,0.91,False,False,0.039,False,False,True,False,Objet : Devis dentaire,courrier,2.953,0.003
+D0124,attestation,attestation,0.965,False,False,0.033,False,False,True,True,"Mon pharmacien me demande une attestation de tiers payant, pouvez-vous me l'envoyer ?",email,0.0,0.003
+D0125,changement_situation,changement_situation,0.853,False,False,0.055,False,False,True,False,Merci d'enregistrer mon nouveau relevé didenins,courrier,3.132,0.005
+D0126,devis,devis,0.886,False,False,0.106,True,True,True,True,Voici l'estimation de mon opticien pour des verres progressifs : combien serai-je remboursée ?,espace_adherent,1.254,0.006
+D0127,question_remboursement,question_remboursement,0.954,False,False,0.022,False,False,True,True,"slt, la sécu m'a remboursé mais pas vous, il se passe quoi ?",email,0.0,0.01
+D0128,changement_situation,changement_situation,0.879,False,False,0.088,True,True,True,True,Objet : RIB,courrier,3.335,0.005
+D0129,attestation,attestation,0.941,False,False,0.027,False,False,True,True,Pourriez-vous m'envoyer une attestation de droits à jour pour mon employeur ‘,courrier,1.033,0.003
+D0130,question_remboursement,question_remboursement,0.913,True,True,0.897,False,False,True,True,Je n'ai toujours pas reçu le remboursement de ma consultation chez le spécialiste.,espace_adherent,0.0,0.008
+D0131,attestation,attestation,0.918,False,False,0.027,False,False,True,True,Objet : Attestation,courrier,1.474,0.003
+D0132,question_remboursement,question_remboursement,0.928,False,False,0.038,False,False,True,True,"Le remboursement reçu ne correspond pas à ce que je pensais, pouvez-vous m'expliquer le calcul ?",email,0.0,0.003
+D0133,devis,devis,0.911,False,False,0.06,False,False,True,True,Pouvez-vous simuler la prise en charge du plan de traitement proposé par mon dentiste ?,email,0.0,0.006
+D0134,question_remboursement,question_remboursement,0.947,False,False,0.045,False,False,True,True,Je souhaiterais savoir si mes frais de podologue ouvrent droit à une participation de votre part.,email,1.446,0.003
+D0135,devis,devis,0.946,False,False,0.061,False,False,True,True,Objet : Devis dentaire,courrier,3.288,0.006
+D0136,devis,devis,0.968,False,False,0.031,False,False,True,True,Voici l'estimation de mon opticien pour des verres progressifs : combien serai-je remboursée ?,espace_adherent,1.518,0.005
+D0137,attestation,attestation,0.911,False,False,0.021,False,False,True,True,"Mon employeur exige un justificatif d'adhésion à une complémentaire, pouvez-vous me le fournir ?",email,0.0,0.005
+D0138,changement_situation,changement_situation,0.981,False,False,0.034,False,False,True,True,"Je viens de déménager et j'ai aussi changé de compte bancaire, voici mon RIB.",email,0.0,0.005
+D0139,autre,autre,0.921,False,False,0.049,False,False,True,True,Objet : Demande d'information,courrier,2.807,0.003
+D0140,question_remboursement,question_remboursement,0.28,False,True,0.728,False,False,True,False,Ja Par LES 2 RE 2),courrier,5.953,0.003
+D0141,changement_situation,changement_situation,0.882,False,False,0.041,False,False,True,True,"Suite à mon mariage, je vous demande de modifier mon nom d'usage.",espace_adherent,1.515,0.005
+D0142,attestation,attestation,0.908,False,False,0.082,True,True,True,True,Merci de m'adresser un certificat d'affiliation pour l'école de mes enfants.,email,0.0,0.003
+D0143,question_remboursement,question_remboursement,0.92,False,False,0.01,False,False,True,True,"Bonjour, je ne retrouve pas le versement pour mes séances de kinésithérapie, pouvez-vous regarder ?",email,1.47,0.005
+D0144,attestation,attestation,0.971,False,False,0.029,False,False,True,True,"J'ai besoin de ma carte de tiers payant pour l'année prochaine, je ne l'ai pas reçue.",email,0.0,0.003
+D0145,prise_en_charge_hospi,prise_en_charge_hospi,0.96,False,False,0.04,False,False,True,True,séjour en clinique ?,courrier,2.978,0.005
+D0146,devis,devis,0.935,False,False,0.037,False,False,True,True,Je vous transmets le devis de mon opticien.,espace_adherent,0.0,0.006
+D0147,changement_situation,changement_situation,0.864,False,False,0.056,True,True,True,True,Objet : Changement de coordonnées,courrier,4.843,0.008
+D0148,autre,autre,0.92,False,False,0.031,False,False,True,True,agence de Bordeaux ?,courrier,1.516,0.003
+D0149,question_remboursement,question_remboursement,0.898,False,False,0.04,False,False,True,True,Votre relevé mentionne un montant que je n'arrive pas à rapprocher de ce que j'ai payé chez le médecin.,email,0.0,0.003
+D0150,autre,autre,0.866,True,True,0.91,False,False,True,True,Je trouve ce traitement inacceptable et j'attends des excuses.,espace_adherent,0.0,0.003
+D0151,question_remboursement,question_remboursement,0.923,False,False,0.046,False,False,True,True,Objet : Remboursement,courrier,4.609,0.008
+D0152,prise_en_charge_hospi,prise_en_charge_hospi,0.935,False,False,0.024,False,False,True,True,La clinique attend votre engagement de prise en charge pour les frais de séjour.,espace_adherent,1.647,0.005
+D0153,question_remboursement,question_remboursement,0.852,True,True,0.923,False,False,True,True,"Bonjour, je ne retrouve pas le versement pour mes séances de kinésithérapie, pouvez-vous regarder ?",email,3.157,0.008
+D0154,resiliation,resiliation,0.805,False,False,0.073,False,False,True,True,Comment puis-je mettre un terme à la,courrier,1.56,0.003
+D0155,question_remboursement,question_remboursement,0.939,False,False,0.054,False,False,True,True,Votre relevé mentionne un montant que je n'arrive pas à rapprocher de ce que j'ai payé chez le médecin.,espace_adherent,0.0,0.005
+D0156,question_remboursement,question_remboursement,0.888,False,False,0.026,True,True,True,True,"Bonjour, je ne retrouve pas le versement pour mes séances de kinésithérapie, pouvez-vous regarder ?",email,1.313,0.005
+D0157,question_remboursement,question_remboursement,0.927,False,False,0.079,False,False,True,True,Votre relevé mentionne un montant que je n'arrive pas à rapprocher de ce que j'ai payé chez le médecin.,espace_adherent,0.0,0.008
+D0158,attestation,attestation,0.942,False,False,0.059,False,False,True,True,"J'ai égaré ma carte d'adhérent, est-il possible d'en recevoir un duplicata ?",email,0.0,0.003
+D0159,question_remboursement,question_remboursement,0.93,False,False,0.018,False,False,True,True,"slt, la sécu m'a remboursé mais pas vous, il se passe quoi ?",email,0.0,0.003
+D0160,attestation,attestation,0.895,True,True,0.947,False,False,True,True,"Mon pharmacien me demande une attestation de tiers payant, pouvez-vous me l'envoyer ?",email,0.0,0.003
+D0161,question_remboursement,question_remboursement,0.96,False,False,0.045,False,False,True,True,Je souhaiterais savoir si mes frais de podologue ouvrent droit à une participation de votre part.,email,0.0,0.008
+D0162,attestation,attestation,0.966,False,False,0.048,False,False,True,True,"J'ai besoin de ma carte de tiers payant pour l'année prochaine, je ne l'ai pas reçue.",email,0.0,0.003
+D0163,question_remboursement,question_remboursement,0.849,False,False,0.096,False,False,True,True,Je vous envoie ma facture : quel,courrier,4.326,0.008
+D0164,attestation,attestation,0.929,False,False,0.057,False,False,True,True,Merci de m'adresser un certificat d'affiliation pour l'école de mes enfants.,email,0.0,0.003
+D0165,autre,autre,0.934,False,False,0.038,False,False,True,True,Je n'arrive plus à me connecter à mon espace adhérent.,espace_adherent,0.0,0.003
+D0166,autre,autre,0.953,False,False,0.035,False,False,True,True,Je n'arrive pas à réinitialiser mon mot de passe sur votre site.,email,0.0,0.003
+D0167,prise_en_charge_hospi,prise_en_charge_hospi,0.939,False,False,0.033,False,False,True,True,Pouvez-vous transmettre la prise en charge pour la chambre particulière lors de mon séjour en clinique ?,email,1.555,0.003
+D0168,question_remboursement,question_remboursement,0.933,False,False,0.067,False,False,True,True,Je vous envoie ma facture : quel montant allez-vous me rembourser ?,espace_adherent,0.0,0.008
+D0169,question_remboursement,question_remboursement,0.803,False,False,0.024,True,True,True,True,"slt, la sécu m'a remboursé mais pas vous, il se passe quoi ?",espace_adherent,0.0,0.005
+D0170,question_remboursement,question_remboursement,0.919,False,False,0.044,False,False,True,True,Je n'ai toujours pas reçu le remboursement de ma consultation chez le spécialiste.,email,0.0,0.005
+D0171,attestation,attestation,0.792,False,False,0.087,True,True,True,True,Merci de me faire parvenir une attestation de mutuelle pour la crèche.,email,0.0,0.003
+D0172,devis,devis,0.789,False,False,0.069,False,False,True,False,Prise en charge devis,courrier,3.265,0.006
+D0173,reclamation,reclamation,0.794,True,True,0.935,True,True,True,True,"Votre conseiller m'a donné une information fausse au téléphone, je demande réparation.",email,0.0,0.003
+D0174,autre,autre,0.858,False,False,0.032,False,False,True,True,Je n'arrive pas à réinitialiser mon mot de passe sur votre site.,email,0.0,0.003
+D0175,devis,devis,0.945,False,False,0.026,False,False,True,True,"Mon dentiste m'a remis un devis, merci de me confirmer le remboursement prévu.",espace_adherent,0.0,0.008
+D0176,reclamation,reclamation,0.904,True,True,0.961,False,False,True,True,"Votre conseiller m'a donné une information fausse au téléphone, je demande réparation.",espace_adherent,0.0,0.003
+D0177,devis,devis,0.95,False,False,0.073,False,False,True,True,"Avant de commander mes lunettes, je souhaite connaître le montant remboursé sur ce devis.",email,1.56,0.006
+D0178,reclamation,reclamation,0.927,True,True,0.981,False,False,True,True,Je déplore l'attitude de votre conseillère lors de mon appel et je souhaite que ce soit pris en compte.,email,0.0,0.003
+D0179,attestation,attestation,0.967,False,False,0.039,False,False,True,True,"J'ai besoin de ma carte de tiers payant pour l'année prochaine, je ne l'ai pas reçue.",espace_adherent,0.0,0.003
+D0180,autre,autre,0.951,False,False,0.028,False,False,True,True,Quels sont les horaires de votre agence de Bordeaux ?,espace_adherent,0.0,0.003
+D0181,prise_en_charge_hospi,prise_en_charge_hospi,0.909,False,False,0.062,False,False,True,True,Pouvez-vous transmettre la prise en charge pour la chambre particulière lors de mon séjour en clinique ?,espace_adherent,1.485,0.006
+D0182,question_remboursement,question_remboursement,0.872,False,False,0.01,False,False,True,True,"Bonjour, je ne retrouve pas le versement pour mes séances de kinésithérapie, pouvez-vous regarder ?",espace_adherent,0.0,0.005
+D0183,question_remboursement,question_remboursement,0.953,False,False,0.034,False,False,True,True,Pourriez-vous m'indiquer pourquoi la part mutuelle de ma facture n'a pas été versée ?,espace_adherent,1.491,0.005
+D0184,prise_en_charge_hospi,prise_en_charge_hospi,0.911,False,False,0.047,False,False,True,True,Je vous joins le compte rendu du chirurgien pour la demande de prise en charge hospitalière.,espace_adherent,1.638,0.006
+D0185,attestation,attestation,0.919,False,False,0.039,False,False,True,True,"J'ai égaré ma carte d'adhérent, est-il possible d'en recevoir un duplicata ?",email,0.0,0.003
+D0186,reclamation,reclamation,0.928,True,True,0.981,False,False,True,True,Je déplore l'attitude de votre conseillère lors de mon appel et je souhaite que ce soit pris en compte.,email,0.0,0.003
+D0187,question_remboursement,question_remboursement,0.943,False,False,0.051,False,False,True,True,Je n'ai toujours pas reçu le remboursement de ma consultation chez le spécialiste.,email,0.0,0.005
+D0188,question_remboursement,question_remboursement,0.927,False,False,0.026,False,False,True,True,"Le remboursement reçu ne correspond pas à ce que je pensais, pouvez-vous m'expliquer le calcul ?",espace_adherent,3.36,0.01
+D0189,question_remboursement,question_remboursement,0.946,False,False,0.031,False,False,True,True,Pourriez-vous m'indiquer pourquoi la part mutuelle de ma facture n'a pas été versée ?,email,0.0,0.003
+D0190,attestation,attestation,0.979,False,False,0.036,False,False,True,True,"J'ai besoin de ma carte de tiers payant pour l'année prochaine, je ne l'ai pas reçue.",espace_adherent,0.0,0.003
+D0191,devis,devis,0.969,False,False,0.015,False,False,True,True,Voici l'estimation de mon opticien pour des verres progressifs : combien serai-je remboursée ?,email,0.0,0.006
+D0192,question_remboursement,question_remboursement,0.943,False,False,0.044,False,False,True,True,Je vous envoie ma facture : quel montant allez-vous me rembourser ?,email,0.0,0.005
+D0193,attestation,attestation,0.971,False,False,0.034,False,False,True,True,"Mon pharmacien me demande une attestation de tiers payant, pouvez-vous me l'envoyer ?",espace_adherent,0.0,0.003
+D0194,question_remboursement,question_remboursement,0.86,False,False,0.115,True,True,True,True,Votre relevé mentionne un montant que je n'arrive pas à rapprocher de ce que j'ai payé chez le médecin.,email,0.0,0.005
+D0195,devis,devis,0.922,False,False,0.049,False,False,True,True,Objet : Devis dentaire,courrier,1.514,0.003
+D0196,prise_en_charge_hospi,prise_en_charge_hospi,0.841,False,False,0.045,True,True,True,True,Je vous joins le compte rendu du chirurgien pour la demande de prise en charge,courrier,5.2,0.008
+D0197,prise_en_charge_hospi,prise_en_charge_hospi,0.91,False,False,0.051,True,True,True,True,envoyer une prise en charge à la clinique ?,courrier,3.504,0.006
+D0198,changement_situation,changement_situation,0.885,False,False,0.076,False,False,True,True,"Mon numéro de téléphone et mon adresse mail ont changé, merci de mettre mon dossier à jour.",espace_adherent,1.394,0.005
+D0199,question_remboursement,question_remboursement,0.952,False,False,0.037,False,False,True,True,Je souhaiterais savoir si mes frais de podologue ouvrent droit à une participation de votre part.,email,1.475,0.006
+D0200,changement_situation,changement_situation,0.938,False,False,0.091,True,False,True,False,Objet : Changement de coordonnées,courrier,3.133,0.005
+D0201,reclamation,reclamation,0.928,True,True,0.958,False,False,True,False,réparation.,courrier,2.664,0.005
+D0202,attestation,attestation,0.927,False,False,0.02,False,False,True,True,Pourriez-vous m'envoyer une attestation de droits à jour pour mon employeur ?,email,0.0,0.005
+D0203,changement_situation,changement_situation,0.959,False,False,0.039,False,False,True,True,RIB ci-joint pour les remboursements.,courrier,3.27,0.005
+D0204,devis,devis,0.88,False,False,0.046,False,False,True,True,Objet : Prise en charge devis,courrier,3.135,0.006
+D0205,changement_situation,changement_situation,0.934,False,False,0.04,False,False,True,True,Objet : RIB,courrier,2.791,0.005
+D0206,changement_situation,changement_situation,0.88,False,False,0.087,False,False,True,True,"Nous avons déménagé, merci de noter notre nouvelle adresse.",email,0.0,0.005
+D0207,question_remboursement,question_remboursement,0.96,False,False,0.045,False,False,True,True,Je souhaiterais savoir si mes frais de podologue ouvrent droit à une participation de votre part.,email,1.52,0.008
+D0208,attestation,attestation,0.946,False,False,0.027,False,False,True,True,Objet : Tiers payant,courrier,1.719,0.003
+D0209,attestation,attestation,0.888,False,False,0.021,False,False,True,True,"Mon employeur exige un justificatif d'adhésion à une complémentaire, pouvez-vous me le fournir ?",espace_adherent,0.0,0.003
+D0210,autre,autre,0.906,False,False,0.039,False,False,True,True,Je n'arrive plus à me connecter à mon espace adhérent.,courrier,1.688,0.003
+D0211,question_remboursement,question_remboursement,0.875,False,False,0.086,True,True,True,True,Je vous envoie ma facture : quel montant allez-vous me rembourser ?,espace_adherent,1.573,0.005
+D0212,changement_situation,changement_situation,0.93,True,True,0.85,False,False,True,True,"Je viens de déménager et j'ai aussi changé de compte bancaire, voici mon RIB.",email,0.0,0.005
+D0213,devis,devis,0.977,False,False,0.045,False,False,True,True,"Voici le devis de mon dentiste pour une couronne, quelle sera ma prise en charge ?",email,0.0,0.006
+D0214,autre,autre,0.914,False,False,0.044,False,False,True,True,"Je souhaite ajouter mon fils nouveau-né à mon contrat, comment faire ?",email,0.0,0.003
+D0215,question_remboursement,question_remboursement,0.962,False,False,0.034,False,False,True,True,"Le remboursement reçu ne correspond pas à ce que je pensais, pouvez-vous m'expliquer le calcul ?",email,0.0,0.005
+D0216,question_remboursement,question_remboursement,0.834,False,False,0.032,False,False,True,True,"slt, la sécu m'a remboursé mais pas vous, il se passe quoi ?",espace_adherent,1.59,0.005
+D0217,reclamation,reclamation,0.931,True,True,0.972,False,False,True,True,Je souhaite signaler une erreur grave dans le traitement de mon dossier et obtenir réparation.,email,0.0,0.008
+D0218,devis,devis,0.961,False,False,0.049,False,False,True,True,"Voici le devis de mon dentiste pour une couronne, quelle sera ma prise en charge ?",email,1.587,0.006
+D0219,autre,autre,0.925,False,False,0.049,False,False,True,True,Existe-t-il une permanence dans ma ville où je pourrais vous rencontrer ?,espace_adherent,0.0,0.003
+D0220,question_remboursement,question_remboursement,0.949,False,False,0.038,False,False,True,True,Je souhaiterais savoir si mes frais de podologue ouvrent droit à une participation de votre part.,email,4.739,0.011
+D0221,question_remboursement,question_remboursement,0.951,False,False,0.041,False,False,True,True,Je vous envoie ma facture : quel montant allez-vous me rembourser ?,espace_adherent,0.0,0.005
+D0222,changement_situation,changement_situation,0.947,False,False,0.023,False,False,True,True,Veuillez utiliser dorénavant le compte bancaire indiqué sur le document joint.,email,0.0,0.005
+D0223,autre,autre,0.853,False,False,0.027,False,False,True,True,"Ma fille vient de naître, comment la déclarer comme",courrier,1.784,0.003
+D0224,prise_en_charge_hospi,prise_en_charge_hospi,0.892,False,False,0.098,True,True,True,True,"Je dois être opérée prochainement, pouvez-vous envoyer une prise en charge à la clinique ?",email,2.063,0.008
+D0225,devis,devis,0.964,False,False,0.07,False,False,True,True,"Avant de commander mes lunettes, je souhaite connaître le montant remboursé sur ce devis.",email,0.0,0.006
+D0226,question_remboursement,question_remboursement,0.929,False,False,0.046,False,False,True,True,Je vous envoie ma facture : quel montant allez-vous me rembourser ?,email,0.0,0.005
+D0227,attestation,attestation,0.971,False,False,0.07,False,False,True,True,Merci de m'adresser un certificat d'affiliation pour l'école de mes enfants.,email,0.0,0.003
+D0228,devis,devis,0.948,False,False,0.03,False,False,True,True,Je vous transmets le devis de mon opticien.,espace_adherent,0.0,0.006
+D0229,attestation,attestation,0.927,False,False,0.086,True,True,True,True,Merci de m'adresser un certificat d'affiliation pour l'école de mes enfants.,espace_adherent,0.0,0.003
+D0230,prise_en_charge_hospi,prise_en_charge_hospi,0.963,False,False,0.045,False,False,True,True,Pouvez-vous transmettre la prise en charge pour la chambre particulière lors de mon séjour en clinique ?,email,0.0,0.005
+D0231,reclamation,reclamation,0.945,True,True,0.988,False,False,True,True,Je suis très mécontent du traitement de mon dossier et j'envisage de saisir le médiateur.,espace_adherent,0.0,0.003
+D0232,reclamation,reclamation,0.737,True,True,0.893,False,False,True,False,Objet : Contestation,courrier,3.277,0.005
+D0233,resiliation,resiliation,0.819,False,False,0.053,False,False,True,True,mon adhésion à l'échéance.,courrier,5.34,0.008
+D0234,prise_en_charge_hospi,prise_en_charge_hospi,0.846,True,True,0.955,False,False,True,True,"Je dois être opérée prochainement, pouvez-vous envoyer une prise en charge à la clinique ?",espace_adherent,0.0,0.003
+D0235,attestation,attestation,0.936,False,False,0.024,False,False,True,True,Pourriez-vous m'envoyer une attestation de droits à jour pour mon employeur ?,espace_adherent,0.0,0.003
+D0236,question_remboursement,question_remboursement,0.772,False,False,0.019,False,False,True,True,"slt, la sécu m'a remboursé mais pas vous,",courrier,4.714,0.005
+D0237,changement_situation,changement_situation,0.859,False,False,0.035,False,False,True,True,Veuillez utiliser dorénavant le compte bancaire indiqué sur le document joint.,courrier,1.652,0.003
+D0238,autre,autre,0.901,False,False,0.059,False,False,True,True,Je n'arrive plus à me connecter à mon espace adhérent.,email,0.0,0.003
+D0239,question_remboursement,question_remboursement,0.859,False,False,0.104,False,False,True,True,Votre relevé mentionne un montant que je n'arrive pas à rapprocher de ce que j'ai payé chez le médecin.,email,0.0,0.005
+D0240,devis,devis,0.948,False,False,0.047,False,False,True,True,"Voici le devis de mon dentiste pour une couronne, quelle sera ma prise en charge ?",email,1.548,0.008
+D0241,autre,autre,0.853,True,True,0.93,False,False,True,True,"Ma fille vient de naître, comment la déclarer comme bénéficiaire ?",email,0.0,0.003
+D0242,resiliation,resiliation,0.956,False,False,0.038,False,False,True,True,Comment puis-je mettre un terme à la garantie de mon enfant devenu étudiant ?,espace_adherent,0.0,0.005
+D0243,reclamation,reclamation,0.858,True,True,0.947,True,True,True,True,Je souhaite déposer une réclamation officielle.,email,1.441,0.005
+D0244,question_remboursement,question_remboursement,0.952,False,False,0.058,False,False,True,True,Votre relevé mentionne un montant que je n'arrive pas à rapprocher de ce que j'ai payé chez le médecin.,espace_adherent,0.0,0.005
+D0245,question_remboursement,question_remboursement,0.89,False,False,0.059,False,False,True,True,Je n'ai toujours pas reçu le remboursement de ma,courrier,5.27,0.008
+D0246,question_remboursement,question_remboursement,0.875,False,False,0.098,True,True,True,True,Pourriez-vous m'indiquer pourquoi la part mutuelle de ma facture n'a pas été versée ?,email,1.668,0.005
+D0247,changement_situation,changement_situation,0.955,False,False,0.056,False,False,True,True,"Mon numéro de téléphone et mon adresse mail ont changé, merci de mettre mon dossier à jour.",email,0.0,0.005
+D0248,resiliation,resiliation,0.915,True,True,0.926,False,False,True,True,"Mon conjoint m'inscrit sur sa mutuelle d'entreprise, merci de mettre fin à mon contrat.",email,2.984,0.008
+D0249,prise_en_charge_hospi,prise_en_charge_hospi,0.933,False,False,0.076,False,False,True,True,L'établissement où je serai hospitalisé réclame votre accord avant mon entrée.,espace_adherent,0.0,0.006
+D0250,autre,autre,0.915,False,False,0.054,False,False,True,True,"Je souhaite ajouter mon fils nouveau-né à mon contrat, comment faire ?",email,1.72,0.005
+D0251,question_remboursement,question_remboursement,0.906,False,False,0.012,False,False,True,True,Objet : Ma facture,courrier,3.521,0.005
+D0252,question_remboursement,question_remboursement,0.9,False,False,0.043,False,False,True,True,Je vous envoie ma facture : quel montant allez-vous me rembourser ?,email,0.0,0.008
+D0253,changement_situation,changement_situation,0.976,False,False,0.02,False,False,True,True,"Suite à mon mariage, je vous demande de modifier mon nom d'usage.",espace_adherent,0.0,0.005
+D0254,devis,devis,0.888,False,False,0.042,False,False,True,True,Objet : Devis,courrier,3.367,0.006
+D0255,reclamation,reclamation,0.858,True,True,0.944,False,False,True,True,Objet : Réclamation,courrier,5.138,0.008
+D0256,question_remboursement,question_remboursement,0.927,False,False,0.025,False,False,True,True,Pourriez-vous m'indiquer pourquoi la part mutuelle,courrier,5.271,0.006
+D0257,attestation,attestation,0.95,False,False,0.034,False,False,True,True,Objet : Demande d'attestation,courrier,1.774,0.003
+D0258,question_remboursement,question_remboursement,0.964,False,False,0.013,False,False,True,True,"Bonjour, je ne retrouve pas le versement pour mes séances de kinésithérapie, pouvez-vous regarder ?",espace_adherent,0.0,0.011
+D0259,changement_situation,changement_situation,0.961,False,False,0.069,False,False,True,True,"Mon numéro de téléphone et mon adresse mail ont changé, merci de mettre mon dossier à jour.",espace_adherent,0.0,0.005
+D0260,question_remboursement,question_remboursement,0.965,False,False,0.055,False,False,True,True,Votre relevé mentionne un montant que je n'arrive pas à rapprocher de ce que j'ai payé chez le médecin.,espace_adherent,0.0,0.005
+D0261,devis,devis,0.971,False,False,0.016,False,False,True,True,Voici l'estimation de mon opticien pour des verres progressifs : combien serai-je remboursée ?,email,1.951,0.003
+D0262,changement_situation,changement_situation,0.932,False,False,0.072,True,True,True,True,Merci de mettre à jour mes coordonnées bancaires avec le RIB joint.,espace_adherent,0.0,0.008
+D0263,attestation,attestation,0.896,False,False,0.062,False,False,True,True,Merci de m'adresser un certificat d'affiliation pour l'école de mes enfants.,email,0.0,0.005
+D0264,prise_en_charge_hospi,prise_en_charge_hospi,0.914,False,False,0.051,True,True,True,True,"Je dois être opérée prochainement, pouvez-vous envoyer une prise en charge à la clinique ?",email,0.0,0.003
+D0265,attestation,attestation,0.953,False,False,0.027,False,False,True,True,Merci de me faire parvenir une attestation de mutuelle pour la crèche.,email,0.0,0.003
+D0266,resiliation,resiliation,0.969,False,False,0.035,False,False,True,True,Comment puis-je mettre un terme à la garantie de mon enfant devenu étudiant ?,espace_adherent,0.0,0.005
+D0267,attestation,attestation,0.963,False,False,0.03,False,False,True,True,Objet : Demande d'attestation,courrier,1.826,0.003
+D0268,question_remboursement,question_remboursement,0.972,False,False,0.009,False,False,True,True,"Bonjour, je ne retrouve pas le versement pour mes séances de kinésithérapie, pouvez-vous regarder ?",email,1.879,0.005
+D0269,attestation,attestation,0.91,False,False,0.058,False,False,True,True,Objet : Tiers payant,courrier,1.883,0.003
+D0270,attestation,attestation,0.948,False,False,0.032,False,False,True,True,"Mon employeur exige un justificatif d'adhésion à une complémentaire, pouvez-vous me le fournir ?",email,0.0,0.003
+D0271,devis,devis,0.955,False,False,0.063,False,False,True,True,"L'audioprothésiste m'a remis une proposition chiffrée, pouvez-vous l'étudier ?",email,0.0,0.006
+D0272,changement_situation,changement_situation,0.967,False,False,0.037,False,False,True,True,"J'ai changé de banque, vous trouverez mon nouveau RIB ci-joint pour les remboursements.",email,1.797,0.005
+D0273,attestation,attestation,0.967,False,False,0.014,False,False,True,True,Pourriez-vous m'envoyer une attestation de droits à jour pour mon employeur ?,espace_adherent,0.0,0.003
+D0274,changement_situation,changement_situation,0.957,False,False,0.039,False,False,True,True,"Nous avons déménagé, merci de noter notre nouvelle adresse.",email,0.0,0.003
+D0275,question_remboursement,question_remboursement,0.942,False,False,0.016,False,False,True,True,"slt, la sécu m'a remboursé mais pas vous, il se passe quoi ?",email,3.322,0.008
+D0276,devis,devis,0.922,False,False,0.057,False,False,True,True,Objet : Devis dentaire,courrier,1.89,0.003
+D0277,question_remboursement,question_remboursement,0.956,False,False,0.054,False,False,True,True,Votre relevé mentionne un montant que je n'arrive pas à rapprocher de ce que j'ai payé chez le médecin.,espace_adherent,0.0,0.008
+D0278,question_remboursement,question_remboursement,0.967,False,False,0.078,False,False,True,True,Je souhaiterais savoir si mes frais de podologue ouvrent droit à une participation de votre part.,email,3.688,0.01
+D0279,autre,autre,0.897,False,False,0.043,False,False,True,True,"Je souhaite ajouter mon fils nouveau-né à mon contrat, comment faire ?",email,1.882,0.003
+D0280,reclamation,reclamation,0.944,True,True,0.988,False,False,True,True,Je souhaite déposer une réclamation officielle.,email,1.231,0.005
+D0281,question_remboursement,question_remboursement,0.948,False,False,0.055,False,False,True,True,Votre relevé mentionne un montant que je n'arrive pas à rapprocher de ce que j'ai payé chez le médecin.,email,0.0,0.005
+D0282,question_remboursement,question_remboursement,0.904,False,False,0.03,False,False,True,True,Objet : Ma facture,courrier,4.96,0.005
+D0283,changement_situation,changement_situation,0.881,False,False,0.075,False,False,True,True,nouveau RIB ci-joint pour les remboursements.,courrier,3.237,0.005
+D0284,attestation,attestation,0.96,False,False,0.051,False,False,True,True,Merci de m'adresser un certificat d'affiliation pour l'école de mes enfants.,email,0.0,0.003
+D0285,attestation,attestation,0.933,False,False,0.037,False,False,True,True,Il me faut une preuve de couverture santé pour mon dossier administratif.,espace_adherent,0.0,0.003
+D0286,changement_situation,changement_situation,0.944,False,False,0.024,False,False,True,True,Merci d'enregistrer mon nouveau relevé d'identité bancaire.,espace_adherent,3.08,0.005
+D0287,question_remboursement,question_remboursement,0.924,False,False,0.011,True,True,True,True,"Bonjour, je ne retrouve pas le versement pour mes séances de kinésithérapie, pouvez-vous regarder ?",email,1.289,0.008
+D0288,reclamation,reclamation,0.947,True,True,0.986,False,False,True,True,"Votre service a commis une faute : on m'a prélevé un montant erroné, je demande une régularisation immédiate.",email,0.0,0.005
+D0289,question_remboursement,question_remboursement,0.877,False,False,0.02,False,False,True,True,Objet : Question remboursement,courrier,5.269,0.008
+D0290,question_remboursement,question_remboursement,0.853,False,False,0.106,True,True,True,True,Je souhaiterais savoir si mes frais de podologue ouvrent droit à une participation de votre part.,email,2.021,0.008
+D0291,resiliation,resiliation,0.763,True,True,0.94,True,True,True,True,Je pars m'installer à l'étranger et je souhaite clôturer mon contrat.,email,0.0,0.003
+D0292,question_remboursement,question_remboursement,0.922,False,False,0.057,False,False,True,True,Je vous envoie ma facture : quel montant allez-vous me rembourser ?,email,0.0,0.003
+D0293,question_remboursement,question_remboursement,0.886,False,False,0.027,False,False,True,True,"slt, la sécu m'a remboursé mais pas vous, il se passe quoi ?",email,0.0,0.005
+D0294,question_remboursement,question_remboursement,0.935,False,False,0.056,False,False,True,True,Votre relevé mentionne un montant que je n'arrive pas à rapprocher de ce que j'ai payé chez le médecin.,email,1.58,0.003
+D0295,question_remboursement,question_remboursement,0.886,False,False,0.028,False,False,True,True,"Le remboursement reçu ne correspond pas à ce que je pensais, pouvez-vous m'expliquer le calcul ?",email,0.0,0.003
+D0296,question_remboursement,question_remboursement,0.746,False,False,0.028,False,False,True,True,"Bonjour, j'ai payé une séance d'ostéopathie,",courrier,4.063,0.003
+D0297,question_remboursement,question_remboursement,0.849,False,False,0.078,False,False,True,True,Votre relevé mentionne un montant que je n'arrive,courrier,3.28,0.005
+D0298,changement_situation,changement_situation,0.872,True,True,0.949,False,False,True,True,"J'ai changé de banque, vous trouverez mon nouveau RIB ci-joint pour les remboursements.",email,0.0,0.008
+D0299,devis,devis,0.826,False,False,0.085,True,True,True,True,"L'audioprothésiste m'a remis une proposition chiffrée, pouvez-vous l'étudier ?",email,0.0,0.006
+D0300,question_remboursement,question_remboursement,0.895,False,False,0.025,True,True,True,True,"Bonjour, je ne retrouve pas le versement pour mes séances de kinésithérapie, pouvez-vous regarder ?",email,0.0,0.005

@@ -374,6 +374,13 @@ def _fabriquer_piece(
 
 CORPS: dict[str, tuple[str, ...]] = {
     "question_remboursement": (
+        "Bonjour, je ne retrouve pas le versement pour mes séances de kinésithérapie, "
+        "pouvez-vous regarder ?",
+        "slt, la sécu m'a remboursé mais pas vous, il se passe quoi ?",
+        "Je souhaiterais savoir si mes frais de podologue ouvrent droit à une participation de "
+        "votre part.",
+        "Votre relevé mentionne un montant que je n'arrive pas à rapprocher de ce que j'ai payé "
+        "chez le médecin.",
         "Je n'ai toujours pas reçu le remboursement de ma consultation chez le spécialiste. "
         "Pouvez-vous me dire où en est le dossier ?",
         "Pourriez-vous m'indiquer pourquoi la part mutuelle de ma facture n'a pas été versée ? "
@@ -384,12 +391,23 @@ CORPS: dict[str, tuple[str, ...]] = {
         "Bonjour, j'ai payé une séance d'ostéopathie, est-elle prise en charge par mon contrat ?",
     ),
     "attestation": (
+        "Mon employeur exige un justificatif d'adhésion à une complémentaire, pouvez-vous me le "
+        "fournir ?",
+        "J'ai égaré ma carte d'adhérent, est-il possible d'en recevoir un duplicata ?",
+        "Merci de m'adresser un certificat d'affiliation pour l'école de mes enfants.",
+        "Il me faut une preuve de couverture santé pour mon dossier administratif.",
         "Pourriez-vous m'envoyer une attestation de droits à jour pour mon employeur ?",
         "J'ai besoin de ma carte de tiers payant pour l'année prochaine, je ne l'ai pas reçue.",
         "Merci de me faire parvenir une attestation de mutuelle pour la crèche.",
         "Mon pharmacien me demande une attestation de tiers payant, pouvez-vous me l'envoyer ?",
     ),
     "devis": (
+        "L'audioprothésiste m'a remis une proposition chiffrée, pouvez-vous l'étudier ?",
+        "Avant de signer chez l'orthodontiste, j'aimerais connaître votre participation sur son "
+        "estimation.",
+        "Voici l'estimation de mon opticien pour des verres progressifs : combien serai-je "
+        "remboursée ?",
+        "Pouvez-vous simuler la prise en charge du plan de traitement proposé par mon dentiste ?",
         "Je vous transmets le devis de mon opticien. Pouvez-vous me dire combien la mutuelle "
         "prendra en charge ?",
         "Voici le devis de mon dentiste pour une couronne, quelle sera ma prise en charge ?",
@@ -397,12 +415,23 @@ CORPS: dict[str, tuple[str, ...]] = {
         "Mon dentiste m'a remis un devis, merci de me confirmer le remboursement prévu.",
     ),
     "changement_situation": (
+        "Nous avons déménagé, merci de noter notre nouvelle adresse.",
+        "Suite à mon mariage, je vous demande de modifier mon nom d'usage.",
+        "Veuillez utiliser dorénavant le compte bancaire indiqué sur le document joint.",
+        "Mon numéro de téléphone et mon adresse mail ont changé, merci de mettre mon dossier à "
+        "jour.",
         "J'ai changé de banque, vous trouverez mon nouveau RIB ci-joint pour les remboursements.",
         "Merci de mettre à jour mes coordonnées bancaires avec le RIB joint.",
         "Je viens de déménager et j'ai aussi changé de compte bancaire, voici mon RIB.",
         "Merci d'enregistrer mon nouveau relevé d'identité bancaire.",
     ),
     "prise_en_charge_hospi": (
+        "L'établissement où je serai hospitalisé réclame votre accord avant mon entrée.",
+        "Ma mère doit entrer en centre de rééducation, quelle démarche pour la prise en charge "
+        "du séjour ?",
+        "Je serai opéré à l'hôpital le mois prochain, pouvez-vous adresser l'accord de prise en "
+        "charge ?",
+        "La clinique attend votre engagement de prise en charge pour les frais de séjour.",
         "Je dois être opérée prochainement, pouvez-vous envoyer une prise en charge "
         "à la clinique ?",
         "Mon hospitalisation est programmée, la clinique me demande l'accord de prise en charge "
@@ -413,6 +442,13 @@ CORPS: dict[str, tuple[str, ...]] = {
         "séjour en clinique ?",
     ),
     "reclamation": (
+        "Je souhaite signaler une erreur grave dans le traitement de mon dossier et obtenir "
+        "réparation.",
+        "Votre service a commis une faute : on m'a prélevé un montant erroné, je demande une "
+        "régularisation immédiate.",
+        "Je déplore l'attitude de votre conseillère lors de mon appel et je souhaite que ce soit "
+        "pris en compte.",
+        "Par la présente, je formule une réclamation au sujet de vos délais de traitement.",
         "Je conteste le refus de remboursement qui m'a été notifié, je le trouve injustifié.",
         "C'est la troisième fois que j'écris sans réponse. Je souhaite déposer une réclamation "
         "officielle.",
@@ -421,6 +457,10 @@ CORPS: dict[str, tuple[str, ...]] = {
         "Je vous adresse une réclamation : mes cotisations ont été prélevées deux fois ce mois-ci.",
     ),
     "resiliation": (
+        "Je vous notifie ma volonté de ne pas renouveler mon adhésion à l'échéance.",
+        "Je pars m'installer à l'étranger et je souhaite clôturer mon contrat.",
+        "Mon conjoint m'inscrit sur sa mutuelle d'entreprise, merci de mettre fin à mon contrat.",
+        "Comment puis-je mettre un terme à la garantie de mon enfant devenu étudiant ?",
         "Je souhaite résilier mon contrat, mon nouvel employeur me fait adhérer à sa mutuelle.",
         "Merci de procéder à la résiliation de mon adhésion au 31 décembre.",
         "Je vous informe de ma décision de mettre fin à mon contrat, vous trouverez "
@@ -428,6 +468,10 @@ CORPS: dict[str, tuple[str, ...]] = {
         "Suite à mon changement d'emploi, je demande la résiliation de ma mutuelle individuelle.",
     ),
     "autre": (
+        "Ma fille vient de naître, comment la déclarer comme bénéficiaire ?",
+        "Je n'arrive pas à réinitialiser mon mot de passe sur votre site.",
+        "Pouvez-vous m'envoyer le détail des garanties des différentes formules ?",
+        "Existe-t-il une permanence dans ma ville où je pourrais vous rencontrer ?",
         "Pouvez-vous me rappeler au sujet des garanties de mon contrat ? Je réfléchis à changer "
         "de formule.",
         "Je souhaite ajouter mon fils nouveau-né à mon contrat, comment faire ?",
@@ -455,17 +499,37 @@ MARQUEURS_RECLAMATION = (
     "C'est inadmissible, je vous ai déjà relancés deux fois.",
     "Si rien n'est fait, je saisirai le médiateur de l'assurance.",
     "Je conteste formellement votre décision.",
+    "Je trouve ce traitement inacceptable et j'attends des excuses.",
+    "Votre manque de sérieux est scandaleux.",
+    "Je vous tiens pour responsables du préjudice subi.",
+    "Faute de réponse rapide, je porterai plainte.",
+    "C'est la dernière fois que je vous écris avant d'engager un recours.",
 )
 # Formulations proches d'une réclamation qui n'en sont pas (pièges pour l'évaluation).
 FAUX_AMIS_RECLAMATION = (
     "Ce n'est pas une réclamation, juste une question.",
     "Merci beaucoup pour votre réactivité la dernière fois.",
     "Je ne conteste rien, je voudrais simplement comprendre.",
+    "Rien d'urgent, quand vous aurez le temps.",
+    "Je ne suis pas mécontent, simplement curieux.",
 )
 MARQUEURS_URGENCE = (
     "C'est urgent, merci de traiter ma demande rapidement.",
     "J'en ai besoin avant la fin de la semaine.",
     "Merci de me répondre au plus vite, la situation est pressante.",
+    "Il me faut une réponse aujourd'hui même.",
+    "Merci de traiter ce dossier en priorité, c'est très pressé.",
+    "J'ai besoin d'une réponse sous 48 heures.",
+    "Le rendez-vous est demain, merci de faire vite.",
+)
+CONTEXTES = (
+    "Je suis adhérente depuis plusieurs années.",
+    "Je vous écris au nom de ma mère.",
+    "J'ai déjà essayé de vous joindre par téléphone.",
+    "Mon conseiller habituel est absent.",
+    "",
+    "",
+    "",
 )
 SALUTATIONS = ("Bonjour,", "Madame, Monsieur,", "Bonjour Madame, Monsieur,", "Bonsoir,")
 FORMULES = (
@@ -507,7 +571,7 @@ def generer_demande(rng: random.Random, num: int, prefixe: str = "D") -> Demande
     nom = f"{rng.choice(PRENOMS)} {rng.choice(NOMS)}"
     numero = f"AL{rng.randint(100000, 999999)}"
 
-    phrases = [rng.choice(CORPS[motif])]
+    phrases = [p for p in (rng.choice(CONTEXTES), rng.choice(CORPS[motif])) if p]
     reclamation = motif == "reclamation"
     if not reclamation and rng.random() < P_RECLAMATION_SECONDAIRE:
         phrases.append(rng.choice(MARQUEURS_RECLAMATION))
@@ -571,3 +635,23 @@ def generer(n: int, graine: int, prefixe: str = "D", debut: int = 1) -> list[Dem
     """Génère ``n`` demandes annotées, de façon déterministe pour une graine donnée."""
     rng = random.Random(graine)
     return [generer_demande(rng, debut + i, prefixe) for i in range(n)]
+
+
+P_SCAN_DEVIS = 0.43
+"""Part de devis scannés dans le flux : 18 % de courriers + 30 % des pièces numériques restantes."""
+
+
+def generer_devis(n: int, graine: int, prefixe: str = "V") -> list[Piece]:
+    """Jeu complémentaire de devis (optique et dentaire à parts égales) pour mesurer l'extraction.
+
+    Les 300 demandes de test ne contiennent qu'une vingtaine de devis : trop peu pour mesurer
+    une exactitude de 95 % à quelques points près.
+    """
+    rng = random.Random(graine)
+    pieces = []
+    for i in range(1, n + 1):
+        d = DATE_REF + timedelta(days=rng.randint(0, 41))
+        degradation = _choix_pondere(rng, DEGRADATIONS) if rng.random() < P_SCAN_DEVIS else ""
+        fabrique = _piece_devis_optique if i % 2 else _piece_devis_dentaire
+        pieces.append(fabrique(rng, f"{prefixe}{i:03d}", d, degradation))
+    return pieces

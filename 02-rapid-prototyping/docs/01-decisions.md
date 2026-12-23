@@ -65,25 +65,26 @@ devis** au J3.
 
 | Dégradation | Documents | CER moyen | CER médian | Documents à CER < 2 % | Durée médiane |
 |---|---|---|---|---|---|
-| PDF natif (couche texte) | 152 | 0 % | 0 % | 100 % | < 0,01 s |
-| scan léger | 99 | 0 % | 0 % | 100 % | 1,5 s |
-| scan moyen | 63 | 0,04 % | 0 % | 100 % | 1,6 s |
-| scan fort | 18 | **44 %** | 24 % | 6 % | 1,6 s |
+| PDF natif (couche texte) | 130 | 0 % | 0 % | 100 % | < 0,01 s |
+| scan léger | 94 | 0,01 % | 0 % | 100 % | 1,6 s |
+| scan moyen | 76 | 0,7 % | 0 % | 97 % | 1,6 s |
+| scan fort | 35 | **35 %** | 13 % | 20 % | 1,5 s |
 
 Source : `results/ocr_qualite_test.csv` (détail par document : `results/ocr_detail_test.csv`).
-332 documents = 68 courriers numérisés + 264 pièces jointes (les 232 messages texte n'ont pas
-besoin d'extraction).
+335 documents = 69 courriers numérisés + 266 pièces jointes (les 231 messages texte n'ont pas
+besoin d'extraction). Chiffres du 23/12, après l'enrichissement du générateur (J2) ; ceux du
+J1 (332 documents, scans « fort » à 44 %) disaient la même chose.
 
 **Lecture.**
-- Sur 95 % des documents, l'extraction est **exacte** : le prototype ne perdra pas de
+- Sur 90 % des documents, l'extraction est **exacte** : le prototype ne perdra pas de
   points à cause de l'OCR sur ces documents.
-- Les scans « fort » (photo de téléphone, 5 % des documents) **s'effondrent** : 7 sur 18
+- Les scans « fort » (photo de téléphone, 10 % des documents) **s'effondrent** : 8 sur 35
   dépassent 50 % d'erreurs, souvent un texte vide ou du charabia. Trois prétraitements testés
   (filtre médian, flou gaussien, binarisation d'Otsu) n'améliorent pas assez le résultat
-  (meilleur CER moyen : 31 %). Ce n'est pas réglé au J1 : au J3, ces pages seront **détectées**
-  (confiance de Tesseract) et renvoyées au gestionnaire comme « illisibles » plutôt que de
-  produire une qualification fausse. C'est le principal risque de D1.
-- **Temps** : 1,5 s par page scannée ; 4,4 s au 95ᵉ centile pour l'ensemble des documents d'une
-  demande, 6,6 s au maximum. Le budget de 10 s du brief laisse ≈ 3 s à la qualification.
+  (meilleur CER moyen : 31 %). Réglé autrement au J3 : ces pages sont **détectées** par la
+  confiance de Tesseract et renvoyées au gestionnaire « à vérifier » plutôt que de produire
+  une sortie fausse (`docs/04-extraction.md`). C'est le principal risque de D1.
+- **Temps** : 1,5 s par page scannée ; 4,6 s au 95ᵉ centile pour une demande complète
+  (lecture et qualification), 6,0 s au maximum. La qualification elle-même prend quelques millisecondes : le budget de 10 s du brief est tenu.
   Mesure sur 4 cœurs, OCR lancé seul (un premier passage en parallèle des tests donnait des
   pics à 80 s : en production, l'OCR doit avoir ses cœurs réservés).

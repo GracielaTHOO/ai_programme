@@ -35,8 +35,8 @@ Toutes les données sont **synthétiques** (générées par `tridoc.synth`).
 | 3 | Générateur de demandes et de pièces annotées, scans simulés | `src/tridoc/synth.py`, `documents.py` | J1 |
 | 4 | Fabrication des données et jeu de test annoté | `docs/02-donnees-synthetiques.md`, `data/test/annotations.jsonl` | J1 |
 | 5 | Extraction du texte (OCR local) et sa qualité | `src/tridoc/ocr.py`, `results/ocr_qualite_test.csv` | J1 |
-| 6 | Typage des pièces, qualification (motif, urgence, réclamation) | `src/tridoc/classement.py` | J2 |
-| 7 | Extraction des champs de devis, pièces manquantes, provenance | `src/tridoc/extraction.py` | J3 |
+| 6 | Typage des pièces, qualification (motif, urgence, réclamation), option LLM | `src/tridoc/classement.py`, `llm.py`, `docs/03-qualification.md` | J2 |
+| 7 | Extraction des champs de devis, pièces manquantes, pages à vérifier | `src/tridoc/extraction.py`, `docs/04-extraction.md` | J3 |
 | 8 | Interface de validation (correction en un clic), journal des accès | `src/tridoc/app.py` | J4 |
 | 9 | Rapport d'évaluation, revue de code, PR | `docs/03-evaluation.md`, PR GitHub | J5 |
 
@@ -51,18 +51,19 @@ Toutes les données sont **synthétiques** (générées par `tridoc.synth`).
 - [x] Mesure de la qualité de l'OCR (CER) par niveau de dégradation
 - [x] Tests (pytest, couverture ≥ 90 %), lint (ruff), CI GitHub Actions
 
-### J2 : mardi 22 décembre, typage et qualification
-- [ ] Typage des pièces (règles + modèle TF-IDF / régression logistique entraîné sur le jeu d'entraînement)
-- [ ] Qualification : motif, urgence, réclamation, avec seuil réglé pour un rappel ≥ 97 % sur les réclamations
-- [ ] Option LLM (un seul appel structuré) branchée derrière la même interface, désactivée par défaut
-- [ ] Évaluation : F1 macro, rappel réclamations, matrice de confusion
+### J2 : mercredi 23 décembre (rattrapage), typage et qualification
+- [x] Typage des pièces (TF-IDF caractères + régression logistique, « illisible » sous 30 caractères)
+- [x] Qualification : motif, urgence, réclamation, avec seuil réglé pour un rappel ≥ 97 % sur les réclamations
+- [x] Option LLM (un seul appel structuré) branchée derrière la même interface, désactivée par défaut
+- [x] Évaluation : F1 macro, rappel réclamations, matrice de confusion → `docs/03-qualification.md`
+- [x] Jeu de robustesse de 48 messages écrits à la main : le test généré est trop facile
 
 ### J3 : mercredi 23 décembre, extraction et provenance
-- [ ] Champs des devis (montant total, part Sécurité sociale, reste à charge, professionnel, date)
-- [ ] Jeu complémentaire de 100 devis (les 300 demandes n'en contiennent que ≈ 20)
-- [ ] Pièces attendues / manquantes ; chaque sortie porte sa source (fichier, page, extrait)
-- [ ] Scans « fort » (CER 44 % au J1) : prétraitement, ou détection des pages illisibles par la
-      confiance de Tesseract et renvoi explicite au gestionnaire plutôt qu'une sortie fausse
+- [x] Champs des devis (montant total, part Sécurité sociale, reste à charge, professionnel, date)
+- [x] Jeu complémentaire de 100 devis (les 300 demandes n'en contiennent que ≈ 25)
+- [x] Pièces attendues / manquantes ; chaque sortie porte sa source (fichier, page, extrait)
+- [x] Scans « fort » : détection des pages illisibles par la confiance de Tesseract et renvoi
+      explicite au gestionnaire plutôt qu'une sortie fausse → `docs/04-extraction.md`
 
 ### J4 : jeudi 24 décembre, interface de validation
 - [ ] Application de démonstration : file des demandes, détail, correction en un clic

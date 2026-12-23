@@ -48,3 +48,36 @@ def test_ocr_bout_en_bout(tmp_path, capsys):
     main(["ocr", "--n", "4", "--donnees", str(tmp_path), "--sortie", str(tmp_path / "res")])
     assert (tmp_path / "res" / "ocr_detail_test.csv").exists()
     assert "cer_moyen" in capsys.readouterr().out
+
+
+def test_evaluer_sans_documents(tmp_path):
+    with pytest.raises(SystemExit):
+        main(["evaluer", "--n", "2", "--donnees", str(tmp_path)])
+
+
+@tesseract
+def test_evaluer_bout_en_bout(tmp_path, capsys):
+    main(["generer", "--n", "3", "--donnees", str(tmp_path)])
+    main(["generer-devis", "--n", "4", "--donnees", str(tmp_path)])
+    sortie = tmp_path / "res"
+    main(["evaluer", "--n", "3", "--donnees", str(tmp_path), "--sortie", str(sortie)])
+    assert (sortie / "metriques_qualification.json").exists()
+    assert (sortie / "confusion_motif.csv").exists()
+    assert "robustesse" in capsys.readouterr().out
+
+
+def test_evaluer_sans_devis(tmp_path):
+    main(["generer", "--n", "2", "--donnees", str(tmp_path)])
+    with pytest.raises(SystemExit):
+        main(["evaluer", "--n", "2", "--donnees", str(tmp_path), "--sortie", str(tmp_path)])
+
+
+def test_evaluer_llm_exige_un_accord(tmp_path):
+    with pytest.raises(PermissionError):
+        main(["evaluer-llm", "--sortie", str(tmp_path)])
+
+
+def test_generer_devis(tmp_path, capsys):
+    main(["generer-devis", "--n", "3", "--donnees", str(tmp_path), "--sans-fichiers"])
+    assert "3 devis" in capsys.readouterr().out
+    assert len(lire_annotations(tmp_path / "devis")) == 3
