@@ -1,0 +1,501 @@
+devis,degradation,champ,attendu,obtenu,exact,source,alerte,a_verifier
+V001,natif,montant_total,569.00,569.00,True,True,False,False
+V001,natif,part_secu,0.09,0.09,True,True,False,False
+V001,natif,reste_a_charge,568.91,568.91,True,True,False,False
+V001,natif,professionnel,Optique du Port,OPTIQUE DU PORT,True,True,False,False
+V001,natif,date,23/11/2026,23/11/2026,True,True,False,False
+V002,fort,montant_total,1970.00,,False,False,True,True
+V002,fort,part_secu,147.00,,False,False,True,True
+V002,fort,reste_a_charge,1823.00,,False,False,True,True
+V002,fort,professionnel,Cabinet dentaire des Tilleuls,CABINET DENTAIRE DES TILLEULS,True,True,True,True
+V002,fort,date,25/11/2026,,False,False,True,True
+V003,natif,montant_total,659.00,659.00,True,True,False,False
+V003,natif,part_secu,9.05,9.05,True,True,False,False
+V003,natif,reste_a_charge,649.95,649.95,True,True,False,False
+V003,natif,professionnel,Atelier Optique 21,ATELIER OPTIQUE 21,True,True,False,False
+V003,natif,date,03/11/2026,03/11/2026,True,True,False,False
+V004,natif,montant_total,1680.00,1680.00,True,True,False,False
+V004,natif,part_secu,258.00,258.00,True,True,False,False
+V004,natif,reste_a_charge,1422.00,1422.00,True,True,False,False
+V004,natif,professionnel,Centre dentaire Saint-Jean,CENTRE DENTAIRE SAINT-JEAN,True,True,False,False
+V004,natif,date,07/12/2026,07/12/2026,True,True,False,False
+V005,moyen,montant_total,800.00,800.00,True,True,False,False
+V005,moyen,part_secu,24.23,24.23,True,True,False,False
+V005,moyen,reste_a_charge,775.77,775.77,True,True,False,False
+V005,moyen,professionnel,Lunetterie Bellevue,LUNETTERIE BELLEVUE,True,True,False,False
+V005,moyen,date,08/11/2026,08/11/2026,True,True,False,False
+V006,natif,montant_total,2880.00,2880.00,True,True,False,False
+V006,natif,part_secu,258.00,258.00,True,True,False,False
+V006,natif,reste_a_charge,2622.00,2622.00,True,True,False,False
+V006,natif,professionnel,Centre dentaire Saint-Jean,CENTRE DENTAIRE SAINT-JEAN,True,True,False,False
+V006,natif,date,30/11/2026,30/11/2026,True,True,False,False
+V007,natif,montant_total,910.00,910.00,True,True,False,False
+V007,natif,part_secu,24.23,24.23,True,True,False,False
+V007,natif,reste_a_charge,885.77,885.77,True,True,False,False
+V007,natif,professionnel,Optique du Port,OPTIQUE DU PORT,True,True,False,False
+V007,natif,date,15/11/2026,15/11/2026,True,True,False,False
+V008,natif,montant_total,1478.00,1478.00,True,True,False,False
+V008,natif,part_secu,83.16,83.16,True,True,False,False
+V008,natif,reste_a_charge,1394.84,1394.84,True,True,False,False
+V008,natif,professionnel,Cabinet dentaire des Tilleuls,CABINET DENTAIRE DES TILLEULS,True,True,False,False
+V008,natif,date,12/11/2026,12/11/2026,True,True,False,False
+V009,moyen,montant_total,429.00,429.00,True,True,False,False
+V009,moyen,part_secu,24.17,24.17,True,True,False,False
+V009,moyen,reste_a_charge,404.83,404.83,True,True,False,False
+V009,moyen,professionnel,Atelier Optique 21,ATELIER OPTIQUE 21,True,True,False,False
+V009,moyen,date,10/11/2026,10/11/2026,True,True,False,False
+V010,natif,montant_total,1200.00,1200.00,True,True,False,False
+V010,natif,part_secu,0.00,0.00,True,True,False,False
+V010,natif,reste_a_charge,1200.00,1200.00,True,True,False,False
+V010,natif,professionnel,Centre dentaire Saint-Jean,CENTRE DENTAIRE SAINT-JEAN,True,True,False,False
+V010,natif,date,14/11/2026,14/11/2026,True,True,False,False
+V011,leger,montant_total,800.00,800.00,True,True,False,False
+V011,leger,part_secu,0.15,0.15,True,True,False,False
+V011,leger,reste_a_charge,799.85,799.85,True,True,False,False
+V011,leger,professionnel,Vision Plus Centre,VISION PLUS CENTRE,True,True,False,False
+V011,leger,date,24/11/2026,24/11/2026,True,True,False,False
+V012,leger,montant_total,2038.00,2038.00,True,True,False,False
+V012,leger,part_secu,299.16,299.16,True,True,False,False
+V012,leger,reste_a_charge,1738.84,1738.84,True,True,False,False
+V012,leger,professionnel,Centre dentaire Saint-Jean,CENTRE DENTAIRE SAINT-JEAN,True,True,False,False
+V012,leger,date,22/11/2026,22/11/2026,True,True,False,False
+V013,fort,montant_total,829.00,,False,False,True,True
+V013,fort,part_secu,9.05,,False,False,True,True
+V013,fort,reste_a_charge,819.95,,False,False,True,True
+V013,fort,professionnel,Optique du Port,OPTIQUE DU PORT,True,True,True,True
+V013,fort,date,27/11/2026,,False,False,True,True
+V014,natif,montant_total,1788.00,1788.00,True,True,False,False
+V014,natif,part_secu,104.16,104.16,True,True,False,False
+V014,natif,reste_a_charge,1683.84,1683.84,True,True,False,False
+V014,natif,professionnel,"Dr Morel, chirurgien-dentiste","DR MOREL, CHIRURGIEN-DENTISTE",True,True,False,False
+V014,natif,date,24/11/2026,24/11/2026,True,True,False,False
+V015,natif,montant_total,800.00,800.00,True,True,False,False
+V015,natif,part_secu,0.09,0.09,True,True,False,False
+V015,natif,reste_a_charge,799.91,799.91,True,True,False,False
+V015,natif,professionnel,Vision Plus Centre,VISION PLUS CENTRE,True,True,False,False
+V015,natif,date,17/11/2026,17/11/2026,True,True,False,False
+V016,natif,montant_total,1248.00,1248.00,True,True,False,False
+V016,natif,part_secu,20.16,20.16,True,True,False,False
+V016,natif,reste_a_charge,1227.84,1227.84,True,True,False,False
+V016,natif,professionnel,Cabinet du Dr Abiteboul,CABINET DU DR ABITEBOUL,True,True,False,False
+V016,natif,date,27/10/2026,27/10/2026,True,True,False,False
+V017,fort,montant_total,869.00,,False,False,True,True
+V017,fort,part_secu,24.17,2417.00,False,True,True,True
+V017,fort,reste_a_charge,844.83,,False,False,True,True
+V017,fort,professionnel,Lunetterie Bellevue,LUNETTERIE BELLEVUE,True,True,True,True
+V017,fort,date,26/10/2026,26/10/2026,True,True,True,True
+V018,fort,montant_total,1478.00,,False,False,True,True
+V018,fort,part_secu,83.16,,False,False,True,True
+V018,fort,reste_a_charge,1394.84,,False,False,True,True
+V018,fort,professionnel,Centre dentaire Saint-Jean,CENTRE DENTAIRE SAINT-JEAN,True,True,True,True
+V018,fort,date,22/10/2026,22/10/2028,False,True,True,True
+V019,leger,montant_total,650.00,650.00,True,True,False,False
+V019,leger,part_secu,0.05,0.05,True,True,False,False
+V019,leger,reste_a_charge,649.95,649.95,True,True,False,False
+V019,leger,professionnel,Atelier Optique 21,ATELIER OPTIQUE 21,True,True,False,False
+V019,leger,date,25/11/2026,25/11/2026,True,True,False,False
+V020,fort,montant_total,2038.00,,False,False,True,True
+V020,fort,part_secu,299.16,,False,False,True,True
+V020,fort,reste_a_charge,1738.84,1738.84,True,True,True,True
+V020,fort,professionnel,Cabinet dentaire des Tilleuls,CABINET DENTAIRE DES TILLEULS,True,True,True,True
+V020,fort,date,03/11/2026,03/11/2026,True,True,True,True
+V021,fort,montant_total,540.00,540.00,True,True,False,False
+V021,fort,part_secu,24.17,24.17,True,True,False,False
+V021,fort,reste_a_charge,515.83,515.83,True,True,False,False
+V021,fort,professionnel,Lunetterie Bellevue,LUNETTERIE BELLEVUE,True,True,False,False
+V021,fort,date,20/11/2026,20/11/2028,False,True,False,False
+V022,natif,montant_total,1200.00,1200.00,True,True,False,False
+V022,natif,part_secu,0.00,0.00,True,True,False,False
+V022,natif,reste_a_charge,1200.00,1200.00,True,True,False,False
+V022,natif,professionnel,Cabinet du Dr Abiteboul,CABINET DU DR ABITEBOUL,True,True,False,False
+V022,natif,date,05/11/2026,05/11/2026,True,True,False,False
+V023,natif,montant_total,279.00,279.00,True,True,False,False
+V023,natif,part_secu,0.05,0.05,True,True,False,False
+V023,natif,reste_a_charge,278.95,278.95,True,True,False,False
+V023,natif,professionnel,Lunetterie Bellevue,LUNETTERIE BELLEVUE,True,True,False,False
+V023,natif,date,16/11/2026,16/11/2026,True,True,False,False
+V024,moyen,montant_total,540.00,540.00,True,True,False,False
+V024,moyen,part_secu,84.00,84.00,True,True,False,False
+V024,moyen,reste_a_charge,456.00,456.00,True,True,False,False
+V024,moyen,professionnel,Centre dentaire Saint-Jean,CENTRE DENTAIRE SAINT-JEAN,True,True,False,False
+V024,moyen,date,13/11/2026,13/11/2026,True,True,False,False
+V025,natif,montant_total,420.00,420.00,True,True,False,False
+V025,natif,part_secu,0.15,0.15,True,True,False,False
+V025,natif,reste_a_charge,419.85,419.85,True,True,False,False
+V025,natif,professionnel,Optique du Port,OPTIQUE DU PORT,True,True,False,False
+V025,natif,date,30/11/2026,30/11/2026,True,True,False,False
+V026,leger,montant_total,1970.00,1970.00,True,True,False,False
+V026,leger,part_secu,147.00,147.00,True,True,False,False
+V026,leger,reste_a_charge,1823.00,1823.00,True,True,False,False
+V026,leger,professionnel,Centre dentaire Saint-Jean,CENTRE DENTAIRE SAINT-JEAN,True,True,False,False
+V026,leger,date,18/11/2026,18/11/2026,True,True,False,False
+V027,natif,montant_total,540.00,540.00,True,True,False,False
+V027,natif,part_secu,24.13,24.13,True,True,False,False
+V027,natif,reste_a_charge,515.87,515.87,True,True,False,False
+V027,natif,professionnel,Lunetterie Bellevue,LUNETTERIE BELLEVUE,True,True,False,False
+V027,natif,date,21/11/2026,21/11/2026,True,True,False,False
+V028,moyen,montant_total,3190.00,3190.00,True,True,False,False
+V028,moyen,part_secu,279.00,279.00,True,True,False,False
+V028,moyen,reste_a_charge,2911.00,2911.00,True,True,False,False
+V028,moyen,professionnel,Cabinet du Dr Abiteboul,CABINET DU DR ABITEBOUL,True,True,False,False
+V028,moyen,date,14/11/2026,14/11/2026,True,True,False,False
+V029,natif,montant_total,719.00,719.00,True,True,False,False
+V029,natif,part_secu,24.17,24.17,True,True,False,False
+V029,natif,reste_a_charge,694.83,694.83,True,True,False,False
+V029,natif,professionnel,Optique du Port,OPTIQUE DU PORT,True,True,False,False
+V029,natif,date,03/11/2026,03/11/2026,True,True,False,False
+V030,natif,montant_total,818.00,818.00,True,True,False,False
+V030,natif,part_secu,167.16,167.16,True,True,False,False
+V030,natif,reste_a_charge,650.84,650.84,True,True,False,False
+V030,natif,professionnel,Centre dentaire Saint-Jean,CENTRE DENTAIRE SAINT-JEAN,True,True,False,False
+V030,natif,date,28/11/2026,28/11/2026,True,True,False,False
+V031,natif,montant_total,469.00,469.00,True,True,False,False
+V031,natif,part_secu,9.05,9.05,True,True,False,False
+V031,natif,reste_a_charge,459.95,459.95,True,True,False,False
+V031,natif,professionnel,Optique du Port,OPTIQUE DU PORT,True,True,False,False
+V031,natif,date,13/10/2026,13/10/2026,True,True,False,False
+V032,natif,montant_total,1248.00,1248.00,True,True,False,False
+V032,natif,part_secu,20.16,20.16,True,True,False,False
+V032,natif,reste_a_charge,1227.84,1227.84,True,True,False,False
+V032,natif,professionnel,Cabinet du Dr Abiteboul,CABINET DU DR ABITEBOUL,True,True,False,False
+V032,natif,date,06/11/2026,06/11/2026,True,True,False,False
+V033,moyen,montant_total,420.00,420.00,True,True,False,False
+V033,moyen,part_secu,24.23,24.23,True,True,False,False
+V033,moyen,reste_a_charge,395.77,395.77,True,True,False,False
+V033,moyen,professionnel,Atelier Optique 21,ATELIER OPTIQUE 21,True,True,False,False
+V033,moyen,date,25/10/2026,25/10/2026,True,True,False,False
+V034,natif,montant_total,230.00,230.00,True,True,False,False
+V034,natif,part_secu,63.00,63.00,True,True,False,False
+V034,natif,reste_a_charge,167.00,167.00,True,True,False,False
+V034,natif,professionnel,Centre dentaire Saint-Jean,CENTRE DENTAIRE SAINT-JEAN,True,True,False,False
+V034,natif,date,10/11/2026,10/11/2026,True,True,False,False
+V035,natif,montant_total,279.00,279.00,True,True,False,False
+V035,natif,part_secu,9.05,9.05,True,True,False,False
+V035,natif,reste_a_charge,269.95,269.95,True,True,False,False
+V035,natif,professionnel,Vision Plus Centre,VISION PLUS CENTRE,True,True,False,False
+V035,natif,date,17/11/2026,17/11/2026,True,True,False,False
+V036,natif,montant_total,1740.00,1740.00,True,True,False,False
+V036,natif,part_secu,84.00,84.00,True,True,False,False
+V036,natif,reste_a_charge,1656.00,1656.00,True,True,False,False
+V036,natif,professionnel,"Dr Morel, chirurgien-dentiste","DR MOREL, CHIRURGIEN-DENTISTE",True,True,False,False
+V036,natif,date,29/11/2026,29/11/2026,True,True,False,False
+V037,natif,montant_total,379.00,379.00,True,True,False,False
+V037,natif,part_secu,0.09,0.09,True,True,False,False
+V037,natif,reste_a_charge,378.91,378.91,True,True,False,False
+V037,natif,professionnel,Vision Plus Centre,VISION PLUS CENTRE,True,True,False,False
+V037,natif,date,26/10/2026,26/10/2026,True,True,False,False
+V038,natif,montant_total,48.00,48.00,True,True,False,False
+V038,natif,part_secu,20.16,20.16,True,True,False,False
+V038,natif,reste_a_charge,27.84,27.84,True,True,False,False
+V038,natif,professionnel,Cabinet dentaire des Tilleuls,CABINET DENTAIRE DES TILLEULS,True,True,False,False
+V038,natif,date,06/11/2026,06/11/2026,True,True,False,False
+V039,moyen,montant_total,829.00,829.00,True,True,False,False
+V039,moyen,part_secu,24.13,24.13,True,True,False,False
+V039,moyen,reste_a_charge,804.87,804.87,True,True,False,False
+V039,moyen,professionnel,Vision Plus Centre,VISION PLUS CENTRE,True,True,False,False
+V039,moyen,date,29/10/2026,29/10/2026,True,True,False,False
+V040,natif,montant_total,1430.00,1430.00,True,True,False,False
+V040,natif,part_secu,63.00,63.00,True,True,False,False
+V040,natif,reste_a_charge,1367.00,1367.00,True,True,False,False
+V040,natif,professionnel,Cabinet dentaire des Tilleuls,CABINET DENTAIRE DES TILLEULS,True,True,False,False
+V040,natif,date,18/11/2026,18/11/2026,True,True,False,False
+V041,natif,montant_total,369.00,369.00,True,True,False,False
+V041,natif,part_secu,9.15,9.15,True,True,False,False
+V041,natif,reste_a_charge,359.85,359.85,True,True,False,False
+V041,natif,professionnel,Optique du Port,OPTIQUE DU PORT,True,True,False,False
+V041,natif,date,26/11/2026,26/11/2026,True,True,False,False
+V042,moyen,montant_total,2038.00,2038.00,True,True,False,False
+V042,moyen,part_secu,299.16,299.16,True,True,False,False
+V042,moyen,reste_a_charge,1738.84,1738.84,True,True,False,False
+V042,moyen,professionnel,Cabinet dentaire des Tilleuls,CABINET DENTAIRE DES TILLEULS,True,True,False,False
+V042,moyen,date,25/10/2026,25/10/2026,True,True,False,False
+V043,natif,montant_total,369.00,369.00,True,True,False,False
+V043,natif,part_secu,9.09,9.09,True,True,False,False
+V043,natif,reste_a_charge,359.91,359.91,True,True,False,False
+V043,natif,professionnel,Lunetterie Bellevue,LUNETTERIE BELLEVUE,True,True,False,False
+V043,natif,date,25/10/2026,25/10/2026,True,True,False,False
+V044,leger,montant_total,1740.00,1740.00,True,True,False,False
+V044,leger,part_secu,84.00,84.00,True,True,False,False
+V044,leger,reste_a_charge,1656.00,1656.00,True,True,False,False
+V044,leger,professionnel,"Dr Morel, chirurgien-dentiste","DR MOREL, CHIRURGIEN-DENTISTE",True,True,False,False
+V044,leger,date,26/11/2026,26/11/2026,True,True,False,False
+V045,moyen,montant_total,339.00,339.00,True,True,False,False
+V045,moyen,part_secu,9.09,9.09,True,True,False,False
+V045,moyen,reste_a_charge,329.91,329.91,True,True,False,False
+V045,moyen,professionnel,Optique du Port,OPTIQUE DU PORT,True,True,False,False
+V045,moyen,date,16/11/2026,16/11/2026,True,True,False,False
+V046,natif,montant_total,1740.00,1740.00,True,True,False,False
+V046,natif,part_secu,84.00,84.00,True,True,False,False
+V046,natif,reste_a_charge,1656.00,1656.00,True,True,False,False
+V046,natif,professionnel,Cabinet du Dr Abiteboul,CABINET DU DR ABITEBOUL,True,True,False,False
+V046,natif,date,15/11/2026,15/11/2026,True,True,False,False
+V047,natif,montant_total,510.00,510.00,True,True,False,False
+V047,natif,part_secu,9.09,9.09,True,True,False,False
+V047,natif,reste_a_charge,500.91,500.91,True,True,False,False
+V047,natif,professionnel,Optique du Port,OPTIQUE DU PORT,True,True,False,False
+V047,natif,date,20/11/2026,20/11/2026,True,True,False,False
+V048,moyen,montant_total,1680.00,1680.00,True,True,False,False
+V048,moyen,part_secu,258.00,258.00,True,True,False,False
+V048,moyen,reste_a_charge,1422.00,1422.00,True,True,False,False
+V048,moyen,professionnel,Centre dentaire Saint-Jean,CENTRE DENTAIRE SAINT-JEAN,True,True,False,False
+V048,moyen,date,24/11/2026,24/11/2026,True,True,False,False
+V049,natif,montant_total,540.00,540.00,True,True,False,False
+V049,natif,part_secu,0.15,0.15,True,True,False,False
+V049,natif,reste_a_charge,539.85,539.85,True,True,False,False
+V049,natif,professionnel,Atelier Optique 21,ATELIER OPTIQUE 21,True,True,False,False
+V049,natif,date,24/11/2026,24/11/2026,True,True,False,False
+V050,natif,montant_total,1498.00,1498.00,True,True,False,False
+V050,natif,part_secu,215.16,215.16,True,True,False,False
+V050,natif,reste_a_charge,1282.84,1282.84,True,True,False,False
+V050,natif,professionnel,Centre dentaire Saint-Jean,CENTRE DENTAIRE SAINT-JEAN,True,True,False,False
+V050,natif,date,21/11/2026,21/11/2026,True,True,False,False
+V051,natif,montant_total,690.00,690.00,True,True,False,False
+V051,natif,part_secu,24.23,24.23,True,True,False,False
+V051,natif,reste_a_charge,665.77,665.77,True,True,False,False
+V051,natif,professionnel,Vision Plus Centre,VISION PLUS CENTRE,True,True,False,False
+V051,natif,date,29/10/2026,29/10/2026,True,True,False,False
+V052,leger,montant_total,1740.00,1740.00,True,True,False,False
+V052,leger,part_secu,84.00,84.00,True,True,False,False
+V052,leger,reste_a_charge,1656.00,1656.00,True,True,False,False
+V052,leger,professionnel,Centre dentaire Saint-Jean,CENTRE DENTAIRE SAINT-JEAN,True,True,False,False
+V052,leger,date,09/11/2026,09/11/2026,True,True,False,False
+V053,natif,montant_total,369.00,369.00,True,True,False,False
+V053,natif,part_secu,24.17,24.17,True,True,False,False
+V053,natif,reste_a_charge,344.83,344.83,True,True,False,False
+V053,natif,professionnel,Optique du Port,OPTIQUE DU PORT,True,True,False,False
+V053,natif,date,14/11/2026,14/11/2026,True,True,False,False
+V054,natif,montant_total,1740.00,1740.00,True,True,False,False
+V054,natif,part_secu,84.00,84.00,True,True,False,False
+V054,natif,reste_a_charge,1656.00,1656.00,True,True,False,False
+V054,natif,professionnel,"Dr Morel, chirurgien-dentiste","DR MOREL, CHIRURGIEN-DENTISTE",True,True,False,False
+V054,natif,date,25/11/2026,25/11/2026,True,True,False,False
+V055,natif,montant_total,690.00,690.00,True,True,False,False
+V055,natif,part_secu,0.09,0.09,True,True,False,False
+V055,natif,reste_a_charge,689.91,689.91,True,True,False,False
+V055,natif,professionnel,Optique du Port,OPTIQUE DU PORT,True,True,False,False
+V055,natif,date,24/10/2026,24/10/2026,True,True,False,False
+V056,natif,montant_total,278.00,278.00,True,True,False,False
+V056,natif,part_secu,83.16,83.16,True,True,False,False
+V056,natif,reste_a_charge,194.84,194.84,True,True,False,False
+V056,natif,professionnel,Cabinet dentaire des Tilleuls,CABINET DENTAIRE DES TILLEULS,True,True,False,False
+V056,natif,date,12/11/2026,12/11/2026,True,True,False,False
+V057,natif,montant_total,510.00,510.00,True,True,False,False
+V057,natif,part_secu,9.09,9.09,True,True,False,False
+V057,natif,reste_a_charge,500.91,500.91,True,True,False,False
+V057,natif,professionnel,Optique du Port,OPTIQUE DU PORT,True,True,False,False
+V057,natif,date,02/11/2026,02/11/2026,True,True,False,False
+V058,natif,montant_total,588.00,588.00,True,True,False,False
+V058,natif,part_secu,104.16,104.16,True,True,False,False
+V058,natif,reste_a_charge,483.84,483.84,True,True,False,False
+V058,natif,professionnel,Cabinet du Dr Abiteboul,CABINET DU DR ABITEBOUL,True,True,False,False
+V058,natif,date,09/11/2026,09/11/2026,True,True,False,False
+V059,natif,montant_total,339.00,339.00,True,True,False,False
+V059,natif,part_secu,9.05,9.05,True,True,False,False
+V059,natif,reste_a_charge,329.95,329.95,True,True,False,False
+V059,natif,professionnel,Atelier Optique 21,ATELIER OPTIQUE 21,True,True,False,False
+V059,natif,date,06/11/2026,06/11/2026,True,True,False,False
+V060,natif,montant_total,230.00,230.00,True,True,False,False
+V060,natif,part_secu,63.00,63.00,True,True,False,False
+V060,natif,reste_a_charge,167.00,167.00,True,True,False,False
+V060,natif,professionnel,Centre dentaire Saint-Jean,CENTRE DENTAIRE SAINT-JEAN,True,True,False,False
+V060,natif,date,14/11/2026,14/11/2026,True,True,False,False
+V061,natif,montant_total,690.00,690.00,True,True,False,False
+V061,natif,part_secu,9.15,9.15,True,True,False,False
+V061,natif,reste_a_charge,680.85,680.85,True,True,False,False
+V061,natif,professionnel,Lunetterie Bellevue,LUNETTERIE BELLEVUE,True,True,False,False
+V061,natif,date,10/11/2026,10/11/2026,True,True,False,False
+V062,leger,montant_total,1200.00,1200.00,True,True,False,False
+V062,leger,part_secu,0.00,0.00,True,True,False,False
+V062,leger,reste_a_charge,1200.00,1200.00,True,True,False,False
+V062,leger,professionnel,Cabinet dentaire des Tilleuls,CABINET DENTAIRE DES TILLEULS,True,True,False,False
+V062,leger,date,19/10/2026,19/10/2026,True,True,False,False
+V063,natif,montant_total,279.00,279.00,True,True,False,False
+V063,natif,part_secu,24.13,24.13,True,True,False,False
+V063,natif,reste_a_charge,254.87,254.87,True,True,False,False
+V063,natif,professionnel,Lunetterie Bellevue,LUNETTERIE BELLEVUE,True,True,False,False
+V063,natif,date,10/11/2026,10/11/2026,True,True,False,False
+V064,leger,montant_total,48.00,48.00,True,True,False,False
+V064,leger,part_secu,20.16,20.16,True,True,False,False
+V064,leger,reste_a_charge,27.84,27.84,True,True,False,False
+V064,leger,professionnel,Cabinet du Dr Abiteboul,CABINET DU DR ABITEBOUL,True,True,False,False
+V064,leger,date,13/11/2026,13/11/2026,True,True,False,False
+V065,natif,montant_total,869.00,869.00,True,True,False,False
+V065,natif,part_secu,9.09,9.09,True,True,False,False
+V065,natif,reste_a_charge,859.91,859.91,True,True,False,False
+V065,natif,professionnel,Optique du Port,OPTIQUE DU PORT,True,True,False,False
+V065,natif,date,12/11/2026,12/11/2026,True,True,False,False
+V066,natif,montant_total,1728.00,1728.00,True,True,False,False
+V066,natif,part_secu,278.16,278.16,True,True,False,False
+V066,natif,reste_a_charge,1449.84,1449.84,True,True,False,False
+V066,natif,professionnel,"Dr Morel, chirurgien-dentiste","DR MOREL, CHIRURGIEN-DENTISTE",True,True,False,False
+V066,natif,date,06/11/2026,06/11/2026,True,True,False,False
+V067,natif,montant_total,310.00,310.00,True,True,False,False
+V067,natif,part_secu,24.17,24.17,True,True,False,False
+V067,natif,reste_a_charge,285.83,285.83,True,True,False,False
+V067,natif,professionnel,Atelier Optique 21,ATELIER OPTIQUE 21,True,True,False,False
+V067,natif,date,27/10/2026,27/10/2026,True,True,False,False
+V068,leger,montant_total,1970.00,1970.00,True,True,False,False
+V068,leger,part_secu,147.00,147.00,True,True,False,False
+V068,leger,reste_a_charge,1823.00,1823.00,True,True,False,False
+V068,leger,professionnel,Cabinet du Dr Abiteboul,CABINET DU DR ABITEBOUL,True,True,False,False
+V068,leger,date,02/11/2026,02/11/2026,True,True,False,False
+V069,natif,montant_total,310.00,310.00,True,True,False,False
+V069,natif,part_secu,0.15,0.15,True,True,False,False
+V069,natif,reste_a_charge,309.85,309.85,True,True,False,False
+V069,natif,professionnel,Lunetterie Bellevue,LUNETTERIE BELLEVUE,True,True,False,False
+V069,natif,date,07/11/2026,07/11/2026,True,True,False,False
+V070,fort,montant_total,588.00,,False,False,True,True
+V070,fort,part_secu,104.16,,False,False,True,True
+V070,fort,reste_a_charge,483.84,483.84,True,True,True,True
+V070,fort,professionnel,Cabinet dentaire des Tilleuls,CABINET DENTAIRE DES TILLEULS,True,True,True,True
+V070,fort,date,03/11/2026,,False,False,True,True
+V071,fort,montant_total,540.00,,False,False,True,True
+V071,fort,part_secu,0.15,,False,False,True,True
+V071,fort,reste_a_charge,539.85,,False,False,True,True
+V071,fort,professionnel,Atelier Optique 21,ATELIER OPTIQUE 21,True,True,True,True
+V071,fort,date,28/10/2026,,False,False,True,True
+V072,natif,montant_total,1990.00,1990.00,True,True,False,False
+V072,natif,part_secu,279.00,279.00,True,True,False,False
+V072,natif,reste_a_charge,1711.00,1711.00,True,True,False,False
+V072,natif,professionnel,Cabinet dentaire des Tilleuls,CABINET DENTAIRE DES TILLEULS,True,True,False,False
+V072,natif,date,16/11/2026,16/11/2026,True,True,False,False
+V073,natif,montant_total,279.00,279.00,True,True,False,False
+V073,natif,part_secu,0.05,0.05,True,True,False,False
+V073,natif,reste_a_charge,278.95,278.95,True,True,False,False
+V073,natif,professionnel,Optique du Port,OPTIQUE DU PORT,True,True,False,False
+V073,natif,date,12/11/2026,12/11/2026,True,True,False,False
+V074,moyen,montant_total,818.00,818.00,True,True,False,False
+V074,moyen,part_secu,167.16,167.16,True,True,False,False
+V074,moyen,reste_a_charge,650.84,650.84,True,True,False,False
+V074,moyen,professionnel,"Dr Morel, chirurgien-dentiste","DR MOREL, CHIRURGIEN-DENTISTE",True,True,False,False
+V074,moyen,date,06/11/2026,06/11/2026,True,True,False,False
+V075,natif,montant_total,800.00,800.00,True,True,False,False
+V075,natif,part_secu,0.05,0.05,True,True,False,False
+V075,natif,reste_a_charge,799.95,799.95,True,True,False,False
+V075,natif,professionnel,Atelier Optique 21,ATELIER OPTIQUE 21,True,True,False,False
+V075,natif,date,30/10/2026,30/10/2026,True,True,False,False
+V076,natif,montant_total,540.00,540.00,True,True,False,False
+V076,natif,part_secu,84.00,84.00,True,True,False,False
+V076,natif,reste_a_charge,456.00,456.00,True,True,False,False
+V076,natif,professionnel,Cabinet dentaire des Tilleuls,CABINET DENTAIRE DES TILLEULS,True,True,False,False
+V076,natif,date,03/11/2026,03/11/2026,True,True,False,False
+V077,natif,montant_total,279.00,279.00,True,True,False,False
+V077,natif,part_secu,9.05,9.05,True,True,False,False
+V077,natif,reste_a_charge,269.95,269.95,True,True,False,False
+V077,natif,professionnel,Lunetterie Bellevue,LUNETTERIE BELLEVUE,True,True,False,False
+V077,natif,date,08/11/2026,08/11/2026,True,True,False,False
+V078,natif,montant_total,818.00,818.00,True,True,False,False
+V078,natif,part_secu,167.16,167.16,True,True,False,False
+V078,natif,reste_a_charge,650.84,650.84,True,True,False,False
+V078,natif,professionnel,Cabinet du Dr Abiteboul,CABINET DU DR ABITEBOUL,True,True,False,False
+V078,natif,date,24/11/2026,24/11/2026,True,True,False,False
+V079,natif,montant_total,800.00,800.00,True,True,False,False
+V079,natif,part_secu,24.17,24.17,True,True,False,False
+V079,natif,reste_a_charge,775.83,775.83,True,True,False,False
+V079,natif,professionnel,Vision Plus Centre,VISION PLUS CENTRE,True,True,False,False
+V079,natif,date,02/12/2026,02/12/2026,True,True,False,False
+V080,leger,montant_total,1788.00,1788.00,True,True,False,False
+V080,leger,part_secu,104.16,104.16,True,True,False,False
+V080,leger,reste_a_charge,1683.84,1683.84,True,True,False,False
+V080,leger,professionnel,Cabinet du Dr Abiteboul,CABINET DU DR ABITEBOUL,True,True,False,False
+V080,leger,date,26/11/2026,26/11/2026,True,True,False,False
+V081,natif,montant_total,379.00,379.00,True,True,False,False
+V081,natif,part_secu,9.15,9.15,True,True,False,False
+V081,natif,reste_a_charge,369.85,369.85,True,True,False,False
+V081,natif,professionnel,Lunetterie Bellevue,LUNETTERIE BELLEVUE,True,True,False,False
+V081,natif,date,20/10/2026,20/10/2026,True,True,False,False
+V082,leger,montant_total,2698.00,2698.00,True,True,False,False
+V082,leger,part_secu,215.16,215.16,True,True,False,False
+V082,leger,reste_a_charge,2482.84,2482.84,True,True,False,False
+V082,leger,professionnel,Centre dentaire Saint-Jean,CENTRE DENTAIRE SAINT-JEAN,True,True,False,False
+V082,leger,date,02/11/2026,02/11/2026,True,True,False,False
+V083,natif,montant_total,659.00,659.00,True,True,False,False
+V083,natif,part_secu,24.13,24.13,True,True,False,False
+V083,natif,reste_a_charge,634.87,634.87,True,True,False,False
+V083,natif,professionnel,Lunetterie Bellevue,LUNETTERIE BELLEVUE,True,True,False,False
+V083,natif,date,04/12/2026,04/12/2026,True,True,False,False
+V084,leger,montant_total,1680.00,1680.00,True,True,False,False
+V084,leger,part_secu,258.00,258.00,True,True,False,False
+V084,leger,reste_a_charge,1422.00,1422.00,True,True,False,False
+V084,leger,professionnel,Centre dentaire Saint-Jean,CENTRE DENTAIRE SAINT-JEAN,True,True,False,False
+V084,leger,date,10/11/2026,10/11/2026,True,True,False,False
+V085,leger,montant_total,869.00,869.00,True,True,False,False
+V085,leger,part_secu,0.09,0.09,True,True,False,False
+V085,leger,reste_a_charge,868.91,868.91,True,True,False,False
+V085,leger,professionnel,Lunetterie Bellevue,LUNETTERIE BELLEVUE,True,True,False,False
+V085,leger,date,28/10/2026,28/10/2026,True,True,False,False
+V086,leger,montant_total,1498.00,1498.00,True,True,False,False
+V086,leger,part_secu,215.16,215.16,True,True,False,False
+V086,leger,reste_a_charge,1282.84,1282.84,True,True,False,False
+V086,leger,professionnel,Cabinet dentaire des Tilleuls,CABINET DENTAIRE DES TILLEULS,True,True,False,False
+V086,leger,date,21/10/2026,21/10/2026,True,True,False,False
+V087,fort,montant_total,510.00,510.00,True,True,True,True
+V087,fort,part_secu,0.05,0.06,False,True,True,True
+V087,fort,reste_a_charge,509.95,509.95,True,True,True,True
+V087,fort,professionnel,Vision Plus Centre,VISION PLUS CENTRE,True,True,True,True
+V087,fort,date,07/11/2026,07/11/2026,True,True,True,True
+V088,natif,montant_total,1248.00,1248.00,True,True,False,False
+V088,natif,part_secu,20.16,20.16,True,True,False,False
+V088,natif,reste_a_charge,1227.84,1227.84,True,True,False,False
+V088,natif,professionnel,"Dr Morel, chirurgien-dentiste","DR MOREL, CHIRURGIEN-DENTISTE",True,True,False,False
+V088,natif,date,16/11/2026,16/11/2026,True,True,False,False
+V089,leger,montant_total,650.00,650.00,True,True,False,False
+V089,leger,part_secu,24.23,24.23,True,True,False,False
+V089,leger,reste_a_charge,625.77,625.77,True,True,False,False
+V089,leger,professionnel,Optique du Port,OPTIQUE DU PORT,True,True,False,False
+V089,leger,date,18/10/2026,18/10/2026,True,True,False,False
+V090,moyen,montant_total,278.00,278.00,True,True,False,False
+V090,moyen,part_secu,83.16,83.16,True,True,False,False
+V090,moyen,reste_a_charge,194.84,194.84,True,True,False,False
+V090,moyen,professionnel,Cabinet dentaire des Tilleuls,CABINET DENTAIRE DES TILLEULS,True,True,False,False
+V090,moyen,date,03/12/2026,03/12/2026,True,True,False,False
+V091,moyen,montant_total,800.00,800.00,True,True,False,False
+V091,moyen,part_secu,9.05,9.05,True,True,False,False
+V091,moyen,reste_a_charge,790.95,790.95,True,True,False,False
+V091,moyen,professionnel,Optique du Port,OPTIQUE DU PORT,True,True,False,False
+V091,moyen,date,30/10/2026,30/10/2026,True,True,False,False
+V092,natif,montant_total,1450.00,1450.00,True,True,False,False
+V092,natif,part_secu,195.00,195.00,True,True,False,False
+V092,natif,reste_a_charge,1255.00,1255.00,True,True,False,False
+V092,natif,professionnel,Cabinet du Dr Abiteboul,CABINET DU DR ABITEBOUL,True,True,False,False
+V092,natif,date,27/10/2026,27/10/2026,True,True,False,False
+V093,moyen,montant_total,910.00,910.00,True,True,False,False
+V093,moyen,part_secu,9.09,9.09,True,True,False,False
+V093,moyen,reste_a_charge,900.91,900.91,True,True,False,False
+V093,moyen,professionnel,Vision Plus Centre,VISION PLUS CENTRE,True,True,False,False
+V093,moyen,date,26/10/2026,26/10/2026,True,True,False,False
+V094,natif,montant_total,2650.00,2650.00,True,True,False,False
+V094,natif,part_secu,195.00,195.00,True,True,False,False
+V094,natif,reste_a_charge,2455.00,2455.00,True,True,False,False
+V094,natif,professionnel,Cabinet du Dr Abiteboul,CABINET DU DR ABITEBOUL,True,True,False,False
+V094,natif,date,23/11/2026,23/11/2026,True,True,False,False
+V095,fort,montant_total,659.00,,False,False,True,True
+V095,fort,part_secu,24.23,,False,False,True,True
+V095,fort,reste_a_charge,634.77,,False,False,True,True
+V095,fort,professionnel,Atelier Optique 21,ATELIER OPTIQUE 21,True,True,True,True
+V095,fort,date,14/11/2026,14/11/2026,True,True,True,True
+V096,leger,montant_total,1450.00,1450.00,True,True,False,False
+V096,leger,part_secu,195.00,195.00,True,True,False,False
+V096,leger,reste_a_charge,1255.00,1255.00,True,True,False,False
+V096,leger,professionnel,Cabinet du Dr Abiteboul,CABINET DU DR ABITEBOUL,True,True,False,False
+V096,leger,date,20/11/2026,20/11/2026,True,True,False,False
+V097,natif,montant_total,869.00,869.00,True,True,False,False
+V097,natif,part_secu,24.23,24.23,True,True,False,False
+V097,natif,reste_a_charge,844.77,844.77,True,True,False,False
+V097,natif,professionnel,Optique du Port,OPTIQUE DU PORT,True,True,False,False
+V097,natif,date,08/11/2026,08/11/2026,True,True,False,False
+V098,natif,montant_total,48.00,48.00,True,True,False,False
+V098,natif,part_secu,20.16,20.16,True,True,False,False
+V098,natif,reste_a_charge,27.84,27.84,True,True,False,False
+V098,natif,professionnel,Centre dentaire Saint-Jean,CENTRE DENTAIRE SAINT-JEAN,True,True,False,False
+V098,natif,date,17/11/2026,17/11/2026,True,True,False,False
+V099,leger,montant_total,829.00,829.00,True,True,False,False
+V099,leger,part_secu,0.15,0.15,True,True,False,False
+V099,leger,reste_a_charge,828.85,828.85,True,True,False,False
+V099,leger,professionnel,Vision Plus Centre,VISION PLUS CENTRE,True,True,False,False
+V099,leger,date,31/10/2026,31/10/2026,True,True,False,False
+V100,natif,montant_total,2650.00,2650.00,True,True,False,False
+V100,natif,part_secu,195.00,195.00,True,True,False,False
+V100,natif,reste_a_charge,2455.00,2455.00,True,True,False,False
+V100,natif,professionnel,"Dr Morel, chirurgien-dentiste","DR MOREL, CHIRURGIEN-DENTISTE",True,True,False,False
+V100,natif,date,28/10/2026,28/10/2026,True,True,False,False

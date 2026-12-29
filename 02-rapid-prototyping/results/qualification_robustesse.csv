@@ -1,0 +1,49 @@
+id,motif_vrai,motif_pred,motif_confiance,recl_vrai,recl_pred,recl_proba,urg_vrai,urg_pred,sources_ok,message_lisible,extrait_motif
+R01,question_remboursement,question_remboursement,0.24,False,False,0.283,False,False,True,True,"Bonjour, j'ai vu un ostéopathe le 3 novembre (60 €)."
+R02,question_remboursement,question_remboursement,0.498,False,False,0.183,False,False,True,True,"Salut, petite question : la séance de kiné de ma fille a été payée par la sécu mais je ne vois rien de votre côté."
+R03,question_remboursement,question_remboursement,0.851,False,False,0.086,False,False,True,True,"Je ne comprends pas le décompte reçu hier, il indique 12 euros alors que j'ai avancé 45 euros chez le dermatologue."
+R04,question_remboursement,question_remboursement,0.451,True,True,0.881,False,False,True,True,Cela fait six semaines que j'attends le remboursement de mes semelles orthopédiques.
+R05,question_remboursement,attestation,0.29,False,False,0.077,True,True,True,True,Pouvez-vous me dire sous combien de temps la pharmacie sera remboursée ?
+R06,question_remboursement,question_remboursement,0.48,False,False,0.276,False,False,True,True,J'ai la facture si besoin.
+R07,attestation,attestation,0.741,False,False,0.035,False,False,True,True,"Bonjour, la CAF me réclame un justificatif d'affiliation à une complémentaire santé."
+R08,attestation,attestation,0.593,False,False,0.047,False,False,True,True,"J'ai perdu ma carte mutuelle, pouvez-vous m'en envoyer une nouvelle ?"
+R09,attestation,attestation,0.844,False,False,0.181,True,True,True,True,"La pharmacie refuse de me faire le tiers payant sans carte à jour, j'ai un traitement à récupérer aujourd'hui, c'est urgent."
+R10,attestation,attestation,0.603,False,False,0.196,False,False,True,True,Mon service RH veut une preuve que je suis couvert par ailleurs pour la dispense de mutuelle d'entreprise.
+R11,attestation,attestation,0.901,True,False,0.092,False,False,True,True,Troisième demande pour recevoir ma carte de tiers payant 2027.
+R12,attestation,attestation,0.565,False,False,0.08,False,False,True,True,Pourriez-vous transmettre un certificat d'adhésion à mon école ?
+R13,devis,devis,0.781,False,False,0.208,False,False,True,True,"Mon ophtalmo m'a prescrit des verres progressifs, l'opticien m'a fait une estimation à 780 €."
+R14,devis,devis,0.418,False,False,0.07,False,False,True,True,"Mon chirurgien-dentiste propose un implant, je joins son estimation."
+R15,devis,question_remboursement,0.319,False,False,0.412,False,False,True,True,"Bonjour, est-ce que vous pouvez étudier la proposition de l'audioprothésiste avant que je m'engage ?"
+R16,devis,devis,0.602,False,False,0.168,True,True,True,True,"Le dentiste attend votre réponse sur le devis pour commencer les soins mardi prochain, merci de répondre dès que possible."
+R17,devis,devis,0.302,False,False,0.074,False,False,True,True,"Ci-joint l'estimation de l'orthodontiste pour mon fils, quelle sera la participation de la mutuelle ?"
+R18,devis,devis,0.793,True,True,0.721,False,False,True,True,Vous avez refusé de prendre en charge mon devis dentaire sans aucune justification.
+R19,changement_situation,changement_situation,0.841,False,False,0.144,False,False,True,True,"Nous avons emménagé au 12 allée des Pins à Rennes, merci de modifier l'adresse sur mon dossier."
+R20,changement_situation,changement_situation,0.767,False,False,0.113,False,False,True,True,"Merci de verser désormais les remboursements sur le compte joint, je vous mets le relevé bancaire en pièce jointe."
+R21,changement_situation,changement_situation,0.285,False,False,0.102,False,False,True,True,"Je me suis mariée en octobre, pouvez-vous changer mon nom de famille dans vos fichiers ?"
+R22,changement_situation,changement_situation,0.309,False,False,0.096,False,False,True,True,"Ma banque a fermé, voici mes nouvelles références bancaires."
+R23,changement_situation,reclamation,0.543,True,True,0.998,False,False,True,True,C'est la dernière fois que je vous préviens avant de saisir le médiateur.
+R24,changement_situation,changement_situation,0.815,False,False,0.047,False,False,True,True,"Bonjour, mon numéro de téléphone a changé : 06 00 00 00 00."
+R25,prise_en_charge_hospi,prise_en_charge_hospi,0.904,False,False,0.142,True,True,True,True,"On m'opère de l'appendicite après-demain à la clinique, la clinique attend votre accord pour la chambre seule."
+R26,prise_en_charge_hospi,prise_en_charge_hospi,0.925,False,False,0.07,False,False,True,True,Quelle démarche pour la prise en charge ?
+R27,prise_en_charge_hospi,prise_en_charge_hospi,0.366,False,False,0.067,False,False,True,True,"Ma mère entre en maison de rééducation après son AVC, faut-il vous demander un accord préalable ?"
+R28,prise_en_charge_hospi,prise_en_charge_hospi,0.754,False,False,0.029,False,False,True,True,"L'hôpital me demande une attestation de prise en charge des frais de séjour, pourriez-vous la leur faxer ?"
+R29,prise_en_charge_hospi,prise_en_charge_hospi,0.644,True,True,0.89,False,False,True,True,La clinique me facture 900 € parce que vous n'avez pas envoyé la prise en charge à temps.
+R30,prise_en_charge_hospi,question_remboursement,0.274,False,False,0.268,True,True,True,True,"Je suis opéré demain matin, l'établissement me dit qu'il n'a rien reçu de votre part !"
+R31,reclamation,reclamation,0.747,True,True,0.93,False,False,True,True,Je demande la régularisation et des explications.
+R32,reclamation,reclamation,0.284,True,True,0.467,False,False,True,True,"Je suis scandalisé par l'accueil téléphonique de vendredi, la personne m'a raccroché au nez."
+R33,reclamation,reclamation,0.573,True,True,0.849,False,False,True,True,"Je saisis officiellement votre service réclamations au sujet du dossier de mon épouse, refusé à tort."
+R34,reclamation,reclamation,0.367,True,True,0.965,False,False,True,True,Ma cotisation augmente de 18 % sans que j'aie été informée.
+R35,reclamation,question_remboursement,0.252,True,True,0.964,True,True,True,True,"Sans réponse de votre part sous 48 heures je porterai plainte, la situation est intenable."
+R36,reclamation,reclamation,0.875,True,True,0.938,False,False,True,True,"Par la présente, je formule une réclamation concernant le retard de traitement de mes trois derniers envois."
+R37,resiliation,resiliation,0.589,False,False,0.305,False,False,True,True,"Je vous informe que je quitte la Mutuelle Alizé au 1er janvier, mon conjoint m'ajoute sur sa mutuelle d'entreprise."
+R38,resiliation,resiliation,0.705,False,False,0.188,False,False,True,True,"Je souhaite arrêter mon contrat santé, je pars vivre au Canada."
+R39,resiliation,resiliation,0.837,False,False,0.167,False,False,True,True,"Je vous notifie la fin de mon adhésion à l'échéance, conformément à la réglementation."
+R40,resiliation,resiliation,0.816,True,False,0.299,False,False,True,True,"Vu la façon dont mon dossier a été géré, je mets fin à mon contrat."
+R41,resiliation,resiliation,0.801,False,False,0.043,False,False,True,True,Merci de clôturer mon adhésion.
+R42,resiliation,resiliation,0.338,False,False,0.097,False,False,True,True,Comment faire pour résilier la garantie de mon fils qui a maintenant sa propre mutuelle ?
+R43,autre,autre,0.675,False,False,0.129,False,False,True,True,"Notre fille est née le 2 décembre, comment l'ajouter comme bénéficiaire ?"
+R44,autre,autre,0.684,False,False,0.159,False,False,True,True,Avez-vous une agence à Nantes où je pourrais passer ?
+R45,autre,autre,0.627,False,False,0.054,False,False,True,True,"Le site me dit que mon identifiant n'existe pas, je ne peux plus voir mes remboursements en ligne."
+R46,autre,autre,0.577,False,False,0.16,False,False,True,True,"Je voudrais comparer la formule Essentielle et la formule Confort, pouvez-vous m'envoyer les tableaux ?"
+R47,autre,question_remboursement,0.173,False,False,0.3,False,False,True,True,"Je voulais simplement remercier Mme Petit pour son aide la semaine dernière, elle a été formidable."
+R48,autre,autre,0.443,False,False,0.079,False,False,True,True,Est-il possible de recevoir mes décomptes par courrier papier au lieu de l'espace en ligne ?

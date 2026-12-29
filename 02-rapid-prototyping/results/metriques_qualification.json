@@ -1,0 +1,60 @@
+{
+  "test": {
+    "demandes": 300,
+    "motif_f1_macro": 0.9924,
+    "motif_exactitude": 0.9933,
+    "reclamation_rappel": 1.0,
+    "reclamation_precision": 0.98,
+    "urgence_rappel": 0.9722,
+    "urgence_precision": 1.0,
+    "pieces": 266,
+    "typage_exactitude": 0.9248,
+    "typage_exactitude_lisibles": 1.0,
+    "part_illisibles": 0.0752,
+    "provenance": 1.0,
+    "pieces_manquantes_exactes": 0.9967,
+    "messages_a_verifier": 13,
+    "duree_p95_s": 4.622,
+    "duree_max_s": 6.047
+  },
+  "test_messages_lisibles": {
+    "demandes": 287,
+    "motif_f1_macro": 1.0,
+    "motif_exactitude": 1.0,
+    "reclamation_rappel": 1.0,
+    "reclamation_precision": 1.0,
+    "urgence_rappel": 1.0,
+    "urgence_precision": 1.0
+  },
+  "robustesse": {
+    "demandes": 48,
+    "motif_f1_macro": 0.8824,
+    "motif_exactitude": 0.875,
+    "reclamation_rappel": 0.8333,
+    "reclamation_precision": 1.0,
+    "urgence_rappel": 1.0,
+    "urgence_precision": 1.0
+  },
+  "devis": {
+    "devis": 100,
+    "exactitude_par_champ": {
+      "date": 0.94,
+      "montant_total": 0.92,
+      "part_secu": 0.91,
+      "professionnel": 1.0,
+      "reste_a_charge": 0.94
+    },
+    "devis_entierement_justes": 0.9,
+    "devis_a_verifier": 9,
+    "exactitude_par_champ_hors_a_verifier": {
+      "date": 0.989,
+      "montant_total": 1.0,
+      "part_secu": 1.0,
+      "professionnel": 1.0,
+      "reste_a_charge": 1.0
+    },
+    "erreurs_non_signalees": 1,
+    "verifications_inutiles": 0
+  },
+  "seuil_reclamation": 0.665
+}

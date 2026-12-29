@@ -1,0 +1,7 @@
+# Périmètre des données : Streamlit envoie par défaut des statistiques d'usage à
+# data.streamlit.io. On les coupe : rien ne doit sortir du poste (revue de code du J5).
+[browser]
+gatherUsageStats = false
+
+[client]
+toolbarMode = "minimal"
