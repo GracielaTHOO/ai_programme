@@ -96,9 +96,10 @@ def message_utilisateur(lue: DemandeLue) -> str:
         blocs.append(f"Objet : {lue.objet}")
     for doc in (lue.message, *lue.pieces):
         for page in doc.pages:
+            # Un document ne peut pas fermer la balise lui-même (injection de consignes).
+            texte = page.texte.replace("</document>", "&lt;/document&gt;")
             blocs.append(
-                f'<document fichier="{doc.fichier}" page="{page.numero}">\n{page.texte}\n'
-                "</document>"
+                f'<document fichier="{doc.fichier}" page="{page.numero}">\n{texte}\n</document>'
             )
     return "\n\n".join(blocs)
 

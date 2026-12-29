@@ -8,7 +8,7 @@ from pathlib import Path
 import pandas as pd
 
 from tridoc.documents import ecrire_demande, lignes_courrier, rendre_piece
-from tridoc.lecture import lire_demande
+from tridoc.lecture import CACHE, lire_demande
 from tridoc.mesures import cer
 from tridoc.synth import Demande, Piece, generer, generer_devis
 
@@ -49,6 +49,8 @@ def devis_du_jeu(n: int | None = None) -> list[Piece]:
 def ecrire_devis(pieces: list[Piece], dossier: Path, fichiers: bool = True) -> Path:
     """Écrit le jeu de devis : ``annotations.jsonl`` (champs vérité) et un PDF par devis."""
     dossier.mkdir(parents=True, exist_ok=True)
+    if fichiers:
+        (dossier / CACHE).unlink(missing_ok=True)  # cache d'OCR des anciens fichiers
     chemin = dossier / ANNOTATIONS
     with chemin.open("w", encoding="utf-8") as f:
         for i, p in enumerate(pieces):

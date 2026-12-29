@@ -18,6 +18,7 @@ from PIL import Image, ImageFilter
 from reportlab.lib.pagesizes import A4
 from reportlab.pdfgen import canvas
 
+from tridoc.lecture import CACHE
 from tridoc.synth import Demande, Piece
 
 LARGEUR, HAUTEUR = A4
@@ -150,6 +151,8 @@ def ecrire_demande(demande: Demande, dossier: Path, graine: int) -> None:
     """
     rep = dossier / demande.id
     rep.mkdir(parents=True, exist_ok=True)
+    # Le cache d'OCR est indexé par nom de fichier : il ne doit pas survivre à une réécriture.
+    (rep / CACHE).unlink(missing_ok=True)
     meta = {
         "id": demande.id,
         "canal": demande.canal,

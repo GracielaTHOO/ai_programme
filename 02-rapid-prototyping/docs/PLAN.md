@@ -37,8 +37,8 @@ Toutes les données sont **synthétiques** (générées par `tridoc.synth`).
 | 5 | Extraction du texte (OCR local) et sa qualité | `src/tridoc/ocr.py`, `results/ocr_qualite_test.csv` | J1 |
 | 6 | Typage des pièces, qualification (motif, urgence, réclamation), option LLM | `src/tridoc/classement.py`, `llm.py`, `docs/03-qualification.md` | J2 |
 | 7 | Extraction des champs de devis, pièces manquantes, pages à vérifier | `src/tridoc/extraction.py`, `docs/04-extraction.md` | J3 |
-| 8 | Interface de validation (correction en un clic), journal des accès | `src/tridoc/app.py` | J4 |
-| 9 | Rapport d'évaluation, revue de code, PR | `docs/03-evaluation.md`, PR GitHub | J5 |
+| 8 | Interface de validation (correction en un clic), journal des accès | `app.py`, `src/tridoc/traitement.py` | J4 |
+| 9 | Rapport d'évaluation, revue de code, PR | `docs/05-evaluation.md`, PR GitHub | J5 |
 
 ## Jour par jour
 
@@ -65,14 +65,15 @@ Toutes les données sont **synthétiques** (générées par `tridoc.synth`).
 - [x] Scans « fort » : détection des pages illisibles par la confiance de Tesseract et renvoi
       explicite au gestionnaire plutôt qu'une sortie fausse → `docs/04-extraction.md`
 
-### J4 : jeudi 24 décembre, interface de validation
-- [ ] Application de démonstration : file des demandes, détail, correction en un clic
-- [ ] Journal des accès et des corrections (minimisation : pas de texte de santé dans les journaux)
-- [ ] Temps de traitement bout en bout par demande
+### J4 : mardi 29 décembre (décalé), interface de validation
+- [x] Application de démonstration (`app.py`, Streamlit) : file par priorité, détail, correction en un clic
+- [x] Journal des accès et des corrections (minimisation : pas de texte de santé dans les journaux)
+- [x] Temps de traitement bout en bout par demande, affiché pour chaque demande
 
-### J5 : lundi 28 décembre, évaluation et livraison
-- [ ] Rapport d'évaluation contre les 7 critères du brief
-- [ ] Revue de code (périmètre des données, provenance), README final, PR
+### J5 : mardi 29 décembre, évaluation et livraison
+- [x] Rapport d'évaluation contre les 7 critères du brief → `docs/05-evaluation.md`
+- [x] Revue de code (périmètre des données, provenance) : 3 problèmes corrigés au J5, 3 en cours de semaine
+- [x] README final, PR
 
 ## Définition de « terminé »
 

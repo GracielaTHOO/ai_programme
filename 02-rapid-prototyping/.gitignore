@@ -3,3 +3,4 @@ data/*/*/
 ocr-ci/
 data/devis/*.pdf
 .ocr.json
+data/*/journal_acces.jsonl
